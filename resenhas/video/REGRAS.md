@@ -29,7 +29,8 @@ Pedido novo do dono entra aqui, é aplicado nos prompts e no código, e já sobe
 
 ## 4. Cada tipo
 19. **Times:** sempre todos os campeonatos que o time joga, com os próximos jogos. Tom de torcedor bem informado.
-20. **Giro do Mundo:** neutro, sem tomar lado, com as fontes na tela. A última notícia é leve.
+20. **Giro do Mundo:** neutro, sem tomar lado, com as fontes na tela. No máximo uma notícia de guerra ou conflito por edição; o resto varia
+    (economia, ciência, saúde, tecnologia, natureza, cultura). A última notícia é leve.
 21. **Fofocas:** só o que a pessoa contou ou mostrou em público, com as fontes na tela. Fora: boato, traição, doença, morte, corpo, sexualidade, crime, política, religião e criança. Sem deboche.
 22. **Bolsa:** às 7h, notícias da economia e os mercados lá fora; às 19h, o fechamento do pregão (sem pregão, mais notícias). Variação oficial
     das ações e dólar do fechamento publicado pela imprensa. Motivo só se uma manchete disser. Nunca recomendar nem prever preço, com o aviso

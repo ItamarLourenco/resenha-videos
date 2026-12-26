@@ -37,6 +37,9 @@ G = noticias.G
 FEEDS = [
     (f"https://news.google.com/rss/headlines/section/topic/WORLD?{G}", None),
     (f"https://news.google.com/rss?{G}", None),
+    (f"https://news.google.com/rss/headlines/section/topic/SCIENCE?{G}", None),
+    (f"https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?{G}", None),
+    (f"https://news.google.com/rss/headlines/section/topic/HEALTH?{G}", None),
     ("https://feeds.bbci.co.uk/portuguese/rss.xml", "BBC"),
     ("https://feeds.bbci.co.uk/news/world/rss.xml", "BBC"),
     ("https://feeds.folha.uol.com.br/mundo/rss091.xml", "Folha de S.Paulo"),
@@ -50,7 +53,9 @@ PICK = """Manchetes das últimas 24 horas, numeradas:
 
 Escolha as 8 notícias internacionais mais importantes de hoje para o público brasileiro, da mais importante para a menos.
 Importância = quantos veículos cobriram, impacto no mundo e interesse no Brasil. Só fatos novos: nada de opinião, análise,
-retrospectiva, fofoca, esporte ou notícia só do Brasil. Varie as regiões. A última deve ser leve ou curiosa (ciência, natureza, tecnologia).
+retrospectiva, fofoca, esporte ou notícia só do Brasil. Varie as regiões.
+Varie também os assuntos: no máximo 2 das 8 sobre guerra, ataque, terrorismo ou tensão militar, só as maiores do dia. As outras 6 são de assuntos
+diferentes: economia, ciência, espaço, saúde, tecnologia, clima e natureza, viagem, cultura, comportamento, política sem conflito. A última deve ser leve ou curiosa (ciência, natureza, tecnologia).
 Responda só com um JSON: {{"stories": [{{"topic": "...", "ids": [3, 17]}}]}}, com os números de TODAS as manchetes do mesmo fato."""
 
 PROMPT = """Escreva o roteiro do "Giro do Mundo", vídeo narrado de 75 segundos com as notícias internacionais de hoje ({date}), para brasileiros.
@@ -75,6 +80,7 @@ Cena 5, tipo "quick", duas notícias curtas, a última leve:
 Exatamente UMA das cenas 2 a 4 leva "extra": true: é a que fica de fora da versão curta, então nenhuma outra cena pode depender dela.
 
 Regras:
+- Nas 4 primeiras cenas, no máximo UMA sobre guerra, ataque, terrorismo ou tensão militar, e nenhuma em "quick". Assuntos diferentes em cada cena.
 - "ids": os números das manchetes que sustentam a cena ou o item.
 - A narração toda soma de 150 a 162 palavras. Sem a cena extra, no máximo 124. Cada cena "story" tem de 31 a 35 palavras, em frases completas e
   naturais, que se ligam e explicam o fato a quem não o acompanha. Nada de estilo telegráfico.
