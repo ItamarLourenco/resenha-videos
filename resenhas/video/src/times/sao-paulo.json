@@ -1,0 +1,174 @@
+{
+ "team": "São Paulo",
+ "crest": "sao-paulo",
+ "color": "#E4002B",
+ "date": "23/12/2026",
+ "profile": "@resenhas.fc.saopaulo",
+ "seconds": 60,
+ "style": "Português do Brasil. Locutor de futebol jovem, próximo do torcedor, ágil, sem gritar.",
+ "cover": {
+  "topics": [
+   "Morre Paulo Amaral",
+   "Patrick perto do São Paulo",
+   "Paulistão: estreia dia 10"
+  ],
+  "games": [
+   {
+    "when": "2 dez",
+    "home": "athletico-pr",
+    "away": "sao-paulo",
+    "score": [
+     1,
+     1
+    ]
+   },
+   {
+    "when": "26 nov",
+    "home": "sao-paulo",
+    "away": "remo",
+    "score": [
+     3,
+     1
+    ]
+   },
+   {
+    "when": "23 nov",
+    "home": "botafogo",
+    "away": "sao-paulo",
+    "score": [
+     1,
+     1
+    ]
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "type": "intro",
+   "say": "Fala, torcedor do Tricolor! | Bora pro resumo do dia, | aqui na Resenha FC!"
+  },
+  {
+   "type": "list",
+   "title": "Morre Paulo Amaral",
+   "say": "O São Paulo está de luto. | Paulo Amaral, ex-presidente do clube, morreu aos noventa anos. | Ele é lembrado por ter revelado e batizado Kaká, e por ter afastado Rogério Ceni.",
+   "items": [
+    {
+     "crest": "sao-paulo",
+     "name": "Paulo Amaral",
+     "text": "Ex-presidente, aos 90 anos"
+    },
+    {
+     "crest": "sao-paulo",
+     "name": "Lembrança",
+     "text": "Revelou e batizou Kaká"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "title": "Patrick perto do São Paulo",
+   "say": "O mercado está agitado. | O clube se acertou com o Novorizontino pelo zagueiro Patrick, mas falta o aval da Portuguesa. | Já o volante Baralhas esbarra no Vitória.",
+   "items": [
+    {
+     "club": "Novorizontino",
+     "name": "Patrick",
+     "text": "Acerto, falta aval da Portuguesa",
+     "crest": "novorizontino"
+    },
+    {
+     "club": "Vitória",
+     "name": "Baralhas",
+     "text": "Vitória barra o acordo",
+     "crest": "vitoria"
+    }
+   ]
+  },
+  {
+   "type": "agenda",
+   "cup": "paulistao",
+   "title": "Paulistão: estreia dia 10",
+   "say": "Tem Paulistão. | Estreia dia dez de janeiro, às vinte e trinta, contra o Mirassol. | Depois, Portuguesa dia catorze e Corinthians dia dezessete.",
+   "rows": [
+    {
+     "when": "10 jan",
+     "time": "20h30",
+     "home": "sao-paulo",
+     "away": "mirassol"
+    },
+    {
+     "when": "14 jan",
+     "time": "21h30",
+     "home": "portuguesa",
+     "away": "sao-paulo"
+    },
+    {
+     "when": "17 jan",
+     "time": "20h30",
+     "home": "sao-paulo",
+     "away": "corinthians"
+    }
+   ]
+  },
+  {
+   "type": "agenda",
+   "cup": "copinha",
+   "title": "Copinha: base estreia dia 4",
+   "say": "Copinha, da base. | Dia quatro, às dezenove horas, contra Quixadá. | Depois, Capitão Poço dia sete e Grêmio São-Carlense dia dez.",
+   "rows": [
+    {
+     "when": "4 jan",
+     "time": "19h",
+     "home": "sao-paulo",
+     "away": "txt:Quixadá"
+    },
+    {
+     "when": "7 jan",
+     "time": "17h",
+     "home": "txt:Capitão Poço",
+     "away": "sao-paulo"
+    },
+    {
+     "when": "10 jan",
+     "time": "11h",
+     "home": "txt:Grêmio São-Carlense",
+     "away": "sao-paulo"
+    }
+   ]
+  },
+  {
+   "type": "agenda",
+   "cup": "calendario",
+   "title": "Calendário",
+   "say": "Mais pra frente. | No Brasileirão, dia vinte e sete de janeiro, contra o Bahia. | Copa do Brasil a partir de vinte e quatro de fevereiro; Sul-Americana em abril.",
+   "parts": [
+    1,
+    2
+   ],
+   "rows": [
+    {
+     "cup": "Brasileirão",
+     "when": "27 jan",
+     "time": "",
+     "home": "sao-paulo",
+     "away": "bahia"
+    },
+    {
+     "cup": "Copa do Brasil",
+     "when": "24 fev",
+     "time": "",
+     "text": "Quinta fase, a partir do dia 24"
+    },
+    {
+     "cup": "Sul-Americana",
+     "when": "Abril",
+     "time": "",
+     "text": "Fase de grupos"
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "say": "Todo dia tem resumo do Tricolor. | Siga a gente no Insta!"
+  }
+ ]
+}

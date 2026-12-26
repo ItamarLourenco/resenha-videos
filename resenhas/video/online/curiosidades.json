@@ -1,0 +1,697 @@
+{
+ "palmeiras": {
+  "color": "#006437",
+  "back": "#ffffff",
+  "shirt": {
+   "body": "#006437",
+   "trim": "#ffffff",
+   "label": ""
+  },
+  "topics": [
+   {
+    "about": "O dia em que o Palestra Itália virou Palmeiras, em 1942, e estreou campeão",
+    "pages": [
+     "Campeonato Paulista de Futebol de 1942",
+     "História da Sociedade Esportiva Palmeiras",
+     "Sociedade Esportiva Palmeiras"
+    ]
+   },
+   {
+    "about": "A Copa Rio de 1951, o torneio internacional que o Palmeiras ganhou no Maracanã",
+    "pages": [
+     "Torneio Internacional de Clubes Campeões - 1951"
+    ]
+   },
+   {
+    "about": "São Marcos, o goleiro que a torcida canonizou",
+    "pages": [
+     "Marcos Roberto Silveira Reis"
+    ]
+   },
+   {
+    "about": "O fim da fila de 1993: a final do Paulista contra o Corinthians",
+    "pages": [
+     "Campeonato Paulista de Futebol de 1993",
+     "Evair"
+    ]
+   },
+   {
+    "about": "O ataque dos 102 gols no Paulista de 1996",
+    "pages": [
+     "Campeonato Paulista de Futebol de 1996"
+    ]
+   },
+   {
+    "about": "Ademir da Guia, o Divino",
+    "pages": [
+     "Ademir da Guia"
+    ]
+   },
+   {
+    "about": "A Libertadores de 1999, nos pênaltis",
+    "pages": [
+     "Copa Libertadores da América de 1999"
+    ]
+   },
+   {
+    "about": "O gol de Deyverson na prorrogação da final de 2021",
+    "pages": [
+     "Final da Copa Libertadores da América de 2021",
+     "Deyverson"
+    ]
+   },
+   {
+    "about": "O gol de Breno Lopes nos acréscimos da final de 2020",
+    "pages": [
+     "Final da Copa Libertadores da América de 2020",
+     "Breno Lopes"
+    ]
+   },
+   {
+    "about": "Do Palestra Itália ao Allianz Parque: a história da casa",
+    "pages": [
+     "Nubank Parque",
+     "Estádio Palestra Italia"
+    ]
+   },
+   {
+    "about": "As Academias do Palmeiras",
+    "pages": [
+     "História da Sociedade Esportiva Palmeiras"
+    ]
+   },
+   {
+    "about": "Endrick, o garoto da Academia",
+    "pages": [
+     "Endrick"
+    ]
+   },
+   {
+    "about": "Oberdan Cattani, o goleiro das mãos enormes",
+    "pages": [
+     "Oberdan Cattani"
+    ]
+   },
+   {
+    "about": "A história do Derby contra o Corinthians",
+    "pages": [
+     "Derby Paulista"
+    ]
+   },
+   {
+    "about": "Edmundo, o Animal, no Palmeiras",
+    "pages": [
+     "Edmundo (futebolista)"
+    ]
+   },
+   {
+    "about": "Abel Ferreira, o técnico mais vencedor",
+    "pages": [
+     "Abel Ferreira"
+    ]
+   }
+  ]
+ },
+ "corinthians": {
+  "color": "#1f1f1f",
+  "back": "#ffffff",
+  "shirt": {
+   "body": "#ffffff",
+   "trim": "#1f1f1f",
+   "label": ""
+  },
+  "topics": [
+   {
+    "about": "A Democracia Corinthiana, em que o voto do roupeiro valia o mesmo que o do craque",
+    "pages": [
+     "Democracia Corinthiana"
+    ]
+   },
+   {
+    "about": "O gol de Basílio e o fim da fila em 1977",
+    "pages": [
+     "Campeonato Paulista de Futebol de 1977",
+     "Basílio (futebolista)"
+    ]
+   },
+   {
+    "about": "O Mundial de 2012 contra o Chelsea",
+    "pages": [
+     "Copa do Mundo de Clubes da FIFA de 2012",
+     "Paolo Guerrero"
+    ]
+   },
+   {
+    "about": "O primeiro Mundial da FIFA, em 2000, no Maracanã",
+    "pages": [
+     "Campeonato Mundial de Clubes da FIFA de 2000"
+    ]
+   },
+   {
+    "about": "Cássio, o gigante",
+    "pages": [
+     "Cássio (goleiro)"
+    ]
+   },
+   {
+    "about": "A Libertadores invicta de 2012",
+    "pages": [
+     "Copa Libertadores da América de 2012"
+    ]
+   },
+   {
+    "about": "Sócrates, o Doutor",
+    "pages": [
+     "Sócrates (futebolista)"
+    ]
+   },
+   {
+    "about": "Rivellino, o Reizinho do Parque",
+    "pages": [
+     "Roberto Rivellino"
+    ]
+   },
+   {
+    "about": "Marcelinho Carioca, o Pé de Anjo",
+    "pages": [
+     "Marcelinho Carioca"
+    ]
+   },
+   {
+    "about": "Como nasceu o Corinthians, em 1910, no Bom Retiro",
+    "pages": [
+     "Sport Club Corinthians Paulista",
+     "História do Sport Club Corinthians Paulista"
+    ]
+   },
+   {
+    "about": "Ronaldo Fenômeno no Corinthians",
+    "pages": [
+     "Ronaldo Nazário"
+    ]
+   },
+   {
+    "about": "Cláudio Christovam de Pinho, o maior artilheiro",
+    "pages": [
+     "Cláudio (futebolista)"
+    ]
+   },
+   {
+    "about": "A Neo Química Arena e a abertura da Copa de 2014",
+    "pages": [
+     "Neo Química Arena"
+    ]
+   },
+   {
+    "about": "Neto e o primeiro Brasileirão, em 1990",
+    "pages": [
+     "Campeonato Brasileiro de Futebol de 1990",
+     "Neto (futebolista)"
+    ]
+   },
+   {
+    "about": "A história do Derby contra o Palmeiras",
+    "pages": [
+     "Derby Paulista"
+    ]
+   },
+   {
+    "about": "Carlitos Tevez no Corinthians",
+    "pages": [
+     "Carlos Tévez"
+    ]
+   },
+   {
+    "about": "O título paulista do 4º Centenário, em 1954",
+    "pages": [
+     "Campeonato Paulista de Futebol de 1954"
+    ]
+   }
+  ]
+ },
+ "flamengo": {
+  "color": "#C8102E",
+  "back": "#141414",
+  "shirt": {
+   "body": "#C8102E",
+   "trim": "#141414",
+   "label": ""
+  },
+  "topics": [
+   {
+    "about": "O Mundial de 1981: 3 a 0 no Liverpool",
+    "pages": [
+     "Copa Europeia/Sul-Americana de 1981"
+    ]
+   },
+   {
+    "about": "Zico, o Galinho",
+    "pages": [
+     "Zico"
+    ]
+   },
+   {
+    "about": "O gol de falta de Petkovic em 2001",
+    "pages": [
+     "Campeonato Carioca de Futebol de 2001",
+     "Dejan Petković"
+    ]
+   },
+   {
+    "about": "O hexa de 2009",
+    "pages": [
+     "Campeonato Brasileiro de Futebol de 2009 - Série A"
+    ]
+   },
+   {
+    "about": "Como nasceu o Fla-Flu",
+    "pages": [
+     "Fla-Flu"
+    ]
+   },
+   {
+    "about": "Leônidas da Silva, o Diamante Negro",
+    "pages": [
+     "Leônidas da Silva"
+    ]
+   },
+   {
+    "about": "A Libertadores de 1981 e os gols de Zico na final",
+    "pages": [
+     "Copa Libertadores da América de 1981"
+    ]
+   },
+   {
+    "about": "O Brasileirão de 2019 e os recordes de Jorge Jesus",
+    "pages": [
+     "Campeonato Brasileiro de Futebol de 2019 - Série A",
+     "Jorge Jesus"
+    ]
+   },
+   {
+    "about": "Do remo ao futebol: como nasceu o Flamengo",
+    "pages": [
+     "Clube de Regatas do Flamengo",
+     "História do Clube de Regatas do Flamengo"
+    ]
+   },
+   {
+    "about": "Júnior, o recordista de jogos",
+    "pages": [
+     "Júnior (futebolista, 1954)"
+    ]
+   },
+   {
+    "about": "Dida, o ídolo de Zico",
+    "pages": [
+     "Dida (futebolista)"
+    ]
+   },
+   {
+    "about": "Adriano, o Imperador",
+    "pages": [
+     "Adriano Imperador"
+    ]
+   },
+   {
+    "about": "Zizinho, o Mestre Ziza",
+    "pages": [
+     "Zizinho"
+    ]
+   },
+   {
+    "about": "A Libertadores de 2022, invicta",
+    "pages": [
+     "Copa Libertadores da América de 2022"
+    ]
+   },
+   {
+    "about": "Gabigol, o homem das finais",
+    "pages": [
+     "Gabigol"
+    ]
+   },
+   {
+    "about": "Arrascaeta no Flamengo",
+    "pages": [
+     "Giorgian de Arrascaeta"
+    ]
+   },
+   {
+    "about": "Romário no Flamengo e o ano do centenário",
+    "pages": [
+     "Romário"
+    ]
+   }
+  ]
+ },
+ "vasco": {
+  "color": "#1f1f1f",
+  "back": "#ffffff",
+  "shirt": {
+   "body": "#1f1f1f",
+   "trim": "#ffffff",
+   "label": ""
+  },
+  "topics": [
+   {
+    "about": "A virada do século: a final da Mercosul de 2000",
+    "pages": [
+     "Copa Mercosul de 2000"
+    ]
+   },
+   {
+    "about": "O Expresso da Vitória",
+    "pages": [
+     "Expresso da Vitória"
+    ]
+   },
+   {
+    "about": "São Januário, o estádio que a torcida ergueu",
+    "pages": [
+     "Estádio Vasco da Gama"
+    ]
+   },
+   {
+    "about": "Roberto Dinamite, o maior artilheiro",
+    "pages": [
+     "Roberto Dinamite"
+    ]
+   },
+   {
+    "about": "O Sul-Americano de Campeões de 1948",
+    "pages": [
+     "Campeonato Sul-Americano de Campeões de 1948"
+    ]
+   },
+   {
+    "about": "A Libertadores do centenário, em 1998",
+    "pages": [
+     "Copa Libertadores da América de 1998"
+    ]
+   },
+   {
+    "about": "Edmundo e os 29 gols no Brasileirão de 1997",
+    "pages": [
+     "Campeonato Brasileiro de Futebol de 1997",
+     "Edmundo (futebolista)"
+    ]
+   },
+   {
+    "about": "O milésimo gol de Romário, em São Januário",
+    "pages": [
+     "Romário"
+    ]
+   },
+   {
+    "about": "Juninho Pernambucano, o rei das faltas",
+    "pages": [
+     "Juninho Pernambucano"
+    ]
+   },
+   {
+    "about": "Ademir de Menezes, o Queixada",
+    "pages": [
+     "Ademir de Menezes"
+    ]
+   },
+   {
+    "about": "O goleiro Barbosa no Vasco",
+    "pages": [
+     "Barbosa (futebolista)"
+    ]
+   },
+   {
+    "about": "A Copa do Brasil de 2011",
+    "pages": [
+     "Copa do Brasil de Futebol de 2011"
+    ]
+   },
+   {
+    "about": "Do remo ao futebol: como nasceu o Vasco",
+    "pages": [
+     "Club de Regatas Vasco da Gama",
+     "História do Club de Regatas Vasco da Gama"
+    ]
+   },
+   {
+    "about": "Vavá, o Leão da Copa",
+    "pages": [
+     "Vavá"
+    ]
+   },
+   {
+    "about": "Philippe Coutinho, cria de São Januário",
+    "pages": [
+     "Philippe Coutinho"
+    ]
+   },
+   {
+    "about": "O primeiro Brasileirão, em 1974",
+    "pages": [
+     "Campeonato Brasileiro de Futebol de 1974"
+    ]
+   }
+  ]
+ },
+ "sao-paulo": {
+  "color": "#E4002B",
+  "back": "#ffffff",
+  "shirt": {
+   "body": "#ffffff",
+   "trim": "#E4002B",
+   "label": ""
+  },
+  "topics": [
+   {
+    "about": "O Mundial de 2005 e a noite de Rogério Ceni contra o Liverpool",
+    "pages": [
+     "Campeonato Mundial de Clubes da FIFA de 2005",
+     "Mineiro (futebolista)"
+    ]
+   },
+   {
+    "about": "O Mundial de 1992: Raí contra o Barcelona",
+    "pages": [
+     "Copa Europeia/Sul-Americana de 1992"
+    ]
+   },
+   {
+    "about": "Telê Santana, o Mestre",
+    "pages": [
+     "Telê Santana"
+    ]
+   },
+   {
+    "about": "Morumbi, a casa que levou 18 anos",
+    "pages": [
+     "Estádio do Morumbi"
+    ]
+   },
+   {
+    "about": "O gol de calcanhar de Müller no Mundial de 1993",
+    "pages": [
+     "Müller (futebolista)",
+     "Copa Europeia/Sul-Americana de 1993"
+    ]
+   },
+   {
+    "about": "Leônidas da Silva no São Paulo",
+    "pages": [
+     "Leônidas da Silva"
+    ]
+   },
+   {
+    "about": "A Libertadores de 1992 e a invasão do gramado",
+    "pages": [
+     "Copa Libertadores da América de 1992"
+    ]
+   },
+   {
+    "about": "O tri seguido do Brasileirão: 2006, 2007 e 2008",
+    "pages": [
+     "Campeonato Brasileiro de Futebol de 2008 - Série A",
+     "Campeonato Brasileiro de Futebol de 2006 - Série A"
+    ]
+   },
+   {
+    "about": "Raí, o Terror do Morumbi",
+    "pages": [
+     "Raí"
+    ]
+   },
+   {
+    "about": "O Brasileirão de 1977, nos pênaltis",
+    "pages": [
+     "Campeonato Brasileiro de Futebol de 1977"
+    ]
+   },
+   {
+    "about": "Serginho Chulapa, o maior artilheiro",
+    "pages": [
+     "Serginho Chulapa"
+    ]
+   },
+   {
+    "about": "Kaká e a virada de 2001",
+    "pages": [
+     "Kaká",
+     "Torneio Rio-São Paulo de Futebol de 2001"
+    ]
+   },
+   {
+    "about": "A Copa do Brasil de 2023, a taça que faltava",
+    "pages": [
+     "Copa do Brasil de Futebol de 2023"
+    ]
+   },
+   {
+    "about": "O Brasileirão de 1986 e o gol de Careca",
+    "pages": [
+     "Campeonato Brasileiro de Futebol de 1986",
+     "Careca (futebolista)"
+    ]
+   },
+   {
+    "about": "Darío Pereyra, o uruguaio do Morumbi",
+    "pages": [
+     "Darío Pereyra"
+    ]
+   },
+   {
+    "about": "O Expressinho de 1994",
+    "pages": [
+     "Copa CONMEBOL de 1994"
+    ]
+   },
+   {
+    "about": "Como nasceu o São Paulo",
+    "pages": [
+     "São Paulo Futebol Clube",
+     "História do São Paulo Futebol Clube"
+    ]
+   }
+  ]
+ },
+ "santos": {
+  "color": "#1f1f1f",
+  "back": "#ffffff",
+  "shirt": {
+   "body": "#ffffff",
+   "trim": "#1f1f1f",
+   "label": ""
+  },
+  "topics": [
+   {
+    "about": "O Mundial de 1962: 5 a 2 no Benfica, em Lisboa",
+    "pages": [
+     "Copa Intercontinental de 1962"
+    ]
+   },
+   {
+    "about": "O Mundial de 1963, contra o Milan",
+    "pages": [
+     "Copa Intercontinental de 1963"
+    ]
+   },
+   {
+    "about": "Os Meninos da Vila de 2002: Robinho, Diego e as pedaladas",
+    "pages": [
+     "Campeonato Brasileiro de Futebol de 2002"
+    ]
+   },
+   {
+    "about": "A Libertadores de 2011, com Neymar",
+    "pages": [
+     "Copa Libertadores da América de 2011",
+     "Neymar"
+    ]
+   },
+   {
+    "about": "Vila Belmiro, a casa do Peixe",
+    "pages": [
+     "Estádio Urbano Caldeira"
+    ]
+   },
+   {
+    "about": "Pepe, o Canhão da Vila",
+    "pages": [
+     "Pepe (futebolista)",
+     "Pepe (futebolista brasileiro)"
+    ]
+   },
+   {
+    "about": "Coutinho, o parceiro de Pelé",
+    "pages": [
+     "Coutinho (futebolista)"
+    ]
+   },
+   {
+    "about": "A Libertadores de 1962, a primeira de um clube brasileiro",
+    "pages": [
+     "Copa Libertadores da América de 1962"
+    ]
+   },
+   {
+    "about": "A chegada de Pelé ao Santos, aos 15 anos",
+    "pages": [
+     "Pelé"
+    ]
+   },
+   {
+    "about": "Zito, o Gerente",
+    "pages": [
+     "Zito (futebolista)",
+     "Zito (futebolista)"
+    ]
+   },
+   {
+    "about": "Gilmar, o goleiro bicampeão do mundo",
+    "pages": [
+     "Gylmar dos Santos Neves"
+    ]
+   },
+   {
+    "about": "A Copa do Brasil de 2010 e o time de Neymar e Ganso",
+    "pages": [
+     "Copa do Brasil de Futebol de 2010",
+     "Paulo Henrique Ganso"
+    ]
+   },
+   {
+    "about": "O jogo que teria parado uma guerra na África, em 1969",
+    "pages": [
+     "Santos Futebol Clube",
+     "História do Santos Futebol Clube",
+     "Pelé"
+    ]
+   },
+   {
+    "about": "Giovanni e o Santos de 1995",
+    "pages": [
+     "Giovanni Silva de Oliveira"
+    ]
+   },
+   {
+    "about": "Carlos Alberto Torres, o Capitão do Tri, no Santos",
+    "pages": [
+     "Carlos Alberto Torres"
+    ]
+   },
+   {
+    "about": "Como nasceu o Santos, em 1912",
+    "pages": [
+     "Santos Futebol Clube",
+     "História do Santos Futebol Clube"
+    ]
+   },
+   {
+    "about": "O gol de placa: a placa que Pelé ganhou no Maracanã",
+    "pages": [
+     "Pelé",
+     "Gol de placa"
+    ]
+   }
+  ]
+ }
+}

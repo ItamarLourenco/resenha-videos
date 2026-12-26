@@ -1,0 +1,157 @@
+{
+ "team": "Vasco",
+ "crest": "vasco",
+ "color": "#454545",
+ "dark": "#050505",
+ "year": "2026",
+ "profile": "@resenhas.fc.vasco",
+ "seconds": 60,
+ "style": "Português do Brasil. Locutor esportivo apaixonado fazendo a retrospectiva de um ano histórico: emocionado, vibrante, ritmo rápido e ágil, sem pausas longas, ênfase nos títulos, sem gritar.",
+ "cover": {
+  "question": "Como foi o 2026 do Vascão?",
+  "titles": [
+   "SUL-AMERICANA",
+   "COPA DO BRASIL",
+   "CARIOCA",
+   "96 GOLS NO ANO"
+  ],
+  "line": "3 semifinais no ano"
+ },
+ "bed": 1,
+ "scenes": [
+  {
+   "type": "intro",
+   "say": "Como foi o dois mil e vinte e seis do Vascão? | Foram três semifinais, | e noite histórica na Bombonera!"
+  },
+  {
+   "type": "title",
+   "roar": 1,
+   "cup": "ASSUNÇÃO",
+   "tag": "DE VIRADA!",
+   "when": "20 de agosto",
+   "rival": "olimpia",
+   "score": "4x1",
+   "line": "Thiago Mendes, David, Adson e Spinelli",
+   "say": "Em agosto, no Paraguai, | quatro a um no Olimpia, | e de virada!",
+   "kicker": "SHOW EM"
+  },
+  {
+   "type": "title",
+   "roar": 1,
+   "cup": "BOMBONERA",
+   "tag": "NA CASA DELES!",
+   "when": "13 de outubro",
+   "rival": "ar-boca-juniors",
+   "score": "1x0",
+   "line": "Semifinal, gol de Adson",
+   "say": "Em outubro, a Bombonera! | Um a zero no Boca, gol de Adson. | Na casa deles!",
+   "kicker": "VITÓRIA NA"
+  },
+  {
+   "type": "wins",
+   "say": "E a Copa do Brasil? | Eliminou o Fluminense, | e caiu só nos pênaltis, na semifinal, para o Palmeiras.",
+   "title": "E A COPA DO BRASIL?",
+   "games": [
+    {
+     "rival": "fluminense",
+     "name": "Oitavas, no Maracanã",
+     "score": "3x1"
+    },
+    {
+     "rival": "palmeiras",
+     "name": "Semifinal, caiu nos pênaltis",
+     "score": "2x1"
+    }
+   ]
+  },
+  {
+   "type": "wins",
+   "say": "E teve festa em São Januário: | cinco a zero no Coritiba, | três a dois no Corinthians | e dois a um no Palmeiras.",
+   "title": "FESTA EM CASA",
+   "games": [
+    {
+     "rival": "coritiba",
+     "name": "Brasileirão, em setembro",
+     "score": "5x0"
+    },
+    {
+     "rival": "corinthians",
+     "name": "Dois gols no fim, em outubro",
+     "score": "3x2"
+    },
+    {
+     "rival": "palmeiras",
+     "name": "Brasileirão, em março",
+     "score": "2x1"
+    }
+   ],
+   "roar": 3
+  },
+  {
+   "type": "numbers",
+   "say": "Foram sessenta e nove jogos, | trinta vitórias | e o nono lugar no Brasileirão.",
+   "title": "O ANO EM NÚMEROS",
+   "items": [
+    {
+     "n": 69,
+     "label": "jogos"
+    },
+    {
+     "n": 30,
+     "label": "vitórias"
+    },
+    {
+     "n": 9,
+     "label": "lugar no Brasileirão",
+     "suffix": "º"
+    }
+   ]
+  },
+  {
+   "type": "scorers",
+   "say": "E noventa e seis gols! | Puma Rodríguez fez dez, | Thiago Mendes, também dez, | e Andrés Gómez, oito.",
+   "title": "gols no ano",
+   "total": 96,
+   "items": [
+    {
+     "place": "1º",
+     "name": "Puma Rodríguez",
+     "n": 10
+    },
+    {
+     "place": "1º",
+     "name": "Thiago Mendes",
+     "n": 10
+    },
+    {
+     "place": "3º",
+     "name": "Andrés Gómez",
+     "n": 8
+    }
+   ]
+  },
+  {
+   "type": "facts",
+   "say": "Três curiosidades do ano: | vinte e seis jogadores diferentes fizeram gol, | foram vinte e três jogos sem levar gol, | e quatro vitórias seguidas entre setembro e outubro!",
+   "title": "CURIOSIDADES DE 2026",
+   "items": [
+    {
+     "big": "26",
+     "text": "jogadores diferentes fizeram gol"
+    },
+    {
+     "big": "23",
+     "text": "jogos sem levar gol"
+    },
+    {
+     "big": "4",
+     "text": "vitórias seguidas, de setembro a outubro"
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "say": "Qual foi o melhor momento? | Comente aqui | e siga para ver jogos, placares e tudo mais!"
+  }
+ ]
+}

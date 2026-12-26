@@ -1,0 +1,190 @@
+{
+ "team": "Palmeiras",
+ "crest": "palmeiras",
+ "color": "#006437",
+ "date": "22/12/2026",
+ "profile": "@resenhas.fc.palmeiras",
+ "seconds": 60,
+ "style": "Português do Brasil. Locutor de futebol jovem, próximo do torcedor, ágil, sem gritar.",
+ "look": "lime",
+ "cover": {
+  "topics": [
+   "Palestrinas campeãs",
+   "Mercado e elenco",
+   "Paulistão 2027"
+  ],
+  "games": [
+   {
+    "when": "6 dez",
+    "home": "gremio",
+    "away": "palmeiras",
+    "score": [
+     1,
+     2
+    ]
+   },
+   {
+    "when": "2 dez",
+    "home": "palmeiras",
+    "away": "coritiba",
+    "score": [
+     1,
+     1
+    ]
+   },
+   {
+    "when": "28 nov",
+    "home": "palmeiras",
+    "away": "ar-estudiantes",
+    "score": [
+     1,
+     0
+    ]
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "type": "intro",
+   "say": "Fala, torcedor do Verdão! | Bora pro resumo do dia, | aqui na Resenha FC!"
+  },
+  {
+   "type": "big",
+   "big": "5º",
+   "title": "Palestrinas campeãs",
+   "say": "Palestrinas campeãs paulistas! | Viraram sobre a Ferroviária, | chegaram ao quinto título | e são tri seguidas.",
+   "lines": [
+    "Virada sobre a Ferroviária",
+    "Maior campeão do Paulistão Fem.",
+    "Tricampeonato consecutivo"
+   ]
+  },
+  {
+   "type": "list",
+   "title": "Mercado e elenco",
+   "say": "No elenco: | Lucas Barbosa, do Bragantino, está perto, mas faltam detalhes. | Por Danilo, o Verdão teria oferecido vinte milhões de euros. | E Jefté pegou dois anos de suspensão por doping.",
+   "items": [
+    {
+     "club": "Bragantino",
+     "name": "Lucas Barbosa",
+     "text": "Perto, mas faltam detalhes",
+     "crest": "bragantino"
+    },
+    {
+     "club": "Botafogo",
+     "name": "Danilo",
+     "text": "Oferta de 20 milhões de euros",
+     "crest": "botafogo"
+    },
+    {
+     "club": "Palmeiras",
+     "name": "Jefté",
+     "text": "Suspenso por 2 anos por doping",
+     "crest": "palmeiras"
+    }
+   ]
+  },
+  {
+   "type": "agenda",
+   "cup": "paulistao",
+   "title": "Paulistão 2027",
+   "say": "No Paulistão: | estreia dia nove de janeiro, às vinte e trinta, contra o Capivariano.",
+   "rows": [
+    {
+     "when": "9 jan",
+     "time": "20h30",
+     "home": "txt:Capivariano",
+     "away": "palmeiras"
+    },
+    {
+     "when": "13 jan",
+     "time": "19h30",
+     "home": "palmeiras",
+     "away": "santos"
+    },
+    {
+     "when": "16 jan",
+     "time": "20h30",
+     "home": "txt:Primavera",
+     "away": "palmeiras"
+    }
+   ]
+  },
+  {
+   "type": "agenda",
+   "cup": "copinha",
+   "title": "Copinha: a base em campo",
+   "say": "Na Copinha, da base: | estreia dia cinco de janeiro, às vinte e uma horas, contra o Pinheiro.",
+   "rows": [
+    {
+     "when": "5 jan",
+     "time": "21h",
+     "home": "palmeiras",
+     "away": "txt:Pinheiro"
+    },
+    {
+     "when": "8 jan",
+     "time": "21h",
+     "home": "palmeiras",
+     "away": "fc-cascavel"
+    },
+    {
+     "when": "11 jan",
+     "time": "19h",
+     "home": "palmeiras",
+     "away": "santa-cruz"
+    }
+   ]
+  },
+  {
+   "type": "agenda",
+   "cup": "calendario",
+   "title": "Calendário",
+   "say": "Em dois mil e vinte e sete: | dia vinte e quatro de janeiro, Supercopa contra o Flamengo. | Brasileirão dia vinte e sete, contra o Fortaleza; Recopa dia dezessete de fevereiro, contra o Boca Juniors. | Copa do Brasil a partir de vinte e quatro de fevereiro; Libertadores em abril.",
+   "parts": [
+    1,
+    2,
+    2
+   ],
+   "rows": [
+    {
+     "cup": "Supercopa",
+     "when": "24 jan",
+     "time": "16h",
+     "home": "flamengo",
+     "away": "palmeiras"
+    },
+    {
+     "cup": "Brasileirão",
+     "when": "27 jan",
+     "time": "",
+     "home": "palmeiras",
+     "away": "fortaleza"
+    },
+    {
+     "cup": "Recopa",
+     "when": "17 fev",
+     "time": "",
+     "home": "ar-boca-juniors",
+     "away": "palmeiras"
+    },
+    {
+     "cup": "Copa do Brasil",
+     "when": "24 fev",
+     "time": "",
+     "text": "Quinta fase, a partir do dia 24"
+    },
+    {
+     "cup": "Libertadores",
+     "when": "Abril",
+     "time": "",
+     "text": "Fase de grupos"
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "say": "Todo dia tem resumo do Verdão. | Siga a gente no Insta!"
+  }
+ ]
+}

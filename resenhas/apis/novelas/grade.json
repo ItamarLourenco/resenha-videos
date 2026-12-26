@@ -1,0 +1,102 @@
+{
+  "_help": [
+    "Resenha Novelas: the telenovelas the edition follows. Edit by hand; novelas.py reads it on every run.",
+    "kind: new (inédita), rerun (reprise) or streaming. status: on_air, upcoming (not on air yet: shows in 'Próxima data') or ended.",
+    "time: when it starts, as the networks say it ('21h20'); days: seg-sab, seg-sex or streaming. null: novelas.py takes them from the official summaries (cache/grade.json).",
+    "premiere / finale (YYYY-MM-DD): leave null and novelas.py looks for them in the news (cache/grade.json); a date here always wins.",
+    "next: the slug of the novela that takes the slot after this one. color: the badge color, used when there is no image.",
+    "image: where the novela's picture came from (the file is resenhas/marcas/novelas/imagens/<slug>.jpg; selos.py turns it into the badge). image_fit: cover (a photo, cropped to fill) or contain (a logo, whole, the default).",
+    "search: how the headlines name it, when not just the name. tvpop: the title TV Pop uses for the official chapter summaries.",
+    "novelas.py prints, and puts in 'discovered', novelas found in the news that are not here: add them when they matter."
+  ],
+  "telenovelas": [
+    {
+      "slug": "a-nobreza-do-amor", "name": "A Nobreza do Amor", "network": "Globo", "slot": "Novela das 18h",
+      "time": "18h25", "days": "seg-sab", "kind": "new", "status": "on_air",
+      "premiere": null, "finale": null, "next": "la-na-minha-terra", "color": "#d97706", "image": "https://pt.wikipedia.org/wiki/A_Nobreza_do_Amor"
+    },
+    {
+      "slug": "por-voce", "name": "Por Você", "network": "Globo", "slot": "Novela das 19h",
+      "time": null, "days": "seg-sab", "kind": "new", "status": "on_air",
+      "premiere": null, "finale": null, "next": "elas-que-lutem", "color": "#0ea5e9", "image": "https://pt.wikipedia.org/wiki/Por_Você"
+    },
+    {
+      "slug": "quem-ama-cuida", "name": "Quem Ama Cuida", "network": "Globo", "slot": "Novela das 21h",
+      "time": null, "days": "seg-sab", "kind": "new", "status": "on_air",
+      "premiere": null, "finale": null, "next": "avenida-brasil-2", "color": "#be123c", "image": "https://pt.wikipedia.org/wiki/Quem_Ama_Cuida"
+    },
+    {
+      "slug": "avenida-brasil", "name": "Avenida Brasil", "network": "Globo", "slot": "Vale a Pena Ver de Novo",
+      "time": "17h25", "days": "seg-sex", "kind": "rerun", "status": "on_air",
+      "premiere": null, "finale": null, "next": "a-dona-do-pedaco", "color": "#16a34a", "image": "https://pt.wikipedia.org/wiki/Avenida_Brasil_(telenovela)"
+    },
+    {
+      "slug": "roque-santeiro", "name": "Roque Santeiro", "network": "Globo", "slot": "Edição Especial",
+      "time": "14h45", "days": "seg-sab", "kind": "rerun", "status": "on_air",
+      "premiere": null, "finale": null, "next": null, "color": "#a16207", "image": "https://pt.wikipedia.org/wiki/Roque_Santeiro"
+    },
+    {
+      "slug": "reis", "name": "Reis", "network": "Record", "slot": "Série bíblica",
+      "time": null, "days": null, "kind": "new", "status": "on_air",
+      "premiere": null, "finale": null, "next": null, "color": "#7c3aed", "image": "https://pt.wikipedia.org/wiki/Reis_(série_de_televisão)",
+      "search": ["\"Reis\" Record", "\"Reis – A Emboscada\"", "\"Reis - A Emboscada\""]
+    },
+    {
+      "slug": "iludida", "name": "Iludida", "network": "Record", "slot": "Novela turca",
+      "time": "21h", "days": "seg-sex", "kind": "new", "status": "on_air",
+      "premiere": null, "finale": null, "next": null, "color": "#db2777", "image": "https://pt.wikipedia.org/wiki/Sadakatsiz", "image_fit": "cover"
+    },
+    {
+      "slug": "amor-valente", "name": "Amor Valente", "network": "SBT", "slot": "Novela mexicana",
+      "time": null, "days": null, "kind": "new", "status": "on_air",
+      "premiere": null, "finale": null, "next": null, "color": "#2563eb", "image": "https://resumodasnovelas.ig.com.br/resumo-amor-valente-proximos-capitulos-da-novela/"
+    },
+    {
+      "slug": "a-desalmada", "name": "A Desalmada", "network": "SBT", "slot": "Novela da tarde",
+      "time": null, "days": null, "kind": "rerun", "status": "on_air",
+      "premiere": null, "finale": null, "next": null, "color": "#475569", "image": "https://www.tvpop.com.br/399332/"
+    },
+    {
+      "slug": "marimar", "name": "Marimar", "network": "SBT", "slot": "Novela da tarde",
+      "time": null, "days": null, "kind": "rerun", "status": "on_air",
+      "premiere": null, "finale": null, "next": null, "color": "#0d9488", "image": "https://pt.wikipedia.org/wiki/Marimar"
+    },
+    {
+      "slug": "guerra-das-rosas", "name": "Guerra das Rosas", "network": "Band", "slot": "Novela turca",
+      "time": "20h30", "days": "seg-sex", "kind": "new", "status": "on_air",
+      "premiere": null, "finale": null, "next": null, "color": "#e11d48", "image": "https://resumodasnovelas.ig.com.br/resumo-guerra-das-rosas/"
+    },
+    {
+      "slug": "deha", "name": "Deha", "network": "Globoplay", "slot": "Streaming",
+      "time": null, "days": "streaming", "kind": "streaming", "status": "on_air",
+      "premiere": null, "finale": null, "next": null, "color": "#9333ea", "image": "https://www.terra.com.br/diversao/tv/novela-turca-que-venceu-mania-de-voce-no-emmy-estreia", "image_fit": "cover",
+      "search": ["Deha novela turca", "Deha Globoplay"]
+    },
+    {
+      "slug": "colisao", "name": "Colisão", "network": "HBO Max", "slot": "Streaming",
+      "time": null, "days": "streaming", "kind": "streaming", "status": "on_air",
+      "premiere": null, "finale": null, "next": null, "color": "#4f46e5", "image": "https://www.tvpop.com.br/382566/", "image_fit": "cover",
+      "search": ["\"Colisão\" HBO Max", "\"Colisão\" novela"]
+    },
+    {
+      "slug": "la-na-minha-terra", "name": "Lá na Minha Terra", "network": "Globo", "slot": "Novela das 18h",
+      "time": null, "days": null, "kind": "new", "status": "upcoming",
+      "premiere": null, "finale": null, "next": null, "color": "#ca8a04", "image": "https://pt.wikipedia.org/wiki/Lá_na_Minha_Terra"
+    },
+    {
+      "slug": "elas-que-lutem", "name": "Elas que Lutem", "network": "Globo", "slot": "Novela das 19h",
+      "time": null, "days": null, "kind": "new", "status": "upcoming",
+      "premiere": null, "finale": null, "next": null, "color": "#f97316", "image": "https://oglobo.globo.com/play/novelas/noticia/2026/10/28/", "image_fit": "cover"
+    },
+    {
+      "slug": "avenida-brasil-2", "name": "Avenida Brasil 2", "network": "Globo", "slot": "Novela das 21h",
+      "time": null, "days": null, "kind": "new", "status": "upcoming",
+      "premiere": null, "finale": null, "next": null, "color": "#15803d", "image": "https://portalleodias.com/colunas/carla-bittencourt/", "image_fit": "cover"
+    },
+    {
+      "slug": "a-dona-do-pedaco", "name": "A Dona do Pedaço", "network": "Globo", "slot": "Vale a Pena Ver de Novo",
+      "time": null, "days": null, "kind": "rerun", "status": "upcoming",
+      "premiere": null, "finale": null, "next": null, "color": "#c026d3", "image": "https://pt.wikipedia.org/wiki/A_Dona_do_Pedaço"
+    }
+  ]
+}

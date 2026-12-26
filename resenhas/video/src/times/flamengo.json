@@ -1,0 +1,177 @@
+{
+ "team": "Flamengo",
+ "crest": "flamengo",
+ "color": "#C8102E",
+ "date": "23/12/2026",
+ "profile": "@resenhas.fc.flamengo",
+ "seconds": 60,
+ "style": "Português do Brasil. Locutor de futebol jovem, próximo do torcedor, ágil, sem gritar.",
+ "cover": {
+  "topics": [
+   "Luiz Araújo e o Grêmio",
+   "Yuri Alberto e Everton Ribeiro",
+   "Joaquín Papa volta ao Uruguai"
+  ],
+  "games": [
+   {
+    "when": "2 dez",
+    "home": "flamengo",
+    "away": "chapecoense",
+    "score": [
+     0,
+     0
+    ]
+   },
+   {
+    "when": "29 nov",
+    "home": "coritiba",
+    "away": "flamengo",
+    "score": [
+     2,
+     2
+    ]
+   },
+   {
+    "when": "21 nov",
+    "home": "palmeiras",
+    "away": "flamengo",
+    "score": [
+     1,
+     1
+    ]
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "type": "intro",
+   "say": "Fala, torcedor do Mengão! | Bora pro resumo do dia, | aqui na Resenha FC!"
+  },
+  {
+   "type": "list",
+   "title": "Luiz Araújo e o Grêmio",
+   "say": "Luiz Araújo pode ir para o Grêmio. | Os clubes negociam troca, em meio ao luto dele pelo irmão. | O jovem Pedro Gabriel entra na conversa.",
+   "items": [
+    {
+     "club": "Flamengo",
+     "name": "Luiz Araújo",
+     "text": "Troca com o Grêmio em negociação",
+     "crest": "flamengo"
+    },
+    {
+     "club": "Grêmio",
+     "name": "Pedro Gabriel",
+     "text": "Jovem citado na negociação",
+     "crest": "gremio"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "title": "Yuri Alberto e Everton Ribeiro",
+   "say": "Um alvo e um desejo de volta. | Yuri Alberto teria pedida alta e prioriza Europa. | Everton Ribeiro sonha em voltar em dois mil e vinte e sete.",
+   "items": [
+    {
+     "club": "Flamengo",
+     "name": "Yuri Alberto",
+     "text": "Salário alto dificulta acerto",
+     "crest": "flamengo"
+    },
+    {
+     "club": "Bahia",
+     "name": "Everton Ribeiro",
+     "text": "Quer voltar ao Flamengo em 2027",
+     "crest": "bahia"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "title": "Joaquín Papa volta ao Uruguai",
+   "say": "O planejamento segue em andamento. | Joaquín Papa voltou ao Uruguai. | Barroca achou as reuniões produtivas.",
+   "items": [
+    {
+     "club": "Flamengo",
+     "name": "Joaquín Papa",
+     "text": "Concluiu 1ª etapa presencial",
+     "crest": "flamengo"
+    },
+    {
+     "club": "Flamengo",
+     "name": "Barroca",
+     "text": "\"Reuniões produtivas\"",
+     "crest": "flamengo"
+    }
+   ]
+  },
+  {
+   "type": "agenda",
+   "cup": "carioca",
+   "title": "Carioca 2027: estreia",
+   "say": "Carioca. | Estreia treze ou catorze de janeiro: Boavista. | Depois, Portuguesa-RJ dezesseis ou dezessete, Americano vinte ou vinte e um.",
+   "rows": [
+    {
+     "when": "13 ou 14 jan",
+     "time": "",
+     "home": "flamengo",
+     "away": "txt:Boavista"
+    },
+    {
+     "when": "16 ou 17 jan",
+     "time": "",
+     "home": "portuguesa-rj",
+     "away": "flamengo"
+    },
+    {
+     "when": "20 ou 21 jan",
+     "time": "",
+     "home": "txt:Americano",
+     "away": "flamengo"
+    }
+   ]
+  },
+  {
+   "type": "agenda",
+   "cup": "calendario",
+   "title": "Calendário",
+   "say": "Agenda de dois mil e vinte e sete. | Dia vinte e quatro de janeiro, Supercopa contra o Palmeiras. | Brasileirão dia vinte e sete contra o Vila Nova; Copa do Brasil a partir de vinte e quatro de fevereiro. | Libertadores em abril.",
+   "parts": [
+    1,
+    2,
+    1
+   ],
+   "rows": [
+    {
+     "cup": "Supercopa",
+     "when": "24 jan",
+     "time": "16h",
+     "home": "flamengo",
+     "away": "palmeiras"
+    },
+    {
+     "cup": "Brasileirão",
+     "when": "27 jan",
+     "time": "",
+     "home": "vila-nova",
+     "away": "flamengo"
+    },
+    {
+     "cup": "Copa do Brasil",
+     "when": "24 fev",
+     "time": "",
+     "text": "Quinta fase, a partir do dia 24"
+    },
+    {
+     "cup": "Libertadores",
+     "when": "Abril",
+     "time": "",
+     "text": "Fase de grupos"
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "say": "Todo dia tem resumo do Mengão. | Siga a gente no Insta!"
+  }
+ ]
+}

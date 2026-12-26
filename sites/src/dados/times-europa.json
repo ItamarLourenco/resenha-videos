@@ -1,0 +1,1680 @@
+[
+ {
+  "nome": "Manchester City",
+  "slug": "manchester-city",
+  "cor": "#99C5EA",
+  "espn": "382",
+  "uf": "ING",
+  "escudo": "eu-manchester-city",
+  "serie": "ING",
+  "apelidos": [
+   "City",
+   "Citizens"
+  ],
+  "busca": "Manchester City",
+  "ge": null
+ },
+ {
+  "nome": "Arsenal",
+  "slug": "arsenal",
+  "cor": "#E20520",
+  "espn": "359",
+  "uf": "ING",
+  "escudo": "eu-arsenal",
+  "serie": "ING",
+  "apelidos": [
+   "Gunners"
+  ],
+  "busca": "\"Arsenal\" Premier League OR \"Arsenal\" Gunners OR \"Arsenal\" Arteta",
+  "ge": null
+ },
+ {
+  "nome": "Liverpool",
+  "slug": "liverpool",
+  "cor": "#D11317",
+  "espn": "364",
+  "uf": "ING",
+  "escudo": "eu-liverpool",
+  "serie": "ING",
+  "apelidos": [
+   "Reds"
+  ],
+  "busca": "Liverpool",
+  "ge": null,
+  "escuro": true
+ },
+ {
+  "nome": "Chelsea",
+  "slug": "chelsea",
+  "cor": "#144992",
+  "espn": "363",
+  "uf": "ING",
+  "escudo": "eu-chelsea",
+  "serie": "ING",
+  "apelidos": [
+   "Blues"
+  ],
+  "busca": "Chelsea",
+  "ge": null
+ },
+ {
+  "nome": "Manchester United",
+  "slug": "manchester-united",
+  "cor": "#DA020E",
+  "espn": "360",
+  "uf": "ING",
+  "escudo": "eu-manchester-united",
+  "serie": "ING",
+  "apelidos": [
+   "United",
+   "Man Utd",
+   "Red Devils"
+  ],
+  "busca": "Manchester United",
+  "ge": null
+ },
+ {
+  "nome": "Tottenham",
+  "slug": "tottenham",
+  "cor": "#2B2B2B",
+  "espn": "367",
+  "uf": "ING",
+  "escudo": "eu-tottenham",
+  "serie": "ING",
+  "apelidos": [
+   "Spurs"
+  ],
+  "busca": "Tottenham",
+  "ge": null,
+  "escuro": true
+ },
+ {
+  "nome": "Newcastle",
+  "slug": "newcastle",
+  "cor": "#2B2B2B",
+  "espn": "361",
+  "uf": "ING",
+  "escudo": "eu-newcastle",
+  "serie": "ING",
+  "apelidos": [
+   "Magpies"
+  ],
+  "busca": "Newcastle",
+  "ge": null,
+  "escuro": true
+ },
+ {
+  "nome": "Aston Villa",
+  "slug": "aston-villa",
+  "cor": "#660E36",
+  "espn": "362",
+  "uf": "ING",
+  "escudo": "eu-aston-villa",
+  "serie": "ING",
+  "apelidos": [
+   "Villa"
+  ],
+  "busca": "Aston Villa",
+  "ge": null
+ },
+ {
+  "nome": "Real Madrid",
+  "slug": "real-madrid",
+  "cor": "#00529F",
+  "espn": "86",
+  "uf": "ESP",
+  "escudo": "eu-real-madrid",
+  "serie": "ESP",
+  "apelidos": [
+   "Real",
+   "Merengue"
+  ],
+  "busca": "Real Madrid",
+  "ge": null
+ },
+ {
+  "nome": "Barcelona",
+  "slug": "barcelona",
+  "cor": "#990000",
+  "espn": "83",
+  "uf": "ESP",
+  "escudo": "eu-barcelona",
+  "serie": "ESP",
+  "apelidos": [
+   "Barça",
+   "Barca"
+  ],
+  "busca": "\"Barcelona\" futebol OR \"Barça\"",
+  "ge": null
+ },
+ {
+  "nome": "Atlético de Madrid",
+  "slug": "atletico-de-madrid",
+  "cor": "#CA3624",
+  "espn": "1068",
+  "uf": "ESP",
+  "escudo": "eu-atletico-de-madrid",
+  "serie": "ESP",
+  "apelidos": [
+   "Atleti",
+   "Colchoneros"
+  ],
+  "busca": "Atlético de Madrid",
+  "ge": null
+ },
+ {
+  "nome": "Sevilla",
+  "slug": "sevilla",
+  "cor": "#D81022",
+  "espn": "243",
+  "uf": "ESP",
+  "escudo": "eu-sevilla",
+  "serie": "ESP",
+  "apelidos": [
+   "Sevilha"
+  ],
+  "busca": "\"Sevilla\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Real Betis",
+  "slug": "real-betis",
+  "cor": "#288A00",
+  "espn": "244",
+  "uf": "ESP",
+  "escudo": "eu-real-betis",
+  "serie": "ESP",
+  "apelidos": [
+   "Betis"
+  ],
+  "busca": "Betis",
+  "ge": null
+ },
+ {
+  "nome": "Villarreal",
+  "slug": "villarreal",
+  "cor": "#FFFF00",
+  "espn": "102",
+  "uf": "ESP",
+  "escudo": "eu-villarreal",
+  "serie": "ESP",
+  "apelidos": [
+   "Submarino Amarelo"
+  ],
+  "busca": "Villarreal",
+  "ge": null
+ },
+ {
+  "nome": "Athletic Bilbao",
+  "slug": "athletic-bilbao",
+  "cor": "#C8142F",
+  "espn": "93",
+  "uf": "ESP",
+  "escudo": "eu-athletic-bilbao",
+  "serie": "ESP",
+  "apelidos": [
+   "Athletic",
+   "Bilbao"
+  ],
+  "busca": "\"Athletic Bilbao\" OR \"Athletic Club\"",
+  "ge": null
+ },
+ {
+  "nome": "Inter de Milão",
+  "slug": "inter-de-milao",
+  "cor": "#00239C",
+  "espn": "110",
+  "uf": "ITA",
+  "escudo": "eu-inter-de-milao",
+  "serie": "ITA",
+  "apelidos": [
+   "Inter",
+   "Nerazzurri"
+  ],
+  "busca": "\"Inter de Milão\" OR \"Internazionale\"",
+  "ge": null,
+  "escuro": true
+ },
+ {
+  "nome": "Milan",
+  "slug": "milan",
+  "cor": "#E4002B",
+  "espn": "103",
+  "uf": "ITA",
+  "escudo": "eu-milan",
+  "serie": "ITA",
+  "apelidos": [
+   "AC Milan",
+   "Rossoneri"
+  ],
+  "busca": "\"Milan\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Juventus",
+  "slug": "juventus",
+  "cor": "#2B2B2B",
+  "espn": "111",
+  "uf": "ITA",
+  "escudo": "eu-juventus",
+  "serie": "ITA",
+  "apelidos": [
+   "Juve",
+   "Velha Senhora"
+  ],
+  "busca": "Juventus",
+  "ge": null,
+  "escuro": true
+ },
+ {
+  "nome": "Napoli",
+  "slug": "napoli",
+  "cor": "#0677D2",
+  "espn": "114",
+  "uf": "ITA",
+  "escudo": "eu-napoli",
+  "serie": "ITA",
+  "apelidos": [
+   "Nápoles"
+  ],
+  "busca": "Napoli",
+  "ge": null
+ },
+ {
+  "nome": "Roma",
+  "slug": "roma",
+  "cor": "#990A2C",
+  "espn": "104",
+  "uf": "ITA",
+  "escudo": "eu-roma",
+  "serie": "ITA",
+  "apelidos": [
+   "AS Roma",
+   "Giallorossi"
+  ],
+  "busca": "\"Roma\" futebol",
+  "ge": null,
+  "escuro": true
+ },
+ {
+  "nome": "Lazio",
+  "slug": "lazio",
+  "cor": "#74BDE7",
+  "espn": "112",
+  "uf": "ITA",
+  "escudo": "eu-lazio",
+  "serie": "ITA",
+  "apelidos": [
+   "Biancocelesti"
+  ],
+  "busca": "Lazio",
+  "ge": null,
+  "escuro": true
+ },
+ {
+  "nome": "Atalanta",
+  "slug": "atalanta",
+  "cor": "#1157BF",
+  "espn": "105",
+  "uf": "ITA",
+  "escudo": "eu-atalanta",
+  "serie": "ITA",
+  "apelidos": [
+   "Dea"
+  ],
+  "busca": "Atalanta",
+  "ge": null,
+  "escuro": true
+ },
+ {
+  "nome": "Fiorentina",
+  "slug": "fiorentina",
+  "cor": "#4C1D84",
+  "espn": "109",
+  "uf": "ITA",
+  "escudo": "eu-fiorentina",
+  "serie": "ITA",
+  "apelidos": [
+   "Viola"
+  ],
+  "busca": "Fiorentina",
+  "ge": null
+ },
+ {
+  "nome": "Bayern de Munique",
+  "slug": "bayern-de-munique",
+  "cor": "#DC052D",
+  "espn": "132",
+  "uf": "ALE",
+  "escudo": "eu-bayern-de-munique",
+  "serie": "ALE",
+  "apelidos": [
+   "Bayern",
+   "Bavaros"
+  ],
+  "busca": "Bayern de Munique",
+  "ge": null
+ },
+ {
+  "nome": "Borussia Dortmund",
+  "slug": "borussia-dortmund",
+  "cor": "#FFEE00",
+  "espn": "124",
+  "uf": "ALE",
+  "escudo": "eu-borussia-dortmund",
+  "serie": "ALE",
+  "apelidos": [
+   "Dortmund",
+   "BVB"
+  ],
+  "busca": "Borussia Dortmund",
+  "ge": null
+ },
+ {
+  "nome": "Bayer Leverkusen",
+  "slug": "bayer-leverkusen",
+  "cor": "#DA0308",
+  "espn": "131",
+  "uf": "ALE",
+  "escudo": "eu-bayer-leverkusen",
+  "serie": "ALE",
+  "apelidos": [
+   "Leverkusen"
+  ],
+  "busca": "Bayer Leverkusen",
+  "ge": null
+ },
+ {
+  "nome": "RB Leipzig",
+  "slug": "rb-leipzig",
+  "cor": "#740C14",
+  "espn": "11420",
+  "uf": "ALE",
+  "escudo": "eu-rb-leipzig",
+  "serie": "ALE",
+  "apelidos": [
+   "Leipzig"
+  ],
+  "busca": "RB Leipzig",
+  "ge": null
+ },
+ {
+  "nome": "PSG",
+  "slug": "psg",
+  "cor": "#011F68",
+  "espn": "160",
+  "uf": "FRA",
+  "escudo": "eu-psg",
+  "serie": "FRA",
+  "apelidos": [
+   "Paris Saint-Germain",
+   "Paris"
+  ],
+  "busca": "\"PSG\" OR \"Paris Saint-Germain\"",
+  "ge": null
+ },
+ {
+  "nome": "Olympique de Marselha",
+  "slug": "olympique-de-marselha",
+  "cor": "#2FAEE0",
+  "espn": "176",
+  "uf": "FRA",
+  "escudo": "eu-olympique-de-marselha",
+  "serie": "FRA",
+  "apelidos": [
+   "Marselha",
+   "OM"
+  ],
+  "busca": "\"Olympique de Marselha\" OR \"Olympique de Marseille\"",
+  "ge": null
+ },
+ {
+  "nome": "Lyon",
+  "slug": "lyon",
+  "cor": "#1B3F8B",
+  "espn": "167",
+  "uf": "FRA",
+  "escudo": "eu-lyon",
+  "serie": "FRA",
+  "apelidos": [
+   "Olympique Lyonnais",
+   "OL"
+  ],
+  "busca": "\"Lyon\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Monaco",
+  "slug": "monaco",
+  "cor": "#E91514",
+  "espn": "174",
+  "uf": "FRA",
+  "escudo": "eu-monaco",
+  "serie": "FRA",
+  "apelidos": [
+   "AS Monaco"
+  ],
+  "busca": "\"Monaco\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Benfica",
+  "slug": "benfica",
+  "cor": "#CA281D",
+  "espn": "1929",
+  "uf": "POR",
+  "escudo": "eu-benfica",
+  "serie": "POR",
+  "apelidos": [
+   "Encarnados",
+   "Águias"
+  ],
+  "busca": "Benfica",
+  "ge": null
+ },
+ {
+  "nome": "Porto",
+  "slug": "porto",
+  "cor": "#0000DD",
+  "espn": "437",
+  "uf": "POR",
+  "escudo": "eu-porto",
+  "serie": "POR",
+  "apelidos": [
+   "FC Porto",
+   "Dragões"
+  ],
+  "busca": "\"FC Porto\"",
+  "ge": null
+ },
+ {
+  "nome": "Sporting",
+  "slug": "sporting",
+  "cor": "#008127",
+  "espn": "2250",
+  "uf": "POR",
+  "escudo": "eu-sporting",
+  "serie": "POR",
+  "apelidos": [
+   "Sporting CP",
+   "Leões"
+  ],
+  "busca": "\"Sporting CP\" OR \"Sporting de Lisboa\"",
+  "ge": null,
+  "escuro": true
+ },
+ {
+  "nome": "Braga",
+  "slug": "braga",
+  "cor": "#DE1F26",
+  "espn": "2994",
+  "uf": "POR",
+  "escudo": "eu-braga",
+  "serie": "POR",
+  "apelidos": [
+   "SC Braga",
+   "Arsenalistas"
+  ],
+  "busca": "\"SC Braga\" OR \"Sporting de Braga\"",
+  "ge": null,
+  "escuro": true
+ },
+ {
+  "nome": "Brighton",
+  "slug": "brighton",
+  "cor": "#0606FA",
+  "espn": "331",
+  "uf": "ING",
+  "escudo": "eu-brighton",
+  "serie": "ING",
+  "apelidos": [
+   "Seagulls",
+   "Gaivotas"
+  ],
+  "busca": "\"Brighton\" Premier League OR \"Brighton\" futebol",
+  "ge": null,
+  "escuro": true
+ },
+ {
+  "nome": "Brentford",
+  "slug": "brentford",
+  "cor": "#F42727",
+  "espn": "337",
+  "uf": "ING",
+  "escudo": "eu-brentford",
+  "serie": "ING",
+  "apelidos": [
+   "Bees",
+   "Abelhas"
+  ],
+  "busca": "\"Brentford\" Premier League OR \"Brentford\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Leeds",
+  "slug": "leeds",
+  "cor": "#FFCD00",
+  "espn": "357",
+  "uf": "ING",
+  "escudo": "eu-leeds",
+  "serie": "ING",
+  "apelidos": [
+   "Leeds United",
+   "Whites"
+  ],
+  "busca": "\"Leeds\" Premier League OR \"Leeds\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Hull",
+  "slug": "hull",
+  "cor": "#F28800",
+  "espn": "306",
+  "uf": "ING",
+  "escudo": "eu-hull",
+  "serie": "ING",
+  "apelidos": [
+   "Hull City",
+   "Tigers"
+  ],
+  "busca": "\"Hull\" Premier League OR \"Hull\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Everton",
+  "slug": "everton",
+  "cor": "#0606FA",
+  "espn": "368",
+  "uf": "ING",
+  "escudo": "eu-everton",
+  "serie": "ING",
+  "apelidos": [
+   "Toffees"
+  ],
+  "busca": "\"Everton\" Premier League OR \"Everton\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Ipswich",
+  "slug": "ipswich",
+  "cor": "#0000FA",
+  "espn": "373",
+  "uf": "ING",
+  "escudo": "eu-ipswich",
+  "serie": "ING",
+  "apelidos": [
+   "Ipswich Town",
+   "Tractor Boys"
+  ],
+  "busca": "\"Ipswich\" Premier League OR \"Ipswich\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Bournemouth",
+  "slug": "bournemouth",
+  "cor": "#F42727",
+  "espn": "349",
+  "uf": "ING",
+  "escudo": "eu-bournemouth",
+  "serie": "ING",
+  "apelidos": [
+   "Cherries"
+  ],
+  "busca": "\"Bournemouth\" Premier League OR \"Bournemouth\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Fulham",
+  "slug": "fulham",
+  "cor": "#CC0000",
+  "espn": "370",
+  "uf": "ING",
+  "escudo": "eu-fulham",
+  "serie": "ING",
+  "apelidos": [
+   "Cottagers"
+  ],
+  "busca": "\"Fulham\" Premier League OR \"Fulham\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Crystal Palace",
+  "slug": "crystal-palace",
+  "cor": "#0202FB",
+  "espn": "384",
+  "uf": "ING",
+  "escudo": "eu-crystal-palace",
+  "serie": "ING",
+  "apelidos": [
+   "Palace",
+   "Eagles"
+  ],
+  "busca": "\"Crystal Palace\" Premier League OR \"Crystal Palace\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Nottingham Forest",
+  "slug": "nottingham-forest",
+  "cor": "#C8102E",
+  "espn": "393",
+  "uf": "ING",
+  "escudo": "eu-nottingham-forest",
+  "serie": "ING",
+  "apelidos": [
+   "Forest"
+  ],
+  "busca": "\"Nottingham Forest\" Premier League OR \"Nottingham Forest\" futebol",
+  "ge": null,
+  "escuro": true
+ },
+ {
+  "nome": "Coventry",
+  "slug": "coventry",
+  "cor": "#87CCED",
+  "espn": "388",
+  "uf": "ING",
+  "escudo": "eu-coventry",
+  "serie": "ING",
+  "apelidos": [
+   "Coventry City",
+   "Sky Blues"
+  ],
+  "busca": "\"Coventry\" Premier League OR \"Coventry\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Sunderland",
+  "slug": "sunderland",
+  "cor": "#EB172B",
+  "espn": "366",
+  "uf": "ING",
+  "escudo": "eu-sunderland",
+  "serie": "ING",
+  "apelidos": [
+   "Black Cats"
+  ],
+  "busca": "\"Sunderland\" Premier League OR \"Sunderland\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Real Sociedad",
+  "slug": "real-sociedad",
+  "cor": "#3366CC",
+  "espn": "89",
+  "uf": "ESP",
+  "escudo": "eu-real-sociedad",
+  "serie": "ESP",
+  "apelidos": [
+   "La Real",
+   "Txuri-urdin"
+  ],
+  "busca": "\"Real Sociedad\" La Liga OR \"Real Sociedad\" futebol",
+  "ge": null,
+  "escuro": true
+ },
+ {
+  "nome": "Alavés",
+  "slug": "alaves",
+  "cor": "#0000FF",
+  "espn": "96",
+  "uf": "ESP",
+  "escudo": "eu-alaves",
+  "serie": "ESP",
+  "apelidos": [
+   "Deportivo Alavés",
+   "Babazorros"
+  ],
+  "busca": "\"Alavés\" La Liga OR \"Alavés\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Celta de Vigo",
+  "slug": "celta-de-vigo",
+  "cor": "#6CACE4",
+  "espn": "85",
+  "uf": "ESP",
+  "escudo": "eu-celta-de-vigo",
+  "serie": "ESP",
+  "apelidos": [
+   "Celta",
+   "Celtiñas"
+  ],
+  "busca": "\"Celta de Vigo\" La Liga OR \"Celta de Vigo\" futebol",
+  "ge": null,
+  "escuro": true
+ },
+ {
+  "nome": "Deportivo La Coruña",
+  "slug": "deportivo-la-coruna",
+  "cor": "#3366CC",
+  "espn": "90",
+  "uf": "ESP",
+  "escudo": "eu-deportivo-la-coruna",
+  "serie": "ESP",
+  "apelidos": [
+   "Deportivo",
+   "Depor"
+  ],
+  "busca": "\"Deportivo La Coruña\" La Liga OR \"Deportivo La Coruña\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Osasuna",
+  "slug": "osasuna",
+  "cor": "#CD0000",
+  "espn": "97",
+  "uf": "ESP",
+  "escudo": "eu-osasuna",
+  "serie": "ESP",
+  "apelidos": [
+   "Rojillos"
+  ],
+  "busca": "\"Osasuna\" La Liga OR \"Osasuna\" futebol",
+  "ge": null,
+  "escuro": true
+ },
+ {
+  "nome": "Racing Santander",
+  "slug": "racing-santander",
+  "cor": "#3B6C1A",
+  "espn": "87",
+  "uf": "ESP",
+  "escudo": "eu-racing-santander",
+  "serie": "ESP",
+  "apelidos": [
+   "Racing"
+  ],
+  "busca": "\"Racing Santander\" La Liga OR \"Racing Santander\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Levante",
+  "slug": "levante",
+  "cor": "#C8142F",
+  "espn": "1538",
+  "uf": "ESP",
+  "escudo": "eu-levante",
+  "serie": "ESP",
+  "apelidos": [
+   "Granotas"
+  ],
+  "busca": "\"Levante\" La Liga OR \"Levante\" futebol",
+  "ge": null,
+  "escuro": true
+ },
+ {
+  "nome": "Elche",
+  "slug": "elche",
+  "cor": "#288A00",
+  "espn": "3751",
+  "uf": "ESP",
+  "escudo": "eu-elche",
+  "serie": "ESP",
+  "apelidos": [
+   "Franjiverdes"
+  ],
+  "busca": "\"Elche\" La Liga OR \"Elche\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Rayo Vallecano",
+  "slug": "rayo-vallecano",
+  "cor": "#CD0000",
+  "espn": "101",
+  "uf": "ESP",
+  "escudo": "eu-rayo-vallecano",
+  "serie": "ESP",
+  "apelidos": [
+   "Rayo"
+  ],
+  "busca": "\"Rayo Vallecano\" La Liga OR \"Rayo Vallecano\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Getafe",
+  "slug": "getafe",
+  "cor": "#0000FF",
+  "espn": "2922",
+  "uf": "ESP",
+  "escudo": "eu-getafe",
+  "serie": "ESP",
+  "apelidos": [
+   "Azulones"
+  ],
+  "busca": "\"Getafe\" La Liga OR \"Getafe\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Espanyol",
+  "slug": "espanyol",
+  "cor": "#3366CC",
+  "espn": "88",
+  "uf": "ESP",
+  "escudo": "eu-espanyol",
+  "serie": "ESP",
+  "apelidos": [
+   "Periquitos"
+  ],
+  "busca": "\"Espanyol\" La Liga OR \"Espanyol\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Valencia",
+  "slug": "valencia",
+  "cor": "#FF6F00",
+  "espn": "94",
+  "uf": "ESP",
+  "escudo": "eu-valencia",
+  "serie": "ESP",
+  "apelidos": [
+   "Che",
+   "Morcegos"
+  ],
+  "busca": "\"Valencia\" La Liga OR \"Valencia\" futebol",
+  "ge": null,
+  "escuro": true
+ },
+ {
+  "nome": "Málaga",
+  "slug": "malaga",
+  "cor": "#D19CA4",
+  "espn": "99",
+  "uf": "ESP",
+  "escudo": "eu-malaga",
+  "serie": "ESP",
+  "apelidos": [
+   "Boquerones"
+  ],
+  "busca": "\"Málaga\" La Liga OR \"Málaga\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Como",
+  "slug": "como",
+  "cor": "#4169E1",
+  "espn": "2572",
+  "uf": "ITA",
+  "escudo": "eu-como",
+  "serie": "ITA",
+  "apelidos": [
+   "Como 1907",
+   "Lariani"
+  ],
+  "busca": "\"Como\" Serie A OR \"Como\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Frosinone",
+  "slug": "frosinone",
+  "cor": "#FACF08",
+  "espn": "4057",
+  "uf": "ITA",
+  "escudo": "eu-frosinone",
+  "serie": "ITA",
+  "apelidos": [
+   "Canarini"
+  ],
+  "busca": "\"Frosinone\" Serie A OR \"Frosinone\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Torino",
+  "slug": "torino",
+  "cor": "#9F0000",
+  "espn": "239",
+  "uf": "ITA",
+  "escudo": "eu-torino",
+  "serie": "ITA",
+  "apelidos": [
+   "Toro",
+   "Granata"
+  ],
+  "busca": "\"Torino\" Serie A OR \"Torino\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Cagliari",
+  "slug": "cagliari",
+  "cor": "#282846",
+  "espn": "2925",
+  "uf": "ITA",
+  "escudo": "eu-cagliari",
+  "serie": "ITA",
+  "apelidos": [
+   "Rossoblù",
+   "Isolani"
+  ],
+  "busca": "\"Cagliari\" Serie A OR \"Cagliari\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Lecce",
+  "slug": "lecce",
+  "cor": "#FCED0B",
+  "espn": "113",
+  "uf": "ITA",
+  "escudo": "eu-lecce",
+  "serie": "ITA",
+  "apelidos": [
+   "Giallorossi"
+  ],
+  "busca": "\"Lecce\" Serie A OR \"Lecce\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Bologna",
+  "slug": "bologna",
+  "cor": "#A21C26",
+  "espn": "107",
+  "uf": "ITA",
+  "escudo": "eu-bologna",
+  "serie": "ITA",
+  "apelidos": [
+   "Rossoblù"
+  ],
+  "busca": "\"Bologna\" Serie A OR \"Bologna\" futebol",
+  "ge": null,
+  "escuro": true
+ },
+ {
+  "nome": "Sassuolo",
+  "slug": "sassuolo",
+  "cor": "#0FA653",
+  "espn": "3997",
+  "uf": "ITA",
+  "escudo": "eu-sassuolo",
+  "serie": "ITA",
+  "apelidos": [
+   "Neroverdi"
+  ],
+  "busca": "\"Sassuolo\" Serie A OR \"Sassuolo\" futebol",
+  "ge": null,
+  "escuro": true
+ },
+ {
+  "nome": "Monza",
+  "slug": "monza",
+  "cor": "#C8142F",
+  "espn": "4007",
+  "uf": "ITA",
+  "escudo": "eu-monza",
+  "serie": "ITA",
+  "apelidos": [
+   "Brianzoli"
+  ],
+  "busca": "\"Monza\" Serie A OR \"Monza\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Genoa",
+  "slug": "genoa",
+  "cor": "#08305D",
+  "espn": "3263",
+  "uf": "ITA",
+  "escudo": "eu-genoa",
+  "serie": "ITA",
+  "apelidos": [
+   "Grifone",
+   "Rossoblù"
+  ],
+  "busca": "\"Genoa\" Serie A OR \"Genoa\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Udinese",
+  "slug": "udinese",
+  "cor": "#2B2B2B",
+  "espn": "118",
+  "uf": "ITA",
+  "escudo": "eu-udinese",
+  "serie": "ITA",
+  "apelidos": [
+   "Friulani",
+   "Zebrette"
+  ],
+  "busca": "\"Udinese\" Serie A OR \"Udinese\" futebol",
+  "ge": null,
+  "escuro": true
+ },
+ {
+  "nome": "Parma",
+  "slug": "parma",
+  "cor": "#2B2B2B",
+  "espn": "115",
+  "uf": "ITA",
+  "escudo": "eu-parma",
+  "serie": "ITA",
+  "apelidos": [
+   "Crociati"
+  ],
+  "busca": "\"Parma\" Serie A OR \"Parma\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Venezia",
+  "slug": "venezia",
+  "cor": "#F47920",
+  "espn": "17530",
+  "uf": "ITA",
+  "escudo": "eu-venezia",
+  "serie": "ITA",
+  "apelidos": [
+   "Arancioneroverdi",
+   "Lagunari"
+  ],
+  "busca": "\"Venezia\" Serie A OR \"Venezia\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Freiburg",
+  "slug": "freiburg",
+  "cor": "#DA0308",
+  "espn": "126",
+  "uf": "ALE",
+  "escudo": "eu-freiburg",
+  "serie": "ALE",
+  "apelidos": [
+   "SC Freiburg"
+  ],
+  "busca": "\"Freiburg\" Bundesliga OR \"Freiburg\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Werder Bremen",
+  "slug": "werder-bremen",
+  "cor": "#03915C",
+  "espn": "137",
+  "uf": "ALE",
+  "escudo": "eu-werder-bremen",
+  "serie": "ALE",
+  "apelidos": [
+   "Werder",
+   "Bremen"
+  ],
+  "busca": "\"Werder Bremen\" Bundesliga OR \"Werder Bremen\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Mainz",
+  "slug": "mainz",
+  "cor": "#DA0308",
+  "espn": "2950",
+  "uf": "ALE",
+  "escudo": "eu-mainz",
+  "serie": "ALE",
+  "apelidos": [
+   "Mainz 05"
+  ],
+  "busca": "\"Mainz\" Bundesliga OR \"Mainz\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "SV Elversberg",
+  "slug": "sv-elversberg",
+  "cor": "#2B2B2B",
+  "espn": "10388",
+  "uf": "ALE",
+  "escudo": "eu-sv-elversberg",
+  "serie": "ALE",
+  "apelidos": [
+   "Elversberg"
+  ],
+  "busca": "\"SV Elversberg\" Bundesliga OR \"SV Elversberg\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Augsburg",
+  "slug": "augsburg",
+  "cor": "#03915C",
+  "espn": "3841",
+  "uf": "ALE",
+  "escudo": "eu-augsburg",
+  "serie": "ALE",
+  "apelidos": [
+   "FC Augsburg"
+  ],
+  "busca": "\"Augsburg\" Bundesliga OR \"Augsburg\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Hoffenheim",
+  "slug": "hoffenheim",
+  "cor": "#003399",
+  "espn": "7911",
+  "uf": "ALE",
+  "escudo": "eu-hoffenheim",
+  "serie": "ALE",
+  "apelidos": [
+   "TSG Hoffenheim"
+  ],
+  "busca": "\"Hoffenheim\" Bundesliga OR \"Hoffenheim\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Hamburgo",
+  "slug": "hamburgo",
+  "cor": "#1A26AF",
+  "espn": "127",
+  "uf": "ALE",
+  "escudo": "eu-hamburgo",
+  "serie": "ALE",
+  "apelidos": [
+   "Hamburger SV",
+   "HSV"
+  ],
+  "busca": "\"Hamburgo\" Bundesliga OR \"Hamburgo\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Colônia",
+  "slug": "colonia",
+  "cor": "#DA0308",
+  "espn": "122",
+  "uf": "ALE",
+  "escudo": "eu-colonia",
+  "serie": "ALE",
+  "apelidos": [
+   "Köln",
+   "FC Köln",
+   "Bodes"
+  ],
+  "busca": "\"Colônia\" Bundesliga OR \"Colônia\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Paderborn",
+  "slug": "paderborn",
+  "cor": "#0000DD",
+  "espn": "3307",
+  "uf": "ALE",
+  "escudo": "eu-paderborn",
+  "serie": "ALE",
+  "apelidos": [
+   "SC Paderborn"
+  ],
+  "busca": "\"Paderborn\" Bundesliga OR \"Paderborn\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Eintracht Frankfurt",
+  "slug": "eintracht-frankfurt",
+  "cor": "#E1000F",
+  "espn": "125",
+  "uf": "ALE",
+  "escudo": "eu-eintracht-frankfurt",
+  "serie": "ALE",
+  "apelidos": [
+   "Eintracht",
+   "Frankfurt",
+   "Águias"
+  ],
+  "busca": "\"Eintracht Frankfurt\" Bundesliga OR \"Eintracht Frankfurt\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "VfB Stuttgart",
+  "slug": "vfb-stuttgart",
+  "cor": "#DA0308",
+  "espn": "134",
+  "uf": "ALE",
+  "escudo": "eu-vfb-stuttgart",
+  "serie": "ALE",
+  "apelidos": [
+   "Stuttgart"
+  ],
+  "busca": "\"VfB Stuttgart\" Bundesliga OR \"VfB Stuttgart\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Schalke 04",
+  "slug": "schalke-04",
+  "cor": "#0000DD",
+  "espn": "133",
+  "uf": "ALE",
+  "escudo": "eu-schalke-04",
+  "serie": "ALE",
+  "apelidos": [
+   "Schalke",
+   "Königsblauen"
+  ],
+  "busca": "\"Schalke 04\" Bundesliga OR \"Schalke 04\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Union Berlin",
+  "slug": "union-berlin",
+  "cor": "#DA0308",
+  "espn": "598",
+  "uf": "ALE",
+  "escudo": "eu-union-berlin",
+  "serie": "ALE",
+  "apelidos": [
+   "Union",
+   "Eisernen"
+  ],
+  "busca": "\"Union Berlin\" Bundesliga OR \"Union Berlin\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Borussia Mönchengladbach",
+  "slug": "borussia-monchengladbach",
+  "cor": "#03915C",
+  "espn": "268",
+  "uf": "ALE",
+  "escudo": "eu-borussia-monchengladbach",
+  "serie": "ALE",
+  "apelidos": [
+   "Gladbach",
+   "Potros"
+  ],
+  "busca": "\"Borussia Mönchengladbach\" Bundesliga OR \"Borussia Mönchengladbach\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Rennes",
+  "slug": "rennes",
+  "cor": "#EF2F24",
+  "espn": "169",
+  "uf": "FRA",
+  "escudo": "eu-rennes",
+  "serie": "FRA",
+  "apelidos": [
+   "Stade Rennais"
+  ],
+  "busca": "\"Rennes\" Ligue 1 OR \"Rennes\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Lille",
+  "slug": "lille",
+  "cor": "#C2051B",
+  "espn": "166",
+  "uf": "FRA",
+  "escudo": "eu-lille",
+  "serie": "FRA",
+  "apelidos": [
+   "LOSC",
+   "Dogues"
+  ],
+  "busca": "\"Lille\" Ligue 1 OR \"Lille\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Paris FC",
+  "slug": "paris-fc",
+  "cor": "#2B2B2B",
+  "espn": "6851",
+  "uf": "FRA",
+  "escudo": "eu-paris-fc",
+  "serie": "FRA",
+  "apelidos": [
+   "PFC"
+  ],
+  "busca": "\"Paris FC\" Ligue 1 OR \"Paris FC\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Lens",
+  "slug": "lens",
+  "cor": "#E91514",
+  "espn": "175",
+  "uf": "FRA",
+  "escudo": "eu-lens",
+  "serie": "FRA",
+  "apelidos": [
+   "RC Lens",
+   "Sang et Or"
+  ],
+  "busca": "\"Lens\" Ligue 1 OR \"Lens\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Lorient",
+  "slug": "lorient",
+  "cor": "#F46100",
+  "espn": "273",
+  "uf": "FRA",
+  "escudo": "eu-lorient",
+  "serie": "FRA",
+  "apelidos": [
+   "Merlus"
+  ],
+  "busca": "\"Lorient\" Ligue 1 OR \"Lorient\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Nice",
+  "slug": "nice",
+  "cor": "#EF2F24",
+  "espn": "2502",
+  "uf": "FRA",
+  "escudo": "eu-nice",
+  "serie": "FRA",
+  "apelidos": [
+   "OGC Nice",
+   "Aiglons"
+  ],
+  "busca": "\"Nice\" Ligue 1 OR \"Nice\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Toulouse",
+  "slug": "toulouse",
+  "cor": "#560080",
+  "espn": "179",
+  "uf": "FRA",
+  "escudo": "eu-toulouse",
+  "serie": "FRA",
+  "apelidos": [
+   "TFC",
+   "Violets"
+  ],
+  "busca": "\"Toulouse\" Ligue 1 OR \"Toulouse\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Auxerre",
+  "slug": "auxerre",
+  "cor": "#0059A6",
+  "espn": "172",
+  "uf": "FRA",
+  "escudo": "eu-auxerre",
+  "serie": "FRA",
+  "apelidos": [
+   "AJ Auxerre"
+  ],
+  "busca": "\"Auxerre\" Ligue 1 OR \"Auxerre\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Brest",
+  "slug": "brest",
+  "cor": "#EF2F24",
+  "espn": "6997",
+  "uf": "FRA",
+  "escudo": "eu-brest",
+  "serie": "FRA",
+  "apelidos": [
+   "Stade Brestois",
+   "Pirates"
+  ],
+  "busca": "\"Brest\" Ligue 1 OR \"Brest\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Angers",
+  "slug": "angers",
+  "cor": "#2B2B2B",
+  "espn": "7868",
+  "uf": "FRA",
+  "escudo": "eu-angers",
+  "serie": "FRA",
+  "apelidos": [
+   "SCO",
+   "Angevins"
+  ],
+  "busca": "\"Angers\" Ligue 1 OR \"Angers\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Le Mans",
+  "slug": "le-mans",
+  "cor": "#D62B11",
+  "espn": "2697",
+  "uf": "FRA",
+  "escudo": "eu-le-mans",
+  "serie": "FRA",
+  "apelidos": [
+   "Le Mans FC"
+  ],
+  "busca": "\"Le Mans\" Ligue 1 OR \"Le Mans\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Strasbourg",
+  "slug": "strasbourg",
+  "cor": "#0000BF",
+  "espn": "180",
+  "uf": "FRA",
+  "escudo": "eu-strasbourg",
+  "serie": "FRA",
+  "apelidos": [
+   "Estrasburgo",
+   "Racing Strasbourg"
+  ],
+  "busca": "\"Strasbourg\" Ligue 1 OR \"Strasbourg\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Troyes",
+  "slug": "troyes",
+  "cor": "#0000BF",
+  "espn": "170",
+  "uf": "FRA",
+  "escudo": "eu-troyes",
+  "serie": "FRA",
+  "apelidos": [
+   "ESTAC"
+  ],
+  "busca": "\"Troyes\" Ligue 1 OR \"Troyes\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Le Havre",
+  "slug": "le-havre",
+  "cor": "#011F68",
+  "espn": "3236",
+  "uf": "FRA",
+  "escudo": "eu-le-havre",
+  "serie": "FRA",
+  "apelidos": [
+   "HAC"
+  ],
+  "busca": "\"Le Havre\" Ligue 1 OR \"Le Havre\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Santa Clara",
+  "slug": "santa-clara",
+  "cor": "#C60000",
+  "espn": "12215",
+  "uf": "POR",
+  "escudo": "eu-santa-clara",
+  "serie": "POR",
+  "apelidos": [
+   "Açorianos"
+  ],
+  "busca": "\"Santa Clara\" Liga Portugal OR \"Santa Clara\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Arouca",
+  "slug": "arouca",
+  "cor": "#FFEA01",
+  "espn": "15784",
+  "uf": "POR",
+  "escudo": "eu-arouca",
+  "serie": "POR",
+  "apelidos": [
+   "Arouquenses"
+  ],
+  "busca": "\"Arouca\" Liga Portugal OR \"Arouca\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Académico de Viseu",
+  "slug": "academico-de-viseu",
+  "cor": "#2B2B2B",
+  "espn": "21607",
+  "uf": "POR",
+  "escudo": "eu-academico-de-viseu",
+  "serie": "POR",
+  "apelidos": [
+   "Académico",
+   "Viseu"
+  ],
+  "busca": "\"Académico de Viseu\" Liga Portugal OR \"Académico de Viseu\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Gil Vicente",
+  "slug": "gil-vicente",
+  "cor": "#DE1F26",
+  "espn": "3699",
+  "uf": "POR",
+  "escudo": "eu-gil-vicente",
+  "serie": "POR",
+  "apelidos": [
+   "Gilistas",
+   "Galos"
+  ],
+  "busca": "\"Gil Vicente\" Liga Portugal OR \"Gil Vicente\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Moreirense",
+  "slug": "moreirense",
+  "cor": "#288A00",
+  "espn": "3696",
+  "uf": "POR",
+  "escudo": "eu-moreirense",
+  "serie": "POR",
+  "apelidos": [
+   "Cónegos"
+  ],
+  "busca": "\"Moreirense\" Liga Portugal OR \"Moreirense\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Alverca",
+  "slug": "alverca",
+  "cor": "#0047AB",
+  "espn": "21613",
+  "uf": "POR",
+  "escudo": "eu-alverca",
+  "serie": "POR",
+  "apelidos": [
+   "Ribatejanos"
+  ],
+  "busca": "\"Alverca\" Liga Portugal OR \"Alverca\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Famalicão",
+  "slug": "famalicao",
+  "cor": "#183760",
+  "espn": "12698",
+  "uf": "POR",
+  "escudo": "eu-famalicao",
+  "serie": "POR",
+  "apelidos": [
+   "Famalicenses"
+  ],
+  "busca": "\"Famalicão\" Liga Portugal OR \"Famalicão\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Estrela",
+  "slug": "estrela",
+  "cor": "#3B8132",
+  "espn": "21610",
+  "uf": "POR",
+  "escudo": "eu-estrela",
+  "serie": "POR",
+  "apelidos": [
+   "Estrela da Amadora",
+   "Tricolores"
+  ],
+  "busca": "\"Estrela\" Liga Portugal OR \"Estrela\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Vitória de Guimarães",
+  "slug": "vitoria-de-guimaraes",
+  "cor": "#2B2B2B",
+  "espn": "5309",
+  "uf": "POR",
+  "escudo": "eu-vitoria-de-guimaraes",
+  "serie": "POR",
+  "apelidos": [
+   "Vitória SC",
+   "Conquistadores"
+  ],
+  "busca": "\"Vitória de Guimarães\" Liga Portugal OR \"Vitória de Guimarães\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Marítimo",
+  "slug": "maritimo",
+  "cor": "#008222",
+  "espn": "552",
+  "uf": "POR",
+  "escudo": "eu-maritimo",
+  "serie": "POR",
+  "apelidos": [
+   "Verde-rubros",
+   "Leões do Almirante Reis"
+  ],
+  "busca": "\"Marítimo\" Liga Portugal OR \"Marítimo\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Rio Ave",
+  "slug": "rio-ave",
+  "cor": "#3B8649",
+  "espn": "3822",
+  "uf": "POR",
+  "escudo": "eu-rio-ave",
+  "serie": "POR",
+  "apelidos": [
+   "Vilacondenses"
+  ],
+  "busca": "\"Rio Ave\" Liga Portugal OR \"Rio Ave\" futebol",
+  "ge": null,
+  "escuro": true
+ },
+ {
+  "nome": "Nacional",
+  "slug": "nacional",
+  "cor": "#2B2B2B",
+  "espn": "3472",
+  "uf": "POR",
+  "escudo": "eu-nacional",
+  "serie": "POR",
+  "apelidos": [
+   "Nacional da Madeira",
+   "Alvinegros"
+  ],
+  "busca": "\"Nacional\" Liga Portugal OR \"Nacional\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Casa Pia",
+  "slug": "casa-pia",
+  "cor": "#2B2B2B",
+  "espn": "21581",
+  "uf": "POR",
+  "escudo": "eu-casa-pia",
+  "serie": "POR",
+  "apelidos": [
+   "Gansos"
+  ],
+  "busca": "\"Casa Pia\" Liga Portugal OR \"Casa Pia\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Estoril",
+  "slug": "estoril",
+  "cor": "#FFEA01",
+  "espn": "12216",
+  "uf": "POR",
+  "escudo": "eu-estoril",
+  "serie": "POR",
+  "apelidos": [
+   "Estoril Praia",
+   "Canarinhos"
+  ],
+  "busca": "\"Estoril\" Liga Portugal OR \"Estoril\" futebol",
+  "ge": null
+ }
+]

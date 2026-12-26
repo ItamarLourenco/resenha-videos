@@ -1,0 +1,2224 @@
+[
+ {
+  "nome": "Athletico-PR",
+  "slug": "athletico-pr",
+  "cor": "#C8102E",
+  "espn": "3458",
+  "uf": "PR",
+  "escudo": "athletico-pr",
+  "serie": "A",
+  "apelidos": [
+   "Furacão",
+   "CAP",
+   "Athletico Paranaense"
+  ],
+  "busca": "Athletico Paranaense",
+  "ge": null
+ },
+ {
+  "nome": "Atlético-MG",
+  "slug": "atletico-mg",
+  "cor": "#2B2B2B",
+  "espn": "7632",
+  "uf": "MG",
+  "escudo": "atletico-mg",
+  "serie": "A",
+  "apelidos": [
+   "Galo",
+   "CAM",
+   "Atlético Mineiro"
+  ],
+  "busca": "Atlético Mineiro",
+  "ge": "atletico-mg"
+ },
+ {
+  "nome": "Bahia",
+  "slug": "bahia",
+  "cor": "#005CA9",
+  "espn": "9967",
+  "uf": "BA",
+  "escudo": "bahia",
+  "serie": "A",
+  "apelidos": [
+   "Esquadrão",
+   "Bahêa",
+   "ECB"
+  ],
+  "busca": "Esporte Clube Bahia",
+  "ge": null
+ },
+ {
+  "nome": "Botafogo",
+  "slug": "botafogo",
+  "cor": "#2B2B2B",
+  "espn": "6086",
+  "uf": "RJ",
+  "escudo": "botafogo-escuro",
+  "serie": "A",
+  "apelidos": [
+   "Fogão",
+   "Glorioso",
+   "BFR"
+  ],
+  "busca": "Botafogo",
+  "ge": "botafogo"
+ },
+ {
+  "nome": "Bragantino",
+  "slug": "bragantino",
+  "cor": "#D50032",
+  "espn": "6079",
+  "uf": "SP",
+  "escudo": "bragantino",
+  "serie": "A",
+  "apelidos": [
+   "Massa Bruta",
+   "Red Bull",
+   "RBB"
+  ],
+  "busca": "Red Bull Bragantino",
+  "ge": null
+ },
+ {
+  "nome": "Chapecoense",
+  "slug": "chapecoense",
+  "cor": "#00843D",
+  "espn": "9318",
+  "uf": "SC",
+  "escudo": "chapecoense",
+  "serie": "A",
+  "apelidos": [
+   "Chape",
+   "Verdão do Oeste",
+   "ACF"
+  ],
+  "busca": "Chapecoense",
+  "ge": null
+ },
+ {
+  "nome": "Corinthians",
+  "slug": "corinthians",
+  "cor": "#2B2B2B",
+  "espn": "874",
+  "uf": "SP",
+  "escudo": "corinthians-escuro",
+  "serie": "A",
+  "apelidos": [
+   "Timão",
+   "SCCP",
+   "Coringão"
+  ],
+  "busca": "Corinthians",
+  "ge": "corinthians"
+ },
+ {
+  "nome": "Coritiba",
+  "slug": "coritiba",
+  "cor": "#00543C",
+  "espn": "3456",
+  "uf": "PR",
+  "escudo": "coritiba",
+  "serie": "A",
+  "apelidos": [
+   "Coxa",
+   "CFC"
+  ],
+  "busca": "Coritiba",
+  "ge": null
+ },
+ {
+  "nome": "Cruzeiro",
+  "slug": "cruzeiro",
+  "cor": "#003DA5",
+  "espn": "2022",
+  "uf": "MG",
+  "escudo": "cruzeiro",
+  "serie": "A",
+  "apelidos": [
+   "Raposa",
+   "Cabuloso",
+   "CEC"
+  ],
+  "busca": "Cruzeiro",
+  "ge": "cruzeiro"
+ },
+ {
+  "nome": "Flamengo",
+  "slug": "flamengo",
+  "cor": "#C8102E",
+  "espn": "819",
+  "uf": "RJ",
+  "escudo": "flamengo",
+  "serie": "A",
+  "apelidos": [
+   "Mengão",
+   "Fla",
+   "Mengo",
+   "CRF"
+  ],
+  "busca": "Flamengo",
+  "ge": "flamengo"
+ },
+ {
+  "nome": "Fluminense",
+  "slug": "fluminense",
+  "cor": "#7A0026",
+  "espn": "3445",
+  "uf": "RJ",
+  "escudo": "fluminense-escuro",
+  "serie": "A",
+  "apelidos": [
+   "Flu",
+   "Tricolor",
+   "FFC"
+  ],
+  "busca": "Fluminense",
+  "ge": "fluminense"
+ },
+ {
+  "nome": "Grêmio",
+  "slug": "gremio",
+  "cor": "#0D80BF",
+  "espn": "6273",
+  "uf": "RS",
+  "escudo": "gremio",
+  "serie": "A",
+  "apelidos": [
+   "Tricolor Gaúcho",
+   "Imortal",
+   "Gremio"
+  ],
+  "busca": "Grêmio",
+  "ge": "gremio"
+ },
+ {
+  "nome": "Internacional",
+  "slug": "internacional",
+  "cor": "#E30613",
+  "espn": "1936",
+  "uf": "RS",
+  "escudo": "internacional",
+  "serie": "A",
+  "apelidos": [
+   "Inter",
+   "Colorado",
+   "SCI"
+  ],
+  "busca": "Internacional",
+  "ge": "internacional"
+ },
+ {
+  "nome": "Mirassol",
+  "slug": "mirassol",
+  "cor": "#E0B000",
+  "espn": "9169",
+  "uf": "SP",
+  "escudo": "mirassol-escuro",
+  "serie": "A",
+  "apelidos": [
+   "Leão Caipira",
+   "MFC"
+  ],
+  "busca": "Mirassol",
+  "ge": null
+ },
+ {
+  "nome": "Palmeiras",
+  "slug": "palmeiras",
+  "cor": "#006437",
+  "espn": "2029",
+  "uf": "SP",
+  "escudo": "palmeiras",
+  "serie": "A",
+  "apelidos": [
+   "Verdão",
+   "Porco",
+   "SEP"
+  ],
+  "busca": "Palmeiras",
+  "ge": "palmeiras"
+ },
+ {
+  "nome": "Remo",
+  "slug": "remo",
+  "cor": "#001E62",
+  "espn": "4936",
+  "uf": "PA",
+  "escudo": "remo",
+  "serie": "A",
+  "apelidos": [
+   "Leão Azul",
+   "Clube do Remo"
+  ],
+  "busca": "Clube do Remo",
+  "ge": null
+ },
+ {
+  "nome": "Santos",
+  "slug": "santos",
+  "cor": "#2B2B2B",
+  "espn": "2674",
+  "uf": "SP",
+  "escudo": "santos-escuro",
+  "serie": "A",
+  "apelidos": [
+   "Peixe",
+   "Alvinegro Praiano",
+   "SFC"
+  ],
+  "busca": "Santos FC",
+  "ge": "santos"
+ },
+ {
+  "nome": "São Paulo",
+  "slug": "sao-paulo",
+  "cor": "#E4002B",
+  "espn": "2026",
+  "uf": "SP",
+  "escudo": "sao-paulo",
+  "serie": "A",
+  "apelidos": [
+   "Tricolor",
+   "SPFC",
+   "Sao Paulo"
+  ],
+  "busca": "São Paulo FC",
+  "ge": "sao-paulo"
+ },
+ {
+  "nome": "Vasco",
+  "slug": "vasco",
+  "cor": "#2B2B2B",
+  "espn": "3454",
+  "uf": "RJ",
+  "escudo": "vasco",
+  "serie": "A",
+  "apelidos": [
+   "Gigante da Colina",
+   "Vascão",
+   "CRVG"
+  ],
+  "busca": "Vasco",
+  "ge": "vasco"
+ },
+ {
+  "nome": "Vitória",
+  "slug": "vitoria",
+  "cor": "#E30613",
+  "espn": "3457",
+  "uf": "BA",
+  "escudo": "vitoria-escuro",
+  "serie": "A",
+  "apelidos": [
+   "Leão da Barra",
+   "ECV",
+   "Vitoria"
+  ],
+  "busca": "Esporte Clube Vitória",
+  "ge": null
+ },
+ {
+  "nome": "América Mineiro",
+  "slug": "america-mineiro",
+  "cor": "#006537",
+  "espn": "6154",
+  "uf": "MG",
+  "escudo": "america-mineiro",
+  "serie": "B",
+  "apelidos": [
+   "Belo Horizonte"
+  ],
+  "busca": "\"América Mineiro\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Athletic",
+  "slug": "athletic",
+  "cor": "#1A191B",
+  "espn": "20851",
+  "uf": "MG",
+  "escudo": "athletic",
+  "serie": "B",
+  "apelidos": [
+   "São João del-Rei"
+  ],
+  "busca": "\"Athletic\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Atlético Goianiense",
+  "slug": "atletico-goianiense",
+  "cor": "#F54533",
+  "espn": "10357",
+  "uf": "GO",
+  "escudo": "atletico-goianiense",
+  "serie": "B",
+  "apelidos": [
+   "Goiânia"
+  ],
+  "busca": "\"Atlético Goianiense\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Avaí",
+  "slug": "avai",
+  "cor": "#00519E",
+  "espn": "9966",
+  "uf": "SC",
+  "escudo": "avai",
+  "serie": "B",
+  "apelidos": [
+   "Florianópolis"
+  ],
+  "busca": "\"Avaí\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Botafogo-SP",
+  "slug": "botafogo-sp",
+  "cor": "#CC3831",
+  "espn": "10281",
+  "uf": "SP",
+  "escudo": "botafogo-sp",
+  "serie": "B",
+  "apelidos": [
+   "Ribeirão Preto"
+  ],
+  "busca": "\"Botafogo-SP\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Ceará",
+  "slug": "ceara",
+  "cor": "#252323",
+  "espn": "9969",
+  "uf": "CE",
+  "escudo": "ceara",
+  "serie": "B",
+  "apelidos": [
+   "Fortaleza"
+  ],
+  "busca": "\"Ceará\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "CRB",
+  "slug": "crb",
+  "cor": "#CC2A2D",
+  "espn": "9970",
+  "uf": "AL",
+  "escudo": "crb",
+  "serie": "B",
+  "apelidos": [
+   "Maceió"
+  ],
+  "busca": "\"CRB\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Criciúma",
+  "slug": "criciuma",
+  "cor": "#FDD315",
+  "espn": "9971",
+  "uf": "SC",
+  "escudo": "criciuma",
+  "serie": "B",
+  "apelidos": [
+   "Criciúma"
+  ],
+  "busca": "\"Criciúma\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Cuiabá",
+  "slug": "cuiaba",
+  "cor": "#FEDF02",
+  "espn": "17313",
+  "uf": "MT",
+  "escudo": "cuiaba",
+  "serie": "B",
+  "apelidos": [
+   "Cuiabá"
+  ],
+  "busca": "\"Cuiabá\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Fortaleza",
+  "slug": "fortaleza",
+  "cor": "#AD3C3A",
+  "espn": "6272",
+  "uf": "CE",
+  "escudo": "fortaleza",
+  "serie": "B",
+  "apelidos": [
+   "Fortaleza"
+  ],
+  "busca": "\"Fortaleza\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Goiás",
+  "slug": "goias",
+  "cor": "#00481D",
+  "espn": "3395",
+  "uf": "GO",
+  "escudo": "goias",
+  "serie": "B",
+  "apelidos": [
+   "Goiânia"
+  ],
+  "busca": "\"Goiás\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Juventude",
+  "slug": "juventude",
+  "cor": "#079133",
+  "espn": "6270",
+  "uf": "RS",
+  "escudo": "juventude",
+  "serie": "B",
+  "apelidos": [
+   "Caxias do Sul"
+  ],
+  "busca": "\"Juventude\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Londrina",
+  "slug": "londrina",
+  "cor": "#2194CE",
+  "espn": "17333",
+  "uf": "PR",
+  "escudo": "londrina",
+  "serie": "B",
+  "apelidos": [
+   "Londrina"
+  ],
+  "busca": "\"Londrina\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Náutico",
+  "slug": "nautico",
+  "cor": "#CF0000",
+  "espn": "7633",
+  "uf": "PE",
+  "escudo": "nautico",
+  "serie": "B",
+  "apelidos": [
+   "Recife"
+  ],
+  "busca": "\"Náutico\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Novorizontino",
+  "slug": "novorizontino",
+  "cor": "#E3DC04",
+  "espn": "18127",
+  "uf": "SP",
+  "escudo": "novorizontino",
+  "serie": "B",
+  "apelidos": [
+   "Novo Horizonte"
+  ],
+  "busca": "\"Novorizontino\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Operário-PR",
+  "slug": "operario-pr",
+  "cor": "#111314",
+  "espn": "18187",
+  "uf": "PR",
+  "escudo": "operario-pr",
+  "serie": "B",
+  "apelidos": [
+   "Ponta Grossa"
+  ],
+  "busca": "\"Operário-PR\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Ponte Preta",
+  "slug": "ponte-preta",
+  "cor": "#606060",
+  "espn": "3459",
+  "uf": "SP",
+  "escudo": "ponte-preta",
+  "serie": "B",
+  "apelidos": [
+   "Campinas"
+  ],
+  "busca": "\"Ponte Preta\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "São Bernardo",
+  "slug": "sao-bernardo",
+  "cor": "#FCCB01",
+  "espn": "11268",
+  "uf": "SP",
+  "escudo": "sao-bernardo",
+  "serie": "B",
+  "apelidos": [
+   "São Bernardo do Campo"
+  ],
+  "busca": "\"São Bernardo\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Sport",
+  "slug": "sport",
+  "cor": "#EFA107",
+  "espn": "7635",
+  "uf": "PE",
+  "escudo": "sport",
+  "serie": "B",
+  "apelidos": [
+   "Recife"
+  ],
+  "busca": "\"Sport\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Vila Nova",
+  "slug": "vila-nova",
+  "cor": "#EF4C2F",
+  "espn": "9973",
+  "uf": "GO",
+  "escudo": "vila-nova",
+  "serie": "B",
+  "apelidos": [
+   "Goiânia"
+  ],
+  "busca": "\"Vila Nova\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Amazonas",
+  "slug": "amazonas",
+  "cor": "#EBB908",
+  "espn": null,
+  "uf": "AM",
+  "escudo": "amazonas",
+  "serie": "C",
+  "apelidos": [
+   "Manaus"
+  ],
+  "busca": "\"Amazonas\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Anápolis",
+  "slug": "anapolis",
+  "cor": "#B53B34",
+  "espn": null,
+  "uf": "GO",
+  "escudo": "anapolis",
+  "serie": "C",
+  "apelidos": [
+   "Anápolis"
+  ],
+  "busca": "\"Anápolis\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Barra-SC",
+  "slug": "barra-sc",
+  "cor": "#175395",
+  "espn": null,
+  "uf": "SC",
+  "escudo": "barra-sc",
+  "serie": "C",
+  "apelidos": [
+   "Balneário Camboriú"
+  ],
+  "busca": "\"Barra-SC\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Botafogo-PB",
+  "slug": "botafogo-pb",
+  "cor": "#9E413F",
+  "espn": null,
+  "uf": "PB",
+  "escudo": "botafogo-pb",
+  "serie": "C",
+  "apelidos": [
+   "João Pessoa"
+  ],
+  "busca": "\"Botafogo-PB\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Brusque",
+  "slug": "brusque",
+  "cor": "#FEE603",
+  "espn": null,
+  "uf": "SC",
+  "escudo": "brusque",
+  "serie": "C",
+  "apelidos": [
+   "Brusque"
+  ],
+  "busca": "\"Brusque\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Caxias",
+  "slug": "caxias",
+  "cor": "#2B519C",
+  "espn": null,
+  "uf": "RS",
+  "escudo": "caxias",
+  "serie": "C",
+  "apelidos": [
+   "Caxias do Sul"
+  ],
+  "busca": "\"Caxias\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Confiança",
+  "slug": "confianca",
+  "cor": "#024FA8",
+  "espn": null,
+  "uf": "SE",
+  "escudo": "confianca",
+  "serie": "C",
+  "apelidos": [
+   "Aracaju"
+  ],
+  "busca": "\"Confiança\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Ferroviária",
+  "slug": "ferroviaria",
+  "cor": "#4D181B",
+  "espn": null,
+  "uf": "SP",
+  "escudo": "ferroviaria",
+  "serie": "C",
+  "apelidos": [
+   "Araraquara"
+  ],
+  "busca": "\"Ferroviária\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Figueirense",
+  "slug": "figueirense",
+  "cor": "#5B7367",
+  "espn": null,
+  "uf": "SC",
+  "escudo": "figueirense",
+  "serie": "C",
+  "apelidos": [
+   "Florianópolis"
+  ],
+  "busca": "\"Figueirense\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Floresta",
+  "slug": "floresta",
+  "cor": "#87C53E",
+  "espn": null,
+  "uf": "CE",
+  "escudo": "floresta",
+  "serie": "C",
+  "apelidos": [
+   "Fortaleza"
+  ],
+  "busca": "\"Floresta\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Guarani",
+  "slug": "guarani",
+  "cor": "#0A6C4E",
+  "espn": null,
+  "uf": "SP",
+  "escudo": "guarani",
+  "serie": "C",
+  "apelidos": [
+   "Campinas"
+  ],
+  "busca": "\"Guarani\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Inter de Limeira",
+  "slug": "inter-de-limeira",
+  "cor": "#2A231D",
+  "espn": null,
+  "uf": "SP",
+  "escudo": "inter-de-limeira",
+  "serie": "C",
+  "apelidos": [
+   "Limeira"
+  ],
+  "busca": "\"Inter de Limeira\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Itabaiana",
+  "slug": "itabaiana",
+  "cor": "#FD380C",
+  "espn": null,
+  "uf": "SE",
+  "escudo": "itabaiana",
+  "serie": "C",
+  "apelidos": [
+   "Itabaiana"
+  ],
+  "busca": "\"Itabaiana\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Ituano",
+  "slug": "ituano",
+  "cor": "#E93E14",
+  "espn": null,
+  "uf": "SP",
+  "escudo": "ituano",
+  "serie": "C",
+  "apelidos": [
+   "Itu"
+  ],
+  "busca": "\"Ituano\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Maranhão",
+  "slug": "maranhao",
+  "cor": "#D5251D",
+  "espn": null,
+  "uf": "MA",
+  "escudo": "maranhao",
+  "serie": "C",
+  "apelidos": [
+   "São Luís"
+  ],
+  "busca": "\"Maranhão\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Maringá",
+  "slug": "maringa",
+  "cor": "#1D1D1B",
+  "espn": null,
+  "uf": "PR",
+  "escudo": "maringa",
+  "serie": "C",
+  "apelidos": [
+   "Maringá"
+  ],
+  "busca": "\"Maringá\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Paysandu",
+  "slug": "paysandu",
+  "cor": "#0673C9",
+  "espn": null,
+  "uf": "PA",
+  "escudo": "paysandu",
+  "serie": "C",
+  "apelidos": [
+   "Belém"
+  ],
+  "busca": "\"Paysandu\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Santa Cruz",
+  "slug": "santa-cruz",
+  "cor": "#DE0D0D",
+  "espn": null,
+  "uf": "PE",
+  "escudo": "santa-cruz",
+  "serie": "C",
+  "apelidos": [
+   "Recife"
+  ],
+  "busca": "\"Santa Cruz\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Volta Redonda",
+  "slug": "volta-redonda",
+  "cor": "#675B16",
+  "espn": null,
+  "uf": "RJ",
+  "escudo": "volta-redonda",
+  "serie": "C",
+  "apelidos": [
+   "Volta Redonda"
+  ],
+  "busca": "\"Volta Redonda\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Ypiranga de Erechim",
+  "slug": "ypiranga-de-erechim",
+  "cor": "#FDF100",
+  "espn": null,
+  "uf": "RS",
+  "escudo": "ypiranga-de-erechim",
+  "serie": "C",
+  "apelidos": [
+   "Erechim"
+  ],
+  "busca": "\"Ypiranga de Erechim\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "ABC",
+  "slug": "abc",
+  "cor": "#49422C",
+  "espn": null,
+  "uf": "RN",
+  "escudo": "abc",
+  "serie": "D",
+  "apelidos": [
+   "Natal"
+  ],
+  "busca": "\"ABC\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "ABECAT",
+  "slug": "abecat",
+  "cor": "#E6570E",
+  "espn": null,
+  "uf": "GO",
+  "escudo": "abecat",
+  "serie": "D",
+  "apelidos": [
+   "Ouvidor"
+  ],
+  "busca": "\"ABECAT\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Água Santa",
+  "slug": "agua-santa",
+  "cor": "#E9AE2A",
+  "espn": null,
+  "uf": "SP",
+  "escudo": "agua-santa",
+  "serie": "D",
+  "apelidos": [
+   "Diadema"
+  ],
+  "busca": "\"Água Santa\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Águia de Marabá",
+  "slug": "aguia-de-maraba",
+  "cor": "#E70305",
+  "espn": null,
+  "uf": "PA",
+  "escudo": "aguia-de-maraba",
+  "serie": "D",
+  "apelidos": [
+   "Marabá"
+  ],
+  "busca": "\"Águia de Marabá\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Altos",
+  "slug": "altos",
+  "cor": "#54B03A",
+  "espn": null,
+  "uf": "PI",
+  "escudo": "altos",
+  "serie": "D",
+  "apelidos": [
+   "Altos"
+  ],
+  "busca": "\"Altos\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "America",
+  "slug": "america",
+  "cor": "#CB0335",
+  "espn": null,
+  "uf": "RJ",
+  "escudo": "america",
+  "serie": "D",
+  "apelidos": [
+   "Rio de Janeiro"
+  ],
+  "busca": "\"America\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "América de Natal",
+  "slug": "america-de-natal",
+  "cor": "#E41E1C",
+  "espn": null,
+  "uf": "RN",
+  "escudo": "america-de-natal",
+  "serie": "D",
+  "apelidos": [
+   "Natal"
+  ],
+  "busca": "\"América de Natal\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Aparecidense",
+  "slug": "aparecidense",
+  "cor": "#E0C350",
+  "espn": null,
+  "uf": "GO",
+  "escudo": "aparecidense",
+  "serie": "D",
+  "apelidos": [
+   "Aparecida de Goiânia"
+  ],
+  "busca": "\"Aparecidense\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Araguaína",
+  "slug": "araguaina",
+  "cor": "#497C9E",
+  "espn": null,
+  "uf": "TO",
+  "escudo": "araguaina",
+  "serie": "D",
+  "apelidos": [
+   "Araguaína"
+  ],
+  "busca": "\"Araguaína\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "ASA",
+  "slug": "asa",
+  "cor": "#282627",
+  "espn": null,
+  "uf": "AL",
+  "escudo": "asa",
+  "serie": "D",
+  "apelidos": [
+   "Arapiraca"
+  ],
+  "busca": "\"ASA\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Atlético Cearense",
+  "slug": "atletico-cearense",
+  "cor": "#BA5F5D",
+  "espn": null,
+  "uf": "CE",
+  "escudo": "atletico-cearense",
+  "serie": "D",
+  "apelidos": [
+   "Fortaleza"
+  ],
+  "busca": "\"Atlético Cearense\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Atlético de Alagoinhas",
+  "slug": "atletico-de-alagoinhas",
+  "cor": "#FF0D0D",
+  "espn": null,
+  "uf": "BA",
+  "escudo": "atletico-de-alagoinhas",
+  "serie": "D",
+  "apelidos": [
+   "Alagoinhas"
+  ],
+  "busca": "\"Atlético de Alagoinhas\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Azuriz",
+  "slug": "azuriz",
+  "cor": "#F8BC64",
+  "espn": null,
+  "uf": "PR",
+  "escudo": "azuriz",
+  "serie": "D",
+  "apelidos": [
+   "Pato Branco"
+  ],
+  "busca": "\"Azuriz\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Betim Futebol",
+  "slug": "betim-futebol",
+  "cor": "#93006A",
+  "espn": null,
+  "uf": "MG",
+  "escudo": "betim-futebol",
+  "serie": "D",
+  "apelidos": [
+   "Betim"
+  ],
+  "busca": "\"Betim Futebol\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Brasil de Pelotas",
+  "slug": "brasil-de-pelotas",
+  "cor": "#BA2427",
+  "espn": null,
+  "uf": "RS",
+  "escudo": "brasil-de-pelotas",
+  "serie": "D",
+  "apelidos": [
+   "Pelotas"
+  ],
+  "busca": "\"Brasil de Pelotas\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Brasiliense",
+  "slug": "brasiliense",
+  "cor": "#FEDE00",
+  "espn": null,
+  "uf": "DF",
+  "escudo": "brasiliense",
+  "serie": "D",
+  "apelidos": [
+   "Taguatinga"
+  ],
+  "busca": "\"Brasiliense\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Blumenau",
+  "slug": "blumenau",
+  "cor": "#6B041C",
+  "espn": null,
+  "uf": "SC",
+  "escudo": "blumenau",
+  "serie": "D",
+  "apelidos": [
+   "Blumenau"
+  ],
+  "busca": "\"Blumenau\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Capital-DF",
+  "slug": "capital-df",
+  "cor": "#01A1DD",
+  "espn": null,
+  "uf": "DF",
+  "escudo": "capital-df",
+  "serie": "D",
+  "apelidos": [
+   "Paranoá"
+  ],
+  "busca": "\"Capital-DF\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Ceilândia",
+  "slug": "ceilandia",
+  "cor": "#A78F66",
+  "espn": null,
+  "uf": "DF",
+  "escudo": "ceilandia",
+  "serie": "D",
+  "apelidos": [
+   "Ceilândia"
+  ],
+  "busca": "\"Ceilândia\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Central",
+  "slug": "central",
+  "cor": "#ECECED",
+  "espn": null,
+  "uf": "PE",
+  "escudo": "central",
+  "serie": "D",
+  "apelidos": [
+   "Caruaru"
+  ],
+  "busca": "\"Central\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Cianorte",
+  "slug": "cianorte",
+  "cor": "#272354",
+  "espn": null,
+  "uf": "PR",
+  "escudo": "cianorte",
+  "serie": "D",
+  "apelidos": [
+   "Cianorte"
+  ],
+  "busca": "\"Cianorte\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "CRAC",
+  "slug": "crac",
+  "cor": "#3AACBF",
+  "espn": null,
+  "uf": "GO",
+  "escudo": "crac",
+  "serie": "D",
+  "apelidos": [
+   "Catalão"
+  ],
+  "busca": "\"CRAC\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "CSA",
+  "slug": "csa",
+  "cor": "#0F2055",
+  "espn": null,
+  "uf": "AL",
+  "escudo": "csa",
+  "serie": "D",
+  "apelidos": [
+   "Maceió"
+  ],
+  "busca": "\"CSA\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "CSE",
+  "slug": "cse",
+  "cor": "#DC3119",
+  "espn": null,
+  "uf": "AL",
+  "escudo": "cse",
+  "serie": "D",
+  "apelidos": [
+   "Palmeira dos Índios"
+  ],
+  "busca": "\"CSE\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Decisão Goiana",
+  "slug": "decisao-goiana",
+  "cor": "#2A4186",
+  "espn": null,
+  "uf": "PE",
+  "escudo": "decisao-goiana",
+  "serie": "D",
+  "apelidos": [
+   "Goiana"
+  ],
+  "busca": "\"Decisão Goiana\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Democrata GV",
+  "slug": "democrata-gv",
+  "cor": "#808080",
+  "espn": null,
+  "uf": "MG",
+  "escudo": "democrata-gv",
+  "serie": "D",
+  "apelidos": [
+   "Governador Valadares"
+  ],
+  "busca": "\"Democrata GV\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "FC Cascavel",
+  "slug": "fc-cascavel",
+  "cor": "#FBF001",
+  "espn": null,
+  "uf": "PR",
+  "escudo": "fc-cascavel",
+  "serie": "D",
+  "apelidos": [
+   "Cascavel"
+  ],
+  "busca": "\"FC Cascavel\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Ferroviário",
+  "slug": "ferroviario",
+  "cor": "#D65F46",
+  "espn": null,
+  "uf": "CE",
+  "escudo": "ferroviario",
+  "serie": "D",
+  "apelidos": [
+   "Fortaleza"
+  ],
+  "busca": "\"Ferroviário\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Fluminense-PI",
+  "slug": "fluminense-pi",
+  "cor": "#57282A",
+  "espn": null,
+  "uf": "PI",
+  "escudo": "fluminense-pi",
+  "serie": "D",
+  "apelidos": [
+   "Teresina"
+  ],
+  "busca": "\"Fluminense-PI\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Galvez",
+  "slug": "galvez",
+  "cor": "#FFF000",
+  "espn": null,
+  "uf": "AC",
+  "escudo": "galvez",
+  "serie": "D",
+  "apelidos": [
+   "Rio Branco"
+  ],
+  "busca": "\"Galvez\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Gama",
+  "slug": "gama",
+  "cor": "#1D7550",
+  "espn": null,
+  "uf": "DF",
+  "escudo": "gama",
+  "serie": "D",
+  "apelidos": [
+   "Gama"
+  ],
+  "busca": "\"Gama\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "GAS",
+  "slug": "gas",
+  "cor": "#FE2000",
+  "espn": null,
+  "uf": "RR",
+  "escudo": "gas",
+  "serie": "D",
+  "apelidos": [
+   "Boa Vista"
+  ],
+  "busca": "\"GAS\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Gazin Porto Velho",
+  "slug": "gazin-porto-velho",
+  "cor": "#CC463B",
+  "espn": null,
+  "uf": "RO",
+  "escudo": "gazin-porto-velho",
+  "serie": "D",
+  "apelidos": [
+   "Porto Velho"
+  ],
+  "busca": "\"Gazin Porto Velho\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Goiatuba",
+  "slug": "goiatuba",
+  "cor": "#292886",
+  "espn": null,
+  "uf": "GO",
+  "escudo": "goiatuba",
+  "serie": "D",
+  "apelidos": [
+   "Goiatuba"
+  ],
+  "busca": "\"Goiatuba\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Guaporé",
+  "slug": "guapore",
+  "cor": "#E97201",
+  "espn": null,
+  "uf": "RO",
+  "escudo": "guapore",
+  "serie": "D",
+  "apelidos": [
+   "Rolim de Moura"
+  ],
+  "busca": "\"Guaporé\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Guarany de Bagé",
+  "slug": "guarany-de-bage",
+  "cor": "#FF0D05",
+  "espn": null,
+  "uf": "RS",
+  "escudo": "guarany-de-bage",
+  "serie": "D",
+  "apelidos": [
+   "Bagé"
+  ],
+  "busca": "\"Guarany de Bagé\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Humaitá",
+  "slug": "humaita",
+  "cor": "#FE030C",
+  "espn": null,
+  "uf": "AC",
+  "escudo": "humaita",
+  "serie": "D",
+  "apelidos": [
+   "Porto Acre"
+  ],
+  "busca": "\"Humaitá\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "IAPE",
+  "slug": "iape",
+  "cor": "#FEDB00",
+  "espn": null,
+  "uf": "MA",
+  "escudo": "iape",
+  "serie": "D",
+  "apelidos": [
+   "São Luís"
+  ],
+  "busca": "\"IAPE\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Iguatu",
+  "slug": "iguatu",
+  "cor": "#2512AA",
+  "espn": null,
+  "uf": "CE",
+  "escudo": "iguatu",
+  "serie": "D",
+  "apelidos": [
+   "Iguatu"
+  ],
+  "busca": "\"Iguatu\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Imperatriz",
+  "slug": "imperatriz",
+  "cor": "#F2121A",
+  "espn": null,
+  "uf": "MA",
+  "escudo": "imperatriz",
+  "serie": "D",
+  "apelidos": [
+   "Imperatriz"
+  ],
+  "busca": "\"Imperatriz\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Independência",
+  "slug": "independencia",
+  "cor": "#B52C3B",
+  "espn": null,
+  "uf": "AC",
+  "escudo": "independencia",
+  "serie": "D",
+  "apelidos": [
+   "Rio Branco"
+  ],
+  "busca": "\"Independência\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Inhumas",
+  "slug": "inhumas",
+  "cor": "#960400",
+  "espn": null,
+  "uf": "GO",
+  "escudo": "inhumas",
+  "serie": "D",
+  "apelidos": [
+   "Inhumas"
+  ],
+  "busca": "\"Inhumas\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Ivinhema",
+  "slug": "ivinhema",
+  "cor": "#0493D9",
+  "espn": null,
+  "uf": "MS",
+  "escudo": "ivinhema",
+  "serie": "D",
+  "apelidos": [
+   "Ivinhema"
+  ],
+  "busca": "\"Ivinhema\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Jacuipense",
+  "slug": "jacuipense",
+  "cor": "#7F0F12",
+  "espn": null,
+  "uf": "BA",
+  "escudo": "jacuipense",
+  "serie": "D",
+  "apelidos": [
+   "Riachão do Jacuípe"
+  ],
+  "busca": "\"Jacuipense\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Joinville",
+  "slug": "joinville",
+  "cor": "#D9483B",
+  "espn": null,
+  "uf": "SC",
+  "escudo": "joinville",
+  "serie": "D",
+  "apelidos": [
+   "Joinville"
+  ],
+  "busca": "\"Joinville\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Juazeirense",
+  "slug": "juazeirense",
+  "cor": "#FBB612",
+  "espn": null,
+  "uf": "BA",
+  "escudo": "juazeirense",
+  "serie": "D",
+  "apelidos": [
+   "Juazeiro"
+  ],
+  "busca": "\"Juazeirense\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Lagarto",
+  "slug": "lagarto",
+  "cor": "#FF0000",
+  "espn": null,
+  "uf": "SE",
+  "escudo": "lagarto",
+  "serie": "D",
+  "apelidos": [
+   "Lagarto"
+  ],
+  "busca": "\"Lagarto\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Laguna",
+  "slug": "laguna",
+  "cor": "#FE99FE",
+  "espn": null,
+  "uf": "RN",
+  "escudo": "laguna",
+  "serie": "D",
+  "apelidos": [
+   "Tibau do Sul"
+  ],
+  "busca": "\"Laguna\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Luverdense",
+  "slug": "luverdense",
+  "cor": "#72AB29",
+  "espn": null,
+  "uf": "MT",
+  "escudo": "luverdense",
+  "serie": "D",
+  "apelidos": [
+   "Lucas do Rio Verde"
+  ],
+  "busca": "\"Luverdense\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Madureira",
+  "slug": "madureira",
+  "cor": "#F5C811",
+  "espn": null,
+  "uf": "RJ",
+  "escudo": "madureira",
+  "serie": "D",
+  "apelidos": [
+   "Rio de Janeiro"
+  ],
+  "busca": "\"Madureira\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Maguary",
+  "slug": "maguary",
+  "cor": "#004F96",
+  "espn": null,
+  "uf": "PE",
+  "escudo": "maguary",
+  "serie": "D",
+  "apelidos": [
+   "Bonito"
+  ],
+  "busca": "\"Maguary\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Manauara",
+  "slug": "manauara",
+  "cor": "#F44521",
+  "espn": null,
+  "uf": "AM",
+  "escudo": "manauara",
+  "serie": "D",
+  "apelidos": [
+   "Manaus"
+  ],
+  "busca": "\"Manauara\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Manaus",
+  "slug": "manaus",
+  "cor": "#06923C",
+  "espn": null,
+  "uf": "AM",
+  "escudo": "manaus",
+  "serie": "D",
+  "apelidos": [
+   "Manaus"
+  ],
+  "busca": "\"Manaus\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Maracanã-CE",
+  "slug": "maracana-ce",
+  "cor": "#1995B1",
+  "espn": null,
+  "uf": "CE",
+  "escudo": "maracana-ce",
+  "serie": "D",
+  "apelidos": [
+   "Maracanaú"
+  ],
+  "busca": "\"Maracanã-CE\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Marcílio Dias",
+  "slug": "marcilio-dias",
+  "cor": "#7C2E56",
+  "espn": null,
+  "uf": "SC",
+  "escudo": "marcilio-dias",
+  "serie": "D",
+  "apelidos": [
+   "Itajaí"
+  ],
+  "busca": "\"Marcílio Dias\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Maricá",
+  "slug": "marica",
+  "cor": "#913B49",
+  "espn": null,
+  "uf": "RJ",
+  "escudo": "marica",
+  "serie": "D",
+  "apelidos": [
+   "Maricá"
+  ],
+  "busca": "\"Maricá\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Mixto",
+  "slug": "mixto",
+  "cor": "#4B4B4B",
+  "espn": null,
+  "uf": "MT",
+  "escudo": "mixto",
+  "serie": "D",
+  "apelidos": [
+   "Cuiabá"
+  ],
+  "busca": "\"Mixto\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Monte Roraima",
+  "slug": "monte-roraima",
+  "cor": "#F5BA00",
+  "espn": null,
+  "uf": "RR",
+  "escudo": "monte-roraima",
+  "serie": "D",
+  "apelidos": [
+   "Boa Vista"
+  ],
+  "busca": "\"Monte Roraima\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Moto Club",
+  "slug": "moto-club",
+  "cor": "#FF0000",
+  "espn": null,
+  "uf": "MA",
+  "escudo": "moto-club",
+  "serie": "D",
+  "apelidos": [
+   "São Luís"
+  ],
+  "busca": "\"Moto Club\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Nacional-AM",
+  "slug": "nacional-am",
+  "cor": "#FECC00",
+  "espn": null,
+  "uf": "AM",
+  "escudo": "nacional-am",
+  "serie": "D",
+  "apelidos": [
+   "Manaus"
+  ],
+  "busca": "\"Nacional-AM\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Noroeste",
+  "slug": "noroeste",
+  "cor": "#FE0600",
+  "espn": null,
+  "uf": "SP",
+  "escudo": "noroeste",
+  "serie": "D",
+  "apelidos": [
+   "Bauru"
+  ],
+  "busca": "\"Noroeste\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Nova Iguaçu",
+  "slug": "nova-iguacu",
+  "cor": "#EA9124",
+  "espn": null,
+  "uf": "RJ",
+  "escudo": "nova-iguacu",
+  "serie": "D",
+  "apelidos": [
+   "Nova Iguaçu"
+  ],
+  "busca": "\"Nova Iguaçu\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Operário-MS",
+  "slug": "operario-ms",
+  "cor": "#AAA98C",
+  "espn": null,
+  "uf": "MS",
+  "escudo": "operario-ms",
+  "serie": "D",
+  "apelidos": [
+   "Campo Grande"
+  ],
+  "busca": "\"Operário-MS\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Operário VG",
+  "slug": "operario-vg",
+  "cor": "#8A2515",
+  "espn": null,
+  "uf": "MT",
+  "escudo": "operario-vg",
+  "serie": "D",
+  "apelidos": [
+   "Várzea Grande"
+  ],
+  "busca": "\"Operário VG\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Oratório",
+  "slug": "oratorio",
+  "cor": "#1A4571",
+  "espn": null,
+  "uf": "AP",
+  "escudo": "oratorio",
+  "serie": "D",
+  "apelidos": [
+   "Macapá"
+  ],
+  "busca": "\"Oratório\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Parnahyba",
+  "slug": "parnahyba",
+  "cor": "#1E2D54",
+  "espn": null,
+  "uf": "PI",
+  "escudo": "parnahyba",
+  "serie": "D",
+  "apelidos": [
+   "Parnaíba"
+  ],
+  "busca": "\"Parnahyba\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Piauí",
+  "slug": "piaui",
+  "cor": "#5E3669",
+  "espn": null,
+  "uf": "PI",
+  "escudo": "piaui",
+  "serie": "D",
+  "apelidos": [
+   "Teresina"
+  ],
+  "busca": "\"Piauí\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Porto-BA",
+  "slug": "porto-ba",
+  "cor": "#D97D02",
+  "espn": null,
+  "uf": "BA",
+  "escudo": "porto-ba",
+  "serie": "D",
+  "apelidos": [
+   "Porto Seguro"
+  ],
+  "busca": "\"Porto-BA\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Portuguesa",
+  "slug": "portuguesa",
+  "cor": "#D7272C",
+  "espn": null,
+  "uf": "SP",
+  "escudo": "portuguesa",
+  "serie": "D",
+  "apelidos": [
+   "São Paulo"
+  ],
+  "busca": "\"Portuguesa\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Portuguesa-RJ",
+  "slug": "portuguesa-rj",
+  "cor": "#BB7410",
+  "espn": null,
+  "uf": "RJ",
+  "escudo": "portuguesa-rj",
+  "serie": "D",
+  "apelidos": [
+   "Rio de Janeiro"
+  ],
+  "busca": "\"Portuguesa-RJ\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Pouso Alegre",
+  "slug": "pouso-alegre",
+  "cor": "#DD232E",
+  "espn": null,
+  "uf": "MG",
+  "escudo": "pouso-alegre",
+  "serie": "D",
+  "apelidos": [
+   "Pouso Alegre"
+  ],
+  "busca": "\"Pouso Alegre\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Primavera-MT",
+  "slug": "primavera-mt",
+  "cor": "#662D95",
+  "espn": null,
+  "uf": "MT",
+  "escudo": "primavera-mt",
+  "serie": "D",
+  "apelidos": [
+   "Primavera do Leste"
+  ],
+  "busca": "\"Primavera-MT\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Real Noroeste",
+  "slug": "real-noroeste",
+  "cor": "#EC512F",
+  "espn": null,
+  "uf": "ES",
+  "escudo": "real-noroeste",
+  "serie": "D",
+  "apelidos": [
+   "Águia Branca"
+  ],
+  "busca": "\"Real Noroeste\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Retrô",
+  "slug": "retro",
+  "cor": "#8F7447",
+  "espn": null,
+  "uf": "PE",
+  "escudo": "retro",
+  "serie": "D",
+  "apelidos": [
+   "Camaragibe"
+  ],
+  "busca": "\"Retrô\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Rio Branco-ES",
+  "slug": "rio-branco-es",
+  "cor": "#4C4C4C",
+  "espn": null,
+  "uf": "ES",
+  "escudo": "rio-branco-es",
+  "serie": "D",
+  "apelidos": [
+   "Vitória"
+  ],
+  "busca": "\"Rio Branco-ES\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Sampaio Corrêa",
+  "slug": "sampaio-correa",
+  "cor": "#FED300",
+  "espn": null,
+  "uf": "MA",
+  "escudo": "sampaio-correa",
+  "serie": "D",
+  "apelidos": [
+   "São Luís"
+  ],
+  "busca": "\"Sampaio Corrêa\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Sampaio Corrêa-RJ",
+  "slug": "sampaio-correa-rj",
+  "cor": "#FEC610",
+  "espn": null,
+  "uf": "RJ",
+  "escudo": "sampaio-correa-rj",
+  "serie": "D",
+  "apelidos": [
+   "Saquarema"
+  ],
+  "busca": "\"Sampaio Corrêa-RJ\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Santa Catarina",
+  "slug": "santa-catarina",
+  "cor": "#F8A900",
+  "espn": null,
+  "uf": "SC",
+  "escudo": "santa-catarina",
+  "serie": "D",
+  "apelidos": [
+   "Rio do Sul"
+  ],
+  "busca": "\"Santa Catarina\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "São José-RS",
+  "slug": "sao-jose-rs",
+  "cor": "#1F245A",
+  "espn": null,
+  "uf": "RS",
+  "escudo": "sao-jose-rs",
+  "serie": "D",
+  "apelidos": [
+   "Porto Alegre"
+  ],
+  "busca": "\"São José-RS\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "São Joseense",
+  "slug": "sao-joseense",
+  "cor": "#2E55A2",
+  "espn": null,
+  "uf": "PR",
+  "escudo": "sao-joseense",
+  "serie": "D",
+  "apelidos": [
+   "São José dos Pinhais"
+  ],
+  "busca": "\"São Joseense\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "São Luiz",
+  "slug": "sao-luiz",
+  "cor": "#EF3136",
+  "espn": null,
+  "uf": "RS",
+  "escudo": "sao-luiz",
+  "serie": "D",
+  "apelidos": [
+   "Ijuí"
+  ],
+  "busca": "\"São Luiz\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "São Raimundo-RR",
+  "slug": "sao-raimundo-rr",
+  "cor": "#154D9E",
+  "espn": null,
+  "uf": "RR",
+  "escudo": "sao-raimundo-rr",
+  "serie": "D",
+  "apelidos": [
+   "Boa Vista"
+  ],
+  "busca": "\"São Raimundo-RR\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Sergipe",
+  "slug": "sergipe",
+  "cor": "#DC4B46",
+  "espn": null,
+  "uf": "SE",
+  "escudo": "sergipe",
+  "serie": "D",
+  "apelidos": [
+   "Aracaju"
+  ],
+  "busca": "\"Sergipe\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Serra Branca",
+  "slug": "serra-branca",
+  "cor": "#1B7E48",
+  "espn": null,
+  "uf": "PB",
+  "escudo": "serra-branca",
+  "serie": "D",
+  "apelidos": [
+   "Campina Grande"
+  ],
+  "busca": "\"Serra Branca\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Sousa",
+  "slug": "sousa",
+  "cor": "#955C47",
+  "espn": null,
+  "uf": "PB",
+  "escudo": "sousa",
+  "serie": "D",
+  "apelidos": [
+   "Sousa"
+  ],
+  "busca": "\"Sousa\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Tirol",
+  "slug": "tirol",
+  "cor": "#003A9F",
+  "espn": null,
+  "uf": "CE",
+  "escudo": "tirol",
+  "serie": "D",
+  "apelidos": [
+   "Fortaleza"
+  ],
+  "busca": "\"Tirol\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Tocantinópolis",
+  "slug": "tocantinopolis",
+  "cor": "#028634",
+  "espn": null,
+  "uf": "TO",
+  "escudo": "tocantinopolis",
+  "serie": "D",
+  "apelidos": [
+   "Tocantinópolis"
+  ],
+  "busca": "\"Tocantinópolis\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Tombense",
+  "slug": "tombense",
+  "cor": "#E9291E",
+  "espn": null,
+  "uf": "MG",
+  "escudo": "tombense",
+  "serie": "D",
+  "apelidos": [
+   "Tombos"
+  ],
+  "busca": "\"Tombense\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Trem",
+  "slug": "trem",
+  "cor": "#FD0001",
+  "espn": null,
+  "uf": "AP",
+  "escudo": "trem",
+  "serie": "D",
+  "apelidos": [
+   "Macapá"
+  ],
+  "busca": "\"Trem\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Treze",
+  "slug": "treze",
+  "cor": "#2C2622",
+  "espn": null,
+  "uf": "PB",
+  "escudo": "treze",
+  "serie": "D",
+  "apelidos": [
+   "Campina Grande"
+  ],
+  "busca": "\"Treze\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Tuna Luso",
+  "slug": "tuna-luso",
+  "cor": "#7A6639",
+  "espn": null,
+  "uf": "PA",
+  "escudo": "tuna-luso",
+  "serie": "D",
+  "apelidos": [
+   "Belém"
+  ],
+  "busca": "\"Tuna Luso\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Uberlândia",
+  "slug": "uberlandia",
+  "cor": "#148C43",
+  "espn": null,
+  "uf": "MG",
+  "escudo": "uberlandia",
+  "serie": "D",
+  "apelidos": [
+   "Uberlândia"
+  ],
+  "busca": "\"Uberlândia\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "União Rondonópolis",
+  "slug": "uniao-rondonopolis",
+  "cor": "#E01419",
+  "espn": null,
+  "uf": "MT",
+  "escudo": "uniao-rondonopolis",
+  "serie": "D",
+  "apelidos": [
+   "Rondonópolis"
+  ],
+  "busca": "\"União Rondonópolis\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Velo Clube",
+  "slug": "velo-clube",
+  "cor": "#96783F",
+  "espn": null,
+  "uf": "SP",
+  "escudo": "velo-clube",
+  "serie": "D",
+  "apelidos": [
+   "Rio Claro"
+  ],
+  "busca": "\"Velo Clube\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "Vitória-ES",
+  "slug": "vitoria-es",
+  "cor": "#424988",
+  "espn": null,
+  "uf": "ES",
+  "escudo": "vitoria-es",
+  "serie": "D",
+  "apelidos": [
+   "Vitória"
+  ],
+  "busca": "\"Vitória-ES\" futebol",
+  "ge": null
+ },
+ {
+  "nome": "XV de Piracicaba",
+  "slug": "xv-de-piracicaba",
+  "cor": "#848484",
+  "espn": null,
+  "uf": "SP",
+  "escudo": "xv-de-piracicaba",
+  "serie": "D",
+  "apelidos": [
+   "Piracicaba"
+  ],
+  "busca": "\"XV de Piracicaba\" futebol",
+  "ge": null
+ }
+]

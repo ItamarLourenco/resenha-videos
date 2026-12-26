@@ -1,0 +1,113 @@
+{
+ "team": "Palmeiras",
+ "crest": "palmeiras",
+ "color": "#006437",
+ "number": 1,
+ "question": "O dia em que o Palmeiras foi a Seleção",
+ "kicker": "O time\ninteiro!",
+ "shirt": {
+  "body": "#ffd91a",
+  "trim": "#0a8f46",
+  "label": "Brasil"
+ },
+ "seconds": 75,
+ "style": "Português do Brasil. Contador de histórias do futebol, apaixonado, com suspense e surpresa, ágil, sem gritar.",
+ "scenes": [
+  {
+   "type": "intro",
+   "say": "Você sabia que o Palmeiras já foi a Seleção Brasileira? | E não foi um ou dois jogadores, não. Foi o time inteiro!"
+  },
+  {
+   "type": "fact",
+   "extra": true,
+   "title": "Era a Academia",
+   "big": "49 gols",
+   "label": "em 16 jogos do Rio-São Paulo",
+   "items": [
+    "Campeão do Rio-São Paulo de 1965"
+   ],
+   "say": "O ano era mil novecentos e sessenta e cinco, e aquele Palmeiras jogava tanta bola que ganhou um apelido: a Academia. | Foram quarenta e nove gols em só dezesseis jogos | e o título do Rio-São Paulo.",
+   "photo": {
+    "src": "palmeiras-1969.jpg",
+    "credit": "Time de 1969 · Arquivo Nacional, domínio público",
+    "dy": 38
+   }
+  },
+  {
+   "type": "shirt",
+   "title": "Vistam a amarelinha!",
+   "to": {
+    "body": "#ffd91a",
+    "trim": "#0a8f46",
+    "label": "Seleção Brasileira"
+   },
+   "items": [
+    "Do goleiro ao ponta-esquerda",
+    "Reservas, técnico e massagista"
+   ],
+   "say": "Aí a CBD, que comandava o futebol brasileiro, fez um convite daqueles: | vistam a amarelinha! | E foi todo mundo: do goleiro ao ponta-esquerda, | os reservas, o técnico e até o massagista.",
+   "photo": {
+    "src": "palmeiras-1960.jpg",
+    "credit": "Time de 1960 · Arquivo Nacional, domínio público",
+    "dy": 35
+   }
+  },
+  {
+   "type": "fact",
+   "title": "O palco: Mineirão",
+   "big": "7/9/1965",
+   "label": "Dia da Independência",
+   "items": [
+    "Festa de inauguração do estádio",
+    "Do outro lado, o Uruguai"
+   ],
+   "say": "E o dia não podia ser melhor: | sete de setembro, feriado da Independência. | O palco era o Mineirão, novinho, em plena festa de inauguração. | E, do outro lado, o Uruguai.",
+   "photo": {
+    "src": "mineirao.jpg",
+    "credit": "Mineirão em 2013 · Renato Cobucci/CC BY-SA"
+   }
+  },
+  {
+   "type": "goals",
+   "roar": 3,
+   "title": "Não teve sofrimento",
+   "home": {
+    "flag": "bandeira-brasil.png",
+    "label": "Brasil"
+   },
+   "away": {
+    "flag": "bandeira-uruguai.png",
+    "label": "Uruguai"
+   },
+   "scorers": [
+    {
+     "name": "Rinaldo"
+    },
+    {
+     "name": "Tupãzinho"
+    },
+    {
+     "name": "Germano"
+    }
+   ],
+   "say": "E não teve sofrimento, não! | Rinaldo fez o primeiro. | Tupãzinho marcou mais um. | E Germano fechou a conta: Brasil três, Uruguai zero. Ou melhor: Palmeiras três, Uruguai zero!"
+  },
+  {
+   "type": "fact",
+   "title": "E o técnico do Brasil?",
+   "big": "Argentino!",
+   "label": "Filpo Núñez, o técnico do Palmeiras",
+   "items": [
+    "1ª vez que um só clube foi a Seleção"
+   ],
+   "say": "E tem mais uma: sabe quem mandava no banco do Brasil? | Um argentino! Filpo Núñez, o técnico daquele Palmeiras. | Foi a primeira vez que um clube, sozinho, representou a Seleção.",
+   "flag": "bandeira-argentina.png"
+  },
+  {
+   "type": "end",
+   "question": "Já sabia dessa?",
+   "say": "História que só o Verdão tem. | Já sabia dessa? Comenta aqui, | e siga a gente pra não perder a próxima!"
+  }
+ ],
+ "back": "#ffffff"
+}

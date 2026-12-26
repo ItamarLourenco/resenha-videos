@@ -1,0 +1,324 @@
+{
+ "cups": [
+  {
+   "id": "paulistao",
+   "name": "Paulistão",
+   "espn": "bra.camp.paulista",
+   "from": "2027-01-01",
+   "to": "2027-04-15",
+   "search": "Paulistão",
+   "about": "Campeonato Paulista 2027, time profissional. 16 clubes, 8 jogos cada na primeira fase. Os 8 melhores vão às quartas e os 2 últimos caem. Quartas previstas para 21/02 e semifinais para 28/02.",
+   "teams": {
+    "corinthians": {
+     "espn": "874",
+     "games": [
+      {"round": "1ª rodada", "home": "Corinthians", "away": "Novorizontino", "date": "2027-01-09", "time": "16h"},
+      {"round": "2ª rodada", "home": "Noroeste", "away": "Corinthians", "date": "2027-01-14", "time": "19h30"},
+      {"round": "3ª rodada", "home": "São Paulo", "away": "Corinthians", "date": "2027-01-17", "time": "20h30"},
+      {"round": "4ª rodada", "home": "Corinthians", "away": "Capivariano", "date": "2027-01-21", "time": "21h30"},
+      {"round": "5ª rodada", "home": "Corinthians", "away": "Santos", "date": "2027-01-24", "time": "20h30"},
+      {"round": "6ª rodada", "home": "Palmeiras", "away": "Corinthians", "date": "2027-01-31", "time": "16h"},
+      {"round": "7ª rodada", "home": "Corinthians", "away": "Primavera", "date": "2027-02-07", "time": "20h30"},
+      {"round": "8ª rodada", "home": "Botafogo-SP", "away": "Corinthians", "date": "2027-02-14", "time": "20h30"}
+     ]
+    },
+    "palmeiras": {
+     "espn": "2029",
+     "games": [
+      {"round": "1ª rodada", "home": "Capivariano", "away": "Palmeiras", "date": "2027-01-09", "time": "20h30"},
+      {"round": "2ª rodada", "home": "Palmeiras", "away": "Santos", "date": "2027-01-13", "time": "19h30"},
+      {"round": "3ª rodada", "home": "Primavera", "away": "Palmeiras", "date": "2027-01-16", "time": "20h30"},
+      {"round": "4ª rodada", "home": "Guarani", "away": "Palmeiras", "date": "2027-01-21", "time": "19h30"},
+      {"round": "5ª rodada", "home": "Palmeiras", "away": "Ferroviária", "date": "2027-01-24"},
+      {"round": "6ª rodada", "home": "Palmeiras", "away": "Corinthians", "date": "2027-01-31", "time": "16h"},
+      {"round": "7ª rodada", "home": "São Paulo", "away": "Palmeiras", "date": "2027-02-06", "time": "16h"},
+      {"round": "8ª rodada", "home": "Palmeiras", "away": "Bragantino", "date": "2027-02-14", "time": "20h30"}
+     ]
+    },
+    "sao-paulo": {
+     "espn": "2026",
+     "games": [
+      {"round": "1ª rodada", "home": "São Paulo", "away": "Mirassol", "date": "2027-01-10", "time": "20h30"},
+      {"round": "2ª rodada", "home": "Portuguesa", "away": "São Paulo", "date": "2027-01-14", "time": "21h30"},
+      {"round": "3ª rodada", "home": "São Paulo", "away": "Corinthians", "date": "2027-01-17", "time": "20h30"},
+      {"round": "4ª rodada", "home": "Santos", "away": "São Paulo", "date": "2027-01-20", "time": "19h45"},
+      {"round": "5ª rodada", "home": "São Bernardo", "away": "São Paulo", "date": "2027-01-23", "time": "20h30"},
+      {"round": "6ª rodada", "home": "São Paulo", "away": "Botafogo-SP", "date": "2027-01-30", "time": "20h30"},
+      {"round": "7ª rodada", "home": "São Paulo", "away": "Palmeiras", "date": "2027-02-06", "time": "16h"},
+      {"round": "8ª rodada", "home": "Novorizontino", "away": "São Paulo", "date": "2027-02-14", "time": "20h30"}
+     ]
+    },
+    "santos": {
+     "espn": "2674",
+     "games": [
+      {"round": "1ª rodada", "home": "Santos", "away": "Guarani", "date": "2027-01-10", "time": "16h"},
+      {"round": "2ª rodada", "home": "Palmeiras", "away": "Santos", "date": "2027-01-13", "time": "19h30"},
+      {"round": "3ª rodada", "home": "Santos", "away": "Juventus", "date": "2027-01-16", "time": "16h"},
+      {"round": "4ª rodada", "home": "Santos", "away": "São Paulo", "date": "2027-01-20", "time": "19h45"},
+      {"round": "5ª rodada", "home": "Corinthians", "away": "Santos", "date": "2027-01-24", "time": "20h30"},
+      {"round": "6ª rodada", "home": "Bragantino", "away": "Santos", "date": "2027-01-31", "time": "20h30"},
+      {"round": "7ª rodada", "home": "Santos", "away": "Portuguesa", "date": "2027-02-07", "time": "16h"},
+      {"round": "8ª rodada", "home": "Mirassol", "away": "Santos", "date": "2027-02-14", "time": "20h30"}
+     ]
+    }
+   },
+   "source": "https://www.gazetaesportiva.com/campeonatos/paulista/fpf-divulga-tabela-detalhada-do-paulistao-de-2027-confira-datas-e-horarios/",
+   "agenda": true
+  },
+  {
+   "id": "carioca",
+   "name": "Carioca",
+   "espn": "bra.camp.carioca",
+   "from": "2027-01-01",
+   "to": "2027-04-15",
+   "search": "Carioca",
+   "about": "Campeonato Carioca 2027, time profissional. 6 rodadas na Taça Guanabara. As datas são da tabela-base da Ferj e ainda podem mudar.",
+   "teams": {
+    "flamengo": {
+     "espn": "819",
+     "games": [
+      {"round": "1ª rodada", "home": "Flamengo", "away": "Boavista", "date": "2027-01-13", "or_date": "2027-01-14"},
+      {"round": "2ª rodada", "home": "Portuguesa-RJ", "away": "Flamengo", "date": "2027-01-16", "or_date": "2027-01-17"},
+      {"round": "3ª rodada", "home": "Americano", "away": "Flamengo", "date": "2027-01-20", "or_date": "2027-01-21"},
+      {"round": "5ª rodada", "home": "Botafogo", "away": "Flamengo", "date": "2027-01-30", "or_date": "2027-01-31"},
+      {"round": "6ª rodada", "home": "Flamengo", "away": "Fluminense", "date": "2027-02-06", "or_date": "2027-02-07"}
+     ],
+     "about": "O Flamengo está no Grupo A. O jogo com o Madureira, da 4ª rodada, não tem data."
+    },
+    "vasco": {
+     "espn": "3454",
+     "about": "O Vasco está no Grupo A.",
+     "games": [
+      {"round": "1ª rodada", "home": "Vasco", "away": "Madureira", "date": "2027-01-13", "or_date": "2027-01-14"},
+      {"round": "2ª rodada", "home": "Boavista", "away": "Vasco", "date": "2027-01-16", "or_date": "2027-01-17"},
+      {"round": "3ª rodada", "home": "Vasco", "away": "Botafogo", "date": "2027-01-20", "or_date": "2027-01-21"},
+      {"round": "4ª rodada", "home": "Fluminense", "away": "Vasco", "date": "2027-01-23", "or_date": "2027-01-24"},
+      {"round": "5ª rodada", "home": "Americano", "away": "Vasco", "date": "2027-01-30", "or_date": "2027-01-31"},
+      {"round": "6ª rodada", "home": "Vasco", "away": "Portuguesa-RJ", "date": "2027-02-06", "or_date": "2027-02-07"}
+     ]
+    }
+   },
+   "source": "https://www.lance.com.br/flamengo/flamengo-conhece-calendario-do-carioca-de-2027-veja-os-jogos.html",
+   "agenda": true
+  },
+  {
+   "id": "copinha",
+   "name": "Copinha",
+   "from": "2027-01-01",
+   "to": "2027-01-25",
+   "search": "Copinha",
+   "about": "Copa São Paulo de Futebol Júnior 2027, time sub-20 (a base, não o profissional). De 2 a 25 de janeiro, com 128 clubes em 32 grupos.",
+   "teams": {
+    "corinthians": {
+     "about": "Grupo 8, em Sorocaba. O Corinthians é o maior campeão, com 11 títulos.",
+     "games": [
+      {"round": "1ª rodada", "home": "Corinthians", "away": "Cerrado", "date": "2027-01-03", "time": "11h"},
+      {"round": "2ª rodada", "home": "Tirol", "away": "Corinthians", "date": "2027-01-06", "time": "21h"},
+      {"round": "3ª rodada", "home": "Real Soccer", "away": "Corinthians", "date": "2027-01-09", "time": "10h"}
+     ]
+    },
+    "palmeiras": {
+     "about": "Grupo 25, em Barueri.",
+     "games": [
+      {"round": "1ª rodada", "home": "Palmeiras", "away": "Pinheiro", "date": "2027-01-05", "time": "21h"},
+      {"round": "2ª rodada", "home": "Palmeiras", "away": "FC Cascavel", "date": "2027-01-08", "time": "21h"},
+      {"round": "3ª rodada", "home": "Palmeiras", "away": "Santa Cruz", "date": "2027-01-11", "time": "19h"}
+     ]
+    },
+    "sao-paulo": {
+     "about": "Grupo 15, em São Carlos. O São Paulo foi vice-campeão em 2026.",
+     "games": [
+      {"round": "1ª rodada", "home": "São Paulo", "away": "Quixadá", "date": "2027-01-04", "time": "19h"},
+      {"round": "2ª rodada", "home": "Capitão Poço", "away": "São Paulo", "date": "2027-01-07", "time": "17h"},
+      {"round": "3ª rodada", "home": "Grêmio São-Carlense", "away": "São Paulo", "date": "2027-01-10", "time": "11h"}
+     ]
+    },
+    "santos": {
+     "about": "Grupo 18, em Araras.",
+     "games": [
+      {"round": "1ª rodada", "home": "Santos", "away": "Itabaiana", "date": "2027-01-03", "time": "19h"},
+      {"round": "2ª rodada", "home": "Porto Vitória", "away": "Santos", "date": "2027-01-06", "time": "17h30"},
+      {"round": "3ª rodada", "home": "União São João", "away": "Santos", "date": "2027-01-09", "time": "19h"}
+     ]
+    },
+    "vasco": {
+     "games": [
+      {"round": "1ª rodada", "home": "Vasco", "away": "Camaçariense", "date": "2027-01-03", "time": "11h"},
+      {"round": "2ª rodada", "home": "Barra-SC", "away": "Vasco", "date": "2027-01-06", "time": "15h"},
+      {"round": "3ª rodada", "home": "União Mogi", "away": "Vasco", "date": "2027-01-09", "time": "10h30"}
+     ]
+    }
+   },
+   "source": "https://jornalopiniao.net/copinha-2027-veja-tabela-detalhada-da-primeira-fase-com-datas-e-horarios-dos-jogos/",
+   "agenda": true
+  },
+  {
+   "id": "supercopa",
+   "name": "Supercopa",
+   "espn": "bra.supercopa_do_brazil",
+   "from": "2027-01-01",
+   "to": "2027-12-31",
+   "about": "Supercopa Rei 2027, jogo único entre o campeão brasileiro (Flamengo) e o da Copa do Brasil (Palmeiras), no Mané Garrincha, em Brasília.",
+   "source": "https://www.terra.com.br/esportes/futebol/flamengo-x-palmeiras-veja-data-e-horario-da-decisao-da-supercopa-rei-de-2027,e93a2c31ec8ab2f9130e69d7e4f423f6x8xajbyx.html",
+   "teams": {
+    "palmeiras": {
+     "espn": "2029",
+     "games": [
+      {"round": "Jogo único", "home": "Flamengo", "away": "Palmeiras", "date": "2027-01-24", "time": "16h"}
+     ]
+    },
+    "flamengo": {
+     "espn": "819",
+     "games": [
+      {"round": "Jogo único", "home": "Flamengo", "away": "Palmeiras", "date": "2027-01-24", "time": "16h"}
+     ]
+    }
+   }
+  },
+  {
+   "id": "brasileirao",
+   "name": "Brasileirão",
+   "espn": "bra.1",
+   "from": "2027-01-01",
+   "to": "2027-12-31",
+   "about": "Brasileirão Série A 2027, de 27/01 a 01/12.",
+   "start": {"date": "2027-01-27", "when": "27 jan", "text": "1ª rodada"},
+   "source": "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro/a/cbf-oficializa-calendario-do-futebol-profissional-masculino-de-2027",
+   "teams": {
+    "palmeiras": {
+     "espn": "2029",
+     "games": []
+    },
+    "corinthians": {
+     "espn": "874",
+     "games": []
+    },
+    "flamengo": {
+     "espn": "819",
+     "games": []
+    },
+    "sao-paulo": {
+     "espn": "2026",
+     "games": []
+    },
+    "vasco": {
+     "espn": "3454",
+     "games": []
+    },
+    "santos": {
+     "espn": "2674",
+     "games": []
+    }
+   }
+  },
+  {
+   "id": "recopa",
+   "name": "Recopa",
+   "espn": "conmebol.recopa",
+   "from": "2027-01-01",
+   "to": "2027-12-31",
+   "about": "Recopa Sul-Americana 2027, em ida e volta, entre os campeões da Libertadores (Palmeiras) e da Sul-Americana (Boca Juniors) de 2026.",
+   "source": "https://www.gazetaesportiva.com/campeonatos/libertadores-da-america/calendario-conmebol-2027-libertadores-sul-americana-recopa/",
+   "teams": {
+    "palmeiras": {
+     "espn": "2029",
+     "games": [
+      {"round": "Ida", "home": "Boca Juniors", "away": "Palmeiras", "date": "2027-02-17"},
+      {"round": "Volta", "home": "Palmeiras", "away": "Boca Juniors", "date": "2027-02-24"}
+     ]
+    }
+   }
+  },
+  {
+   "id": "copa-do-brasil",
+   "name": "Copa do Brasil",
+   "espn": "bra.copa_do_brazil",
+   "from": "2027-01-01",
+   "to": "2027-12-31",
+   "about": "Copa do Brasil 2027. Os clubes da Série A entram na quinta fase, com datas a partir de 24/02. Adversário não definido.",
+   "start": {"date": "2027-02-24", "when": "24 fev", "text": "Quinta fase, a partir do dia 24"},
+   "source": "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro/a/cbf-oficializa-calendario-do-futebol-profissional-masculino-de-2027",
+   "teams": {
+    "palmeiras": {
+     "espn": "2029",
+     "games": []
+    },
+    "corinthians": {
+     "espn": "874",
+     "games": []
+    },
+    "flamengo": {
+     "espn": "819",
+     "games": []
+    },
+    "sao-paulo": {
+     "espn": "2026",
+     "games": []
+    },
+    "vasco": {
+     "espn": "3454",
+     "games": []
+    },
+    "santos": {
+     "espn": "2674",
+     "games": []
+    }
+   }
+  },
+  {
+   "id": "libertadores",
+   "name": "Libertadores",
+   "espn": "conmebol.libertadores",
+   "from": "2027-01-01",
+   "to": "2027-12-31",
+   "about": "Libertadores 2027.",
+   "start": {"date": "2027-04-07", "when": "Abril", "text": "Fase de grupos"},
+   "source": "https://www.gazetaesportiva.com/campeonatos/libertadores-da-america/calendario-conmebol-2027-libertadores-sul-americana-recopa/",
+   "teams": {
+    "palmeiras": {
+     "espn": "2029",
+     "games": [],
+     "about": "O time está na fase de grupos, que começa em abril. Sorteio dos grupos em 17/03."
+    },
+    "flamengo": {
+     "espn": "819",
+     "games": [],
+     "about": "O time está na fase de grupos, que começa em abril. Sorteio dos grupos em 17/03."
+    },
+    "santos": {
+     "espn": "2674",
+     "about": "O Santos joga a fase preliminar, em ida e volta, para tentar chegar à fase de grupos.",
+     "start": null,
+     "games": [
+      {"round": "Fase preliminar · ida", "home": "Everton (Chile)", "away": "Santos", "date": "2027-02-16", "time": "21h30"},
+      {"round": "Fase preliminar · volta", "home": "Santos", "away": "Everton (Chile)", "date": "2027-02-23", "time": "21h30"}
+     ]
+    }
+   }
+  },
+  {
+   "id": "sul-americana",
+   "name": "Sul-Americana",
+   "espn": "conmebol.sudamericana",
+   "from": "2027-01-01",
+   "to": "2027-12-31",
+   "about": "Copa Sul-Americana 2027. O time se classificou pelo Brasileirão de 2026. A fase de grupos começa em abril.",
+   "start": {"date": "2027-04-07", "when": "Abril", "text": "Fase de grupos"},
+   "source": "https://www.gazetaesportiva.com/campeonatos/libertadores-da-america/calendario-conmebol-2027-libertadores-sul-americana-recopa/",
+   "teams": {
+    "corinthians": {
+     "espn": "874",
+     "games": []
+    },
+    "sao-paulo": {
+     "espn": "2026",
+     "games": []
+    },
+    "vasco": {
+     "espn": "3454",
+     "games": []
+    }
+   }
+  }
+ ]
+}

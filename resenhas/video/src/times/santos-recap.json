@@ -1,0 +1,163 @@
+{
+ "team": "Santos",
+ "crest": "santos",
+ "color": "#454545",
+ "dark": "#050505",
+ "year": "2026",
+ "profile": "@resenhas.fc.santos",
+ "seconds": 60,
+ "style": "Português do Brasil. Locutor esportivo apaixonado fazendo a retrospectiva de um ano histórico: emocionado, vibrante, ritmo rápido e ágil, sem pausas longas, ênfase nos títulos, sem gritar.",
+ "cover": {
+  "question": "Como foi o 2026 do Peixe?",
+  "titles": [
+   "VAGA NA LIBERTADORES",
+   "GABIGOL: 26 GOLS",
+   "NEYMAR: 12 GOLS",
+   "7º NO BRASILEIRÃO"
+  ],
+  "line": "De volta à Libertadores"
+ },
+ "bed": 1,
+ "scenes": [
+  {
+   "type": "intro",
+   "say": "Como foi o dois mil e vinte e seis do Peixe? | De volta à Libertadores, | com Gabigol artilheiro!"
+  },
+  {
+   "type": "wins",
+   "say": "Ganhou clássico na casa do rival: | um a zero no Corinthians, em Itaquera, | e dois a um no São Paulo, com dois de Gabigol!",
+   "title": "CLÁSSICO FORA",
+   "games": [
+    {
+     "rival": "corinthians",
+     "name": "Em Itaquera, gol de Oliva",
+     "score": "1x0"
+    },
+    {
+     "rival": "sao-paulo",
+     "name": "No Morumbis, dois de Gabigol",
+     "score": "2x1"
+    }
+   ],
+   "roar": 2
+  },
+  {
+   "type": "wins",
+   "say": "E as copas? | Parou nas quartas da Copa do Brasil, para o Palmeiras, | e nos pênaltis da Sul-Americana, contra o Atlético Mineiro.",
+   "title": "E AS COPAS?",
+   "games": [
+    {
+     "rival": "palmeiras",
+     "name": "Quartas da Copa do Brasil",
+     "score": "0x3"
+    },
+    {
+     "rival": "atletico-mg",
+     "name": "Quartas da Sula, nos pênaltis",
+     "score": "2x4"
+    }
+   ]
+  },
+  {
+   "type": "wins",
+   "say": "Mas teve goleada: | três a zero no Vasco, em São Januário, | e quatro a um na Venezuela.",
+   "title": "DIA DE GOLEADA",
+   "games": [
+    {
+     "rival": "vasco",
+     "name": "Em São Januário",
+     "score": "3x0"
+    },
+    {
+     "rival": "ucv",
+     "name": "Sul-Americana, na Venezuela",
+     "score": "4x1"
+    }
+   ],
+   "roar": 2
+  },
+  {
+   "type": "title",
+   "roar": 1,
+   "cup": "LIBERTADORES",
+   "tag": "DEPOIS DE 6 ANOS!",
+   "when": "2 de dezembro",
+   "rival": "botafogo",
+   "score": "4x0",
+   "line": "Três gols de Everton Cebolinha",
+   "say": "E na última rodada, | quatro a zero no Botafogo, com três de Cebolinha. | O Santos voltou!",
+   "kicker": "DE VOLTA À"
+  },
+  {
+   "type": "numbers",
+   "say": "Foram sessenta e cinco jogos, | vinte e cinco vitórias | e o sétimo lugar no Brasileirão.",
+   "title": "O ANO EM NÚMEROS",
+   "items": [
+    {
+     "n": 65,
+     "label": "jogos"
+    },
+    {
+     "n": 25,
+     "label": "vitórias"
+    },
+    {
+     "n": 7,
+     "label": "lugar no Brasileirão",
+     "suffix": "º"
+    }
+   ]
+  },
+  {
+   "type": "scorers",
+   "say": "E noventa e seis gols! | Gabigol fez vinte e seis, | Neymar, doze, | Barreal e Rollheiser, seis cada.",
+   "title": "gols no ano",
+   "total": 96,
+   "items": [
+    {
+     "place": "1º",
+     "name": "Gabigol",
+     "n": 26
+    },
+    {
+     "place": "2º",
+     "name": "Neymar",
+     "n": 12
+    },
+    {
+     "place": "3º",
+     "name": "Barreal",
+     "n": 6
+    },
+    {
+     "place": "3º",
+     "name": "Rollheiser",
+     "n": 6
+    }
+   ]
+  },
+  {
+   "type": "facts",
+   "say": "Três curiosidades do ano: | faltou um gol para o recorde pessoal de Gabigol, | a maior goleada foi seis a zero no Velo Clube, | e foram só cinco derrotas em casa!",
+   "title": "CURIOSIDADES DE 2026",
+   "items": [
+    {
+     "big": "1",
+     "text": "gol faltou para o recorde pessoal de Gabigol"
+    },
+    {
+     "big": "6",
+     "text": "a zero no Velo Clube, a maior goleada"
+    },
+    {
+     "big": "5",
+     "text": "derrotas em 32 jogos em casa"
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "say": "Qual foi o melhor momento? | Comente aqui | e siga para ver jogos, placares e tudo mais!"
+  }
+ ]
+}

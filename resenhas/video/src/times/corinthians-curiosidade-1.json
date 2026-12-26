@@ -1,0 +1,99 @@
+{
+ "team": "Corinthians",
+ "crest": "corinthians",
+ "color": "#1f1f1f",
+ "back": "#ffffff",
+ "number": 1,
+ "question": "A invasão do Maracanã",
+ "kicker": "Dezembro\nde 1976",
+ "photo": {
+  "src": "corinthians-onibus-1976.jpg",
+  "credit": "Acervo Adamo Bazani · Mílton Jung/CC BY"
+ },
+ "seconds": 75,
+ "style": "Português do Brasil. Contador de histórias do futebol, apaixonado, com suspense e surpresa, ritmo ágil, sem pausas longas, sem gritar.",
+ "scenes": [
+  {
+   "type": "intro",
+   "say": "Você já ouviu falar do dia em que a Fiel tomou o Maracanã? | Foi a famosa invasão corinthiana!"
+  },
+  {
+   "type": "fact",
+   "extra": true,
+   "title": "Na fila",
+   "big": "22 anos",
+   "label": "sem ganhar um título",
+   "photo": {
+    "src": "corinthians-torcida.jpg",
+    "credit": "Torcida em 2009 · Rodrigo Gianesi/CC BY"
+   },
+   "items": [
+    "Semifinal do Brasileirão, no Rio"
+   ],
+   "say": "Era mil novecentos e setenta e seis, e o Corinthians vivia um jejum danado: | vinte e dois anos sem título! | Aí veio a semifinal do Brasileirão, em jogo único, lá no Rio."
+  },
+  {
+   "type": "fact",
+   "title": "Todo mundo pra estrada",
+   "big": "Recorde",
+   "label": "de movimento na Via Dutra",
+   "items": [
+    "Nasceu a Operação Corinthians"
+   ],
+   "say": "E a torcida pegou a estrada: carro, perua, ônibus, valia tudo. | O movimento bateu o recorde da Via Dutra | e exigiu até um esquema especial: a Operação Corinthians."
+  },
+  {
+   "type": "fact",
+   "title": "Maracanã lotado",
+   "big": "146.043",
+   "label": "pagantes",
+   "photo": {
+    "src": "maracana-1976.jpg",
+    "credit": "Maracanã em 1976 · Fortepan/Kátai Gyuláné/CC BY-SA"
+   },
+   "items": [
+    "40 mil ingressos para a Fiel",
+    "Há quem fale em 70 mil"
+   ],
+   "say": "No dia cinco de dezembro, o Maracanã estava lotado: | cento e quarenta e seis mil pagantes. | O Fluminense liberou quarenta mil ingressos pra Fiel, | mas tem quem jure que foram setenta mil corinthianos."
+  },
+  {
+   "type": "goals",
+   "roar": 2,
+   "title": "Debaixo de um dilúvio",
+   "home": {
+    "crest": "fluminense",
+    "label": "Fluminense"
+   },
+   "away": {
+    "crest": "corinthians",
+    "label": "Corinthians"
+   },
+   "scorers": [
+    {
+     "name": "Carlos Alberto Pintinho"
+    },
+    {
+     "name": "Ruço",
+     "side": "away"
+    }
+   ],
+   "say": "Do outro lado, a Máquina Tricolor, de Rivellino. E caiu um dilúvio! | Pintinho abriu o placar pro Fluminense, | mas Ruço empatou: um a um. Foi pros pênaltis!"
+  },
+  {
+   "type": "fact",
+   "title": "O herói",
+   "big": "2 pênaltis",
+   "label": "defendidos pelo goleiro Tobias",
+   "items": [
+    "Corinthians na final!"
+   ],
+   "say": "E aí apareceu o herói do dia: | o goleiro Tobias pegou duas cobranças | e botou o Timão na final do Brasileirão!"
+  },
+  {
+   "type": "end",
+   "question": "Alguém aí foi?",
+   "say": "O título não veio naquele ano, mas a invasão virou lenda. | Alguém da sua família estava lá? Comenta aqui, | e siga a gente pra não perder a próxima!"
+  }
+ ]
+}

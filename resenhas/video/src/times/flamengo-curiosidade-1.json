@@ -1,0 +1,106 @@
+{
+ "team": "Flamengo",
+ "crest": "flamengo",
+ "color": "#C8102E",
+ "back": "#141414",
+ "number": 1,
+ "question": "3 minutos que mudaram tudo",
+ "kicker": "Lima,\n2019",
+ "photo": {
+  "src": "gabigol-2020.jpg",
+  "credit": "Gabigol em 2020 · Palácio do Planalto/CC BY",
+  "dy": 22
+ },
+ "seconds": 75,
+ "style": "Português do Brasil. Contador de histórias do futebol, apaixonado, com suspense e surpresa, ritmo ágil, sem pausas longas, sem gritar.",
+ "scenes": [
+  {
+   "type": "intro",
+   "say": "Quanto tempo leva pra mudar a história de um clube? | O Flamengo precisou de três minutos!"
+  },
+  {
+   "type": "fact",
+   "extra": true,
+   "title": "A espera",
+   "big": "38 anos",
+   "label": "desde a Libertadores de 1981",
+   "photo": {
+    "src": "flamengo-torcida.jpg",
+    "credit": "Torcida em 2009 · Van Dijck/CC BY-SA"
+   },
+   "items": [
+    "1ª final em jogo único"
+   ],
+   "say": "Vinte e três de novembro de dois mil e dezenove. O Flamengo estava na final da Libertadores. | Eram trinta e oito anos de espera, desde o time do Zico. | E, pela primeira vez, a final era em jogo único."
+  },
+  {
+   "type": "fact",
+   "title": "A final mudou de país",
+   "big": "Lima",
+   "label": "no lugar de Santiago, no Chile",
+   "photo": {
+    "src": "lima-2019.jpg",
+    "credit": "A abertura, no dia da final · Sigloestadio21/CC BY-SA",
+    "dy": 40
+   },
+   "items": [
+    "Rival: River, campeão de 2018"
+   ],
+   "say": "A final era pra ser no Chile, mas mudou por causa dos protestos no país. | Foi parar em Lima, no Peru. | E o rival era o River Plate, campeão do ano anterior."
+  },
+  {
+   "type": "fact",
+   "title": "Que sufoco!",
+   "big": "14 minutos",
+   "label": "e gol de Borré, do River",
+   "photo": {
+    "src": "monumental-lima.jpg",
+    "credit": "Estádio Monumental em 2021 · Sigloestadio21/CC BY-SA"
+   },
+   "items": [
+    "1 a 0 até os 43 do 2º tempo"
+   ],
+   "say": "E começou mal: | aos catorze minutos, Borré fez um a zero pro River. | E ficou assim até os quarenta e três do segundo tempo!"
+  },
+  {
+   "type": "goals",
+   "roar": 2,
+   "title": "Aí apareceu ele",
+   "home": {
+    "crest": "flamengo",
+    "label": "Flamengo"
+   },
+   "away": {
+    "crest": "ar-river-plate",
+    "label": "River Plate",
+    "goals": 1
+   },
+   "scorers": [
+    {
+     "name": "Gabigol",
+     "tag": "43 do 2º"
+    },
+    {
+     "name": "Gabigol",
+     "tag": "46 do 2º"
+    }
+   ],
+   "say": "Faltava quase nada. Aí apareceu ele! | Bruno Henrique, Arrascaeta, Gabigol: tudo igual! | Três minutos depois, lançamento do Diego, a zaga bateu cabeça, e Gabigol de novo: dois a um!"
+  },
+  {
+   "type": "fact",
+   "title": "E ainda teve mais",
+   "big": "Expulso!",
+   "label": "Gabigol levou o vermelho no fim",
+   "items": [
+    "Flamengo bicampeão da América"
+   ],
+   "say": "E ainda teve mais: | Gabigol foi expulso logo depois do gol! | Mas a taça já era rubro-negra: Flamengo bicampeão da América!"
+  },
+  {
+   "type": "end",
+   "question": "Onde você estava?",
+   "say": "Três minutos que ninguém esquece. | Onde você estava nessa hora? Comenta aqui, | e siga a gente pra não perder a próxima!"
+  }
+ ]
+}

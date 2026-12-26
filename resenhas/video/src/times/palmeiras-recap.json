@@ -1,0 +1,159 @@
+{
+ "team": "Palmeiras",
+ "crest": "palmeiras",
+ "color": "#00693e",
+ "dark": "#00170d",
+ "year": "2026",
+ "profile": "@resenhas.fc.palmeiras",
+ "seconds": 60,
+ "style": "Português do Brasil. Locutor esportivo apaixonado fazendo a retrospectiva de um ano histórico: emocionado, vibrante, ritmo rápido e ágil, sem pausas longas, ênfase nos títulos, sem gritar.",
+ "cover": {
+  "titles": [
+   "PAULISTÃO",
+   "LIBERTADORES",
+   "COPA DO BRASIL",
+   "DÉRBI DAS AMÉRICAS"
+  ],
+  "line": "4 títulos em um ano só",
+  "question": "Como foi o 2026 do Verdão?"
+ },
+ "scenes": [
+  {
+   "type": "intro",
+   "say": "Como foi o dois mil e vinte e seis do Verdão? | Quatro títulos em um ano só, | pela primeira vez na história!"
+  },
+  {
+   "type": "title",
+   "roar": 1,
+   "cup": "PAULISTÃO",
+   "tag": "1º DO ANO!",
+   "when": "8 de março",
+   "rival": "novorizontino",
+   "score": "2x1",
+   "line": "Final, jogo de volta",
+   "say": "Em março, | dois a um no Novorizontino, | e o Paulistão é nosso!"
+  },
+  {
+   "type": "title",
+   "roar": 1,
+   "cup": "LIBERTADORES",
+   "tag": "É TETRA!",
+   "when": "28 de novembro",
+   "rival": "ar-estudiantes",
+   "score": "1x0",
+   "line": "Gol de Ramón Sosa",
+   "say": "Em novembro, a Libertadores! | Um a zero no Estudiantes, gol de Ramón Sosa. | É tetra!"
+  },
+  {
+   "type": "title",
+   "roar": 1,
+   "cup": "COPA|DO BRASIL",
+   "tag": "É PENTA!",
+   "when": "6 de dezembro",
+   "rival": "gremio",
+   "score": "2x1",
+   "line": "Gols de Flaco López e Jhon Arias",
+   "say": "Oito dias depois, a Copa do Brasil! | Dois a um no Grêmio, com Flaco López e Arias. | É penta!"
+  },
+  {
+   "type": "title",
+   "roar": 1,
+   "cup": "DÉRBI DAS|AMÉRICAS",
+   "tag": "4º DO ANO!",
+   "when": "9 de dezembro",
+   "rival": "toluca",
+   "score": "2x1",
+   "line": "Gols de Flaco López e Ramón Sosa",
+   "say": "No Catar, o Dérbi das Américas! | Dois a um no Toluca, | a quarta taça do ano!"
+  },
+  {
+   "type": "wins",
+   "title": "E O MUNDIAL?",
+   "games": [
+    {
+     "rival": "toluca",
+     "name": "Dérbi das Américas",
+     "score": "2x1"
+    },
+    {
+     "rival": "mamelodi-sundowns",
+     "name": "Semifinal, caiu nos pênaltis",
+     "score": "0x0"
+    }
+   ],
+   "say": "E o Mundial? | Passou pelo Toluca, | mas caiu nos pênaltis, na semifinal."
+  },
+  {
+   "type": "numbers",
+   "title": "O ANO EM NÚMEROS",
+   "items": [
+    {
+     "n": 74,
+     "label": "jogos"
+    },
+    {
+     "n": 44,
+     "label": "vitórias"
+    },
+    {
+     "n": 2,
+     "suffix": "º",
+     "label": "lugar no Brasileirão"
+    }
+   ],
+   "say": "Foram setenta e quatro jogos, | quarenta e quatro vitórias | e o vice no Brasileirão."
+  },
+  {
+   "type": "scorers",
+   "title": "gols no ano",
+   "total": 121,
+   "items": [
+    {
+     "place": "1º",
+     "name": "Flaco López",
+     "n": 26
+    },
+    {
+     "place": "2º",
+     "name": "Mauricio",
+     "n": 15
+    },
+    {
+     "place": "3º",
+     "name": "Jhon Arias",
+     "n": 12
+    },
+    {
+     "place": "3º",
+     "name": "Ramón Sosa",
+     "n": 12
+    }
+   ],
+   "say": "E cento e vinte e um gols! | Flaco López fez vinte e seis, | Maurício, quinze, | Arias e Sosa, doze cada."
+  },
+  {
+   "type": "facts",
+   "title": "CURIOSIDADES DE 2026",
+   "items": [
+    {
+     "big": "11",
+     "text": "dias para ganhar 3 taças"
+    },
+    {
+     "big": "14",
+     "text": "títulos de Abel, o técnico recordista do clube"
+    },
+    {
+     "big": "2",
+     "text": "gols de Sosa em decisões internacionais"
+    }
+   ],
+   "say": "Três curiosidades do ano: | foram três taças em onze dias, | Abel chegou a quatorze títulos, | e Sosa marcou nas duas decisões internacionais!"
+  },
+  {
+   "type": "end",
+   "say": "Qual foi o melhor momento? | Comente aqui | e siga para ver jogos, placares e tudo mais!"
+  }
+ ],
+ "bed": 1
+}

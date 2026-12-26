@@ -1,0 +1,40 @@
+# sistema e editores
+.DS_Store
+.idea/
+*.iml
+*.log
+
+# credenciais (ficam em ~/.env e ~/.config)
+.env*
+*.pem
+*.key
+*.jks
+*.keystore
+key.properties
+
+# Node / Next
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+
+# Flutter / Android / iOS
+.dart_tool/
+build/
+.flutter-plugins-dependencies
+.gradle/
+local.properties
+**/ios/Flutter/ephemeral/
+**/ios/Pods/
+
+# dados gerados pelas APIs (vão para os buckets, não para o git)
+resenhas/apis/*/cache/
+resenhas/apis/*/cache-*/
+resenhas/arquivo/site-web/dist/
+__pycache__/
+*.pyc
+
+# local agent state (Claude worktrees, Garage IA runs/cards)
+.claude/
+.garage/

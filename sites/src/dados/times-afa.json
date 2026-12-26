@@ -1,0 +1,514 @@
+[
+ {
+  "nome": "Boca Juniors",
+  "slug": "boca-juniors",
+  "cor": "#103F79",
+  "espn": "5",
+  "uf": "CABA",
+  "escudo": "ar-boca-juniors",
+  "serie": "ARG",
+  "apelidos": [
+   "Boca",
+   "Xeneize",
+   "CABJ"
+  ],
+  "busca": "\"Boca Juniors\"",
+  "ge": null,
+  "zona": "A"
+ },
+ {
+  "nome": "River Plate",
+  "slug": "river-plate",
+  "cor": "#E2001A",
+  "espn": "16",
+  "uf": "CABA",
+  "escudo": "ar-river-plate",
+  "serie": "ARG",
+  "apelidos": [
+   "River",
+   "Millonario",
+   "CARP"
+  ],
+  "busca": "\"River Plate\"",
+  "ge": null,
+  "zona": "B",
+  "escuro": true
+ },
+ {
+  "nome": "Racing",
+  "slug": "racing",
+  "cor": "#409FFF",
+  "espn": "15",
+  "uf": "GBA",
+  "escudo": "ar-racing",
+  "serie": "ARG",
+  "apelidos": [
+   "Racing Club",
+   "La Academia",
+   "Academia"
+  ],
+  "busca": "\"Racing\" (Avellaneda OR Academia OR fútbol OR Clausura OR \"Racing Club\")",
+  "ge": null,
+  "zona": "B"
+ },
+ {
+  "nome": "Independiente",
+  "slug": "independiente",
+  "cor": "#C60000",
+  "espn": "11",
+  "uf": "GBA",
+  "escudo": "ar-independiente",
+  "serie": "ARG",
+  "apelidos": [
+   "El Rojo",
+   "Rojo",
+   "Rey de Copas",
+   "CAI"
+  ],
+  "busca": "\"Independiente\" (Avellaneda OR Rojo OR fútbol OR Clausura) -Rivadavia -Valle",
+  "ge": null,
+  "zona": "A"
+ },
+ {
+  "nome": "San Lorenzo",
+  "slug": "san-lorenzo",
+  "cor": "#1A3A8F",
+  "espn": "18",
+  "uf": "CABA",
+  "escudo": "ar-san-lorenzo",
+  "serie": "ARG",
+  "apelidos": [
+   "El Ciclón",
+   "Ciclón",
+   "Cuervo",
+   "CASLA"
+  ],
+  "busca": "\"San Lorenzo\" (Ciclón OR Boedo OR fútbol OR Clausura OR Cuervo)",
+  "ge": null,
+  "zona": "A",
+  "escuro": true
+ },
+ {
+  "nome": "Estudiantes",
+  "slug": "estudiantes",
+  "cor": "#C60000",
+  "espn": "8",
+  "uf": "GBA",
+  "escudo": "ar-estudiantes",
+  "serie": "ARG",
+  "apelidos": [
+   "Pincha",
+   "Pincharrata",
+   "Estudiantes de La Plata",
+   "EDLP"
+  ],
+  "busca": "\"Estudiantes\" (\"La Plata\" OR Pincha OR Verón OR Clausura) -\"Río Cuarto\"",
+  "ge": null,
+  "zona": "A",
+  "escuro": true
+ },
+ {
+  "nome": "Gimnasia",
+  "slug": "gimnasia",
+  "cor": "#1B3F8B",
+  "espn": "9",
+  "uf": "GBA",
+  "escudo": "ar-gimnasia",
+  "serie": "ARG",
+  "apelidos": [
+   "Lobo",
+   "Tripero",
+   "Gimnasia La Plata",
+   "GELP"
+  ],
+  "busca": "\"Gimnasia\" (\"La Plata\" OR Lobo OR Tripero OR \"Gimnasia y Esgrima\") -Mendoza",
+  "ge": null,
+  "zona": "B",
+  "escuro": true
+ },
+ {
+  "nome": "Vélez",
+  "slug": "velez",
+  "cor": "#0070B0",
+  "espn": "21",
+  "uf": "CABA",
+  "escudo": "ar-velez",
+  "serie": "ARG",
+  "apelidos": [
+   "El Fortín",
+   "Fortín",
+   "Vélez Sarsfield"
+  ],
+  "busca": "\"Vélez\" (Fortín OR Liniers OR fútbol OR Clausura OR Sarsfield)",
+  "ge": null,
+  "zona": "A"
+ },
+ {
+  "nome": "Huracán",
+  "slug": "huracan",
+  "cor": "#C60000",
+  "espn": "10",
+  "uf": "CABA",
+  "escudo": "ar-huracan",
+  "serie": "ARG",
+  "apelidos": [
+   "Globo",
+   "Quemero"
+  ],
+  "busca": "\"Huracán\" (Globo OR fútbol OR Quemero OR Clausura OR \"Parque Patricios\")",
+  "ge": null,
+  "zona": "B"
+ },
+ {
+  "nome": "Argentinos Juniors",
+  "slug": "argentinos-juniors",
+  "cor": "#C60000",
+  "espn": "3",
+  "uf": "CABA",
+  "escudo": "ar-argentinos-juniors",
+  "serie": "ARG",
+  "apelidos": [
+   "Argentinos",
+   "Bicho",
+   "Semillero del Mundo"
+  ],
+  "busca": "\"Argentinos Juniors\"",
+  "ge": null,
+  "zona": "B",
+  "escuro": true
+ },
+ {
+  "nome": "Lanús",
+  "slug": "lanus",
+  "cor": "#9F0000",
+  "espn": "12",
+  "uf": "GBA",
+  "escudo": "ar-lanus",
+  "serie": "ARG",
+  "apelidos": [
+   "Granate",
+   "El Granate"
+  ],
+  "busca": "\"Lanús\" (Granate OR fútbol OR Clausura)",
+  "ge": null,
+  "zona": "A"
+ },
+ {
+  "nome": "Banfield",
+  "slug": "banfield",
+  "cor": "#00843D",
+  "espn": "235",
+  "uf": "GBA",
+  "escudo": "ar-banfield",
+  "serie": "ARG",
+  "apelidos": [
+   "Taladro",
+   "El Taladro"
+  ],
+  "busca": "\"Banfield\" (Taladro OR fútbol OR Clausura)",
+  "ge": null,
+  "zona": "B"
+ },
+ {
+  "nome": "Newell's",
+  "slug": "newells",
+  "cor": "#D2001E",
+  "espn": "14",
+  "uf": "Santa Fe",
+  "escudo": "ar-newells",
+  "serie": "ARG",
+  "apelidos": [
+   "La Lepra",
+   "Lepra",
+   "Newell's Old Boys",
+   "Newells"
+  ],
+  "busca": "\"Newell's\"",
+  "ge": null,
+  "zona": "A"
+ },
+ {
+  "nome": "Rosario Central",
+  "slug": "rosario-central",
+  "cor": "#0A3A82",
+  "espn": "17",
+  "uf": "Santa Fe",
+  "escudo": "ar-rosario-central",
+  "serie": "ARG",
+  "apelidos": [
+   "Canalla",
+   "Central",
+   "El Canalla"
+  ],
+  "busca": "\"Rosario Central\"",
+  "ge": null,
+  "zona": "B"
+ },
+ {
+  "nome": "Talleres",
+  "slug": "talleres",
+  "cor": "#0B2D6B",
+  "espn": "19",
+  "uf": "Córdoba",
+  "escudo": "ar-talleres",
+  "serie": "ARG",
+  "apelidos": [
+   "La T",
+   "Matador",
+   "Talleres de Córdoba"
+  ],
+  "busca": "\"Talleres\" (Matador OR fútbol OR Clausura OR \"La T\" OR Córdoba)",
+  "ge": null,
+  "zona": "A"
+ },
+ {
+  "nome": "Belgrano",
+  "slug": "belgrano",
+  "cor": "#3FA9E0",
+  "espn": "4",
+  "uf": "Córdoba",
+  "escudo": "ar-belgrano",
+  "serie": "ARG",
+  "apelidos": [
+   "Pirata",
+   "El Pirata",
+   "Celeste"
+  ],
+  "busca": "\"Belgrano\" (Pirata OR fútbol OR Alberdi OR Clausura OR Córdoba)",
+  "ge": null,
+  "zona": "B"
+ },
+ {
+  "nome": "Instituto",
+  "slug": "instituto",
+  "cor": "#C60000",
+  "espn": "2975",
+  "uf": "Córdoba",
+  "escudo": "ar-instituto",
+  "serie": "ARG",
+  "apelidos": [
+   "La Gloria",
+   "Gloria",
+   "IACC"
+  ],
+  "busca": "\"Instituto\" (Córdoba OR Gloria OR \"Alta Córdoba\") (fútbol OR Clausura OR Liga)",
+  "ge": null,
+  "zona": "A"
+ },
+ {
+  "nome": "Unión",
+  "slug": "union",
+  "cor": "#C60000",
+  "espn": "20",
+  "uf": "Santa Fe",
+  "escudo": "ar-union",
+  "serie": "ARG",
+  "apelidos": [
+   "Tatengue",
+   "Unión de Santa Fe"
+  ],
+  "busca": "\"Unión\" (Tatengue OR \"Santa Fe\") (fútbol OR Clausura OR Liga)",
+  "ge": null,
+  "zona": "A"
+ },
+ {
+  "nome": "Platense",
+  "slug": "platense",
+  "cor": "#5C3A21",
+  "espn": "7764",
+  "uf": "GBA",
+  "escudo": "ar-platense",
+  "serie": "ARG",
+  "apelidos": [
+   "Calamar",
+   "El Calamar"
+  ],
+  "busca": "\"Platense\" (Calamar OR fútbol OR Clausura OR Vicente López)",
+  "ge": null,
+  "zona": "A"
+ },
+ {
+  "nome": "Tigre",
+  "slug": "tigre",
+  "cor": "#0D3B8C",
+  "espn": "7767",
+  "uf": "GBA",
+  "escudo": "ar-tigre",
+  "serie": "ARG",
+  "apelidos": [
+   "Matador de Victoria",
+   "El Matador"
+  ],
+  "busca": "\"Tigre\" (Matador OR fútbol OR Clausura OR Victoria)",
+  "ge": null,
+  "zona": "B"
+ },
+ {
+  "nome": "Defensa y Justicia",
+  "slug": "defensa-y-justicia",
+  "cor": "#00843D",
+  "espn": "8950",
+  "uf": "GBA",
+  "escudo": "ar-defensa-y-justicia",
+  "serie": "ARG",
+  "apelidos": [
+   "Halcón",
+   "Defensa",
+   "El Halcón de Varela"
+  ],
+  "busca": "\"Defensa y Justicia\"",
+  "ge": null,
+  "zona": "A"
+ },
+ {
+  "nome": "Barracas Central",
+  "slug": "barracas-central",
+  "cor": "#C8102E",
+  "espn": "10060",
+  "uf": "CABA",
+  "escudo": "ar-barracas-central",
+  "serie": "ARG",
+  "apelidos": [
+   "Guapo",
+   "Barracas",
+   "El Guapo"
+  ],
+  "busca": "\"Barracas Central\"",
+  "ge": null,
+  "zona": "B"
+ },
+ {
+  "nome": "Deportivo Riestra",
+  "slug": "deportivo-riestra",
+  "cor": "#2B2B2B",
+  "espn": "17702",
+  "uf": "CABA",
+  "escudo": "ar-deportivo-riestra",
+  "serie": "ARG",
+  "apelidos": [
+   "Riestra",
+   "Malevo",
+   "El Malevo"
+  ],
+  "busca": "\"Deportivo Riestra\"",
+  "ge": null,
+  "zona": "A"
+ },
+ {
+  "nome": "Sarmiento",
+  "slug": "sarmiento",
+  "cor": "#288A00",
+  "espn": "10158",
+  "uf": "Provincia de Buenos Aires",
+  "escudo": "ar-sarmiento",
+  "serie": "ARG",
+  "apelidos": [
+   "Verde",
+   "Kiwi",
+   "Sarmiento de Junín"
+  ],
+  "busca": "\"Sarmiento\" (Junín OR Verde OR fútbol OR Clausura)",
+  "ge": null,
+  "zona": "B"
+ },
+ {
+  "nome": "Aldosivi",
+  "slug": "aldosivi",
+  "cor": "#288A00",
+  "espn": "9739",
+  "uf": "Provincia de Buenos Aires",
+  "escudo": "ar-aldosivi",
+  "serie": "ARG",
+  "apelidos": [
+   "Tiburón",
+   "El Tiburón"
+  ],
+  "busca": "\"Aldosivi\"",
+  "ge": null,
+  "zona": "B"
+ },
+ {
+  "nome": "Atlético Tucumán",
+  "slug": "atletico-tucuman",
+  "cor": "#0093EC",
+  "espn": "9785",
+  "uf": "Tucumán",
+  "escudo": "ar-atletico-tucuman",
+  "serie": "ARG",
+  "apelidos": [
+   "Decano",
+   "El Decano",
+   "Atlético"
+  ],
+  "busca": "\"Atlético Tucumán\"",
+  "ge": null,
+  "zona": "B"
+ },
+ {
+  "nome": "Central Córdoba",
+  "slug": "central-cordoba",
+  "cor": "#2B2B2B",
+  "espn": "11989",
+  "uf": "Santiago del Estero",
+  "escudo": "ar-central-cordoba",
+  "serie": "ARG",
+  "apelidos": [
+   "Ferroviario",
+   "Central Córdoba de Santiago"
+  ],
+  "busca": "\"Central Córdoba\" (Santiago OR Ferroviario OR fútbol OR Clausura)",
+  "ge": null,
+  "zona": "A"
+ },
+ {
+  "nome": "Independiente Rivadavia",
+  "slug": "independiente-rivadavia",
+  "cor": "#000061",
+  "espn": "9744",
+  "uf": "Mendoza",
+  "escudo": "ar-independiente-rivadavia",
+  "serie": "ARG",
+  "apelidos": [
+   "Lepra mendocina",
+   "La Lepra",
+   "Azul"
+  ],
+  "busca": "\"Independiente Rivadavia\"",
+  "ge": null,
+  "zona": "B"
+ },
+ {
+  "nome": "Gimnasia de Mendoza",
+  "slug": "gimnasia-de-mendoza",
+  "cor": "#2B2B2B",
+  "espn": "11972",
+  "uf": "Mendoza",
+  "escudo": "ar-gimnasia-de-mendoza",
+  "serie": "ARG",
+  "apelidos": [
+   "Lobo mendocino",
+   "Mensana",
+   "Gimnasia (M)"
+  ],
+  "busca": "\"Gimnasia\" Mendoza",
+  "ge": null,
+  "zona": "A"
+ },
+ {
+  "nome": "Estudiantes de Río Cuarto",
+  "slug": "estudiantes-de-rio-cuarto",
+  "cor": "#008BD0",
+  "espn": "19685",
+  "uf": "Córdoba",
+  "escudo": "ar-estudiantes-de-rio-cuarto",
+  "serie": "ARG",
+  "apelidos": [
+   "Estudiantes (RC)",
+   "León del Imperio",
+   "Celeste"
+  ],
+  "busca": "\"Estudiantes de Río Cuarto\"",
+  "ge": null,
+  "zona": "B"
+ }
+]

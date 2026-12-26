@@ -1,0 +1,105 @@
+name: Resenha news
+
+# Twice a day, at 7:00 and 19:00 São Paulo time: the videos of Giro do Mundo, Resenha Fofocas, Resenha Bolsa and Resenha
+# Novelas, each edition without what the others told (online/editions.py). Those with an account in online/instagram.py
+# are posted (reel, also in the feed, and story). The files stay on the run's page.
+# Started by the alarm in resenhas/video/online/alarm, some 40 minutes before. Setup: resenhas/video/online/README.md
+
+on:
+  workflow_dispatch:
+    inputs:
+      edition:
+        description: manha (7:00) or noite (19:00); empty for the hour's
+        default: ''
+      names:
+        description: Which videos
+        default: mundo fofocas bolsa novelas
+      post:
+        description: Post them to Instagram
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: resenha-news
+
+env:
+  TZ: America/Sao_Paulo
+  EDITION: ${{ inputs.edition }}
+  NAMES: ${{ inputs.names }}
+  VOICE_MODEL: gemini-3.8-flash-lite-tts # the better model's daily quota is the teams'
+
+jobs:
+  news:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    defaults:
+      run:
+        working-directory: resenhas/video
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: resenhas/video/online/requirements.txt
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: resenhas/video/package-lock.json
+      - name: Install
+        run: |
+          pip install -q -r online/requirements.txt
+          npm install -g --silent @anthropic-ai/claude-code
+          ./online/install_tools.sh
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: whisper-small
+      - name: What the last editions told
+        uses: actions/cache/restore@v4
+        with:
+          path: resenhas/video/out/memory
+          key: news-memory-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: news-memory-
+      - name: Make the videos
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: ./online/daily_news.sh $NAMES
+      - uses: actions/upload-artifact@v4
+        if: ${{ !cancelled() }}
+        with:
+          name: resenha-news-${{ github.run_id }}
+          path: |
+            resenhas/video/out/times/*-20*/
+            resenhas/video/out/memory/
+          retention-days: 14
+      - name: Post to Instagram
+        # a video that failed doesn't hold back the others
+        if: ${{ !cancelled() && inputs.post }}
+        env:
+          IG_TOKEN_NOVELAS: ${{ secrets.IG_TOKEN_NOVELAS }}
+          IG_TOKEN_MUNDO: ${{ secrets.IG_TOKEN_MUNDO }}
+          IG_TOKEN_BOLSA: ${{ secrets.IG_TOKEN_BOLSA }}
+          IG_TOKEN_FOFOCAS: ${{ secrets.IG_TOKEN_FOFOCAS }}
+        run: |
+          export EDITION=$(python3 online/editions.py now) failed=0
+          declare -A pids
+          for name in $NAMES; do
+            pack=$(ls -d out/times/$name-20*/ 2>/dev/null | tail -1)
+            [ -f "$pack/reels.mp4" ] || { echo "$name: no video in this edition"; continue; }
+            python3 -u online/instagram.py "$name" "$pack" --publish & pids[$name]=$!
+          done
+          # forgotten, so that the next run makes it again; what did go out is not posted twice
+          for name in "${!pids[@]}"; do wait "${pids[$name]}" || { failed=1; python3 online/editions.py forget "$name"; }; done
+          exit $failed
+      - name: Remember what was told
+        if: ${{ !cancelled() }}
+        uses: actions/cache/save@v4
+        with:
+          path: resenhas/video/out/memory
+          key: news-memory-${{ github.run_id }}-${{ github.run_attempt }}

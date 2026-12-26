@@ -1,0 +1,154 @@
+{
+ "team": "Flamengo",
+ "crest": "flamengo",
+ "color": "#a80f26",
+ "dark": "#190003",
+ "year": "2026",
+ "profile": "@resenhas.fc.flamengo",
+ "seconds": 60,
+ "style": "Português do Brasil. Locutor esportivo apaixonado fazendo a retrospectiva de um ano histórico: emocionado, vibrante, ritmo rápido e ágil, sem pausas longas, ênfase nos títulos, sem gritar.",
+ "cover": {
+  "question": "Como foi o 2026 do Mengão?",
+  "titles": [
+   "BRASILEIRÃO",
+   "CARIOCA",
+   "SEMI DA LIBERTADORES",
+   "PEDRO: 30 GOLS"
+  ],
+  "line": "2 títulos no ano"
+ },
+ "bed": 1,
+ "scenes": [
+  {
+   "type": "intro",
+   "say": "Como foi o dois mil e vinte e seis do Mengão? | Dois títulos no ano, | e uma chuva de gols!"
+  },
+  {
+   "type": "title",
+   "roar": 1,
+   "cup": "CARIOCA",
+   "tag": "1º DO ANO!",
+   "when": "8 de março",
+   "rival": "fluminense",
+   "score": "0x0",
+   "line": "5 a 4 nos pênaltis",
+   "say": "Em março, | decisão nos pênaltis com o Fluminense, | e o Carioca é nosso!"
+  },
+  {
+   "type": "title",
+   "roar": 1,
+   "cup": "BRASILEIRÃO",
+   "tag": "É BI SEGUIDO!",
+   "when": "21 de novembro",
+   "rival": "palmeiras",
+   "score": "1x1",
+   "line": "Gol de Samuel Lino",
+   "say": "Em novembro, o Brasileirão! | Um a um com o Palmeiras, na casa deles. | Bicampeão seguido!"
+  },
+  {
+   "type": "wins",
+   "say": "E a Libertadores? | Passou pelo Cruzeiro, | mas caiu nos pênaltis, na semifinal.",
+   "title": "E A LIBERTADORES?",
+   "games": [
+    {
+     "rival": "cruzeiro",
+     "name": "Oitavas, no Maracanã",
+     "score": "2x1"
+    },
+    {
+     "rival": "ar-estudiantes",
+     "name": "Semifinal, caiu nos pênaltis",
+     "score": "0x0"
+    }
+   ]
+  },
+  {
+   "type": "wins",
+   "say": "Teve goleada: | quatro a zero no Atlético Mineiro, | quatro a um no Vasco | e três a zero no Botafogo.",
+   "title": "DIA DE GOLEADA",
+   "games": [
+    {
+     "rival": "atletico-mg",
+     "name": "Brasileirão, em abril",
+     "score": "4x0"
+    },
+    {
+     "rival": "vasco",
+     "name": "Brasileirão, em outubro",
+     "score": "4x1"
+    },
+    {
+     "rival": "botafogo",
+     "name": "Brasileirão, em agosto",
+     "score": "3x0"
+    }
+   ],
+   "roar": 3
+  },
+  {
+   "type": "numbers",
+   "say": "Foram sessenta e cinco jogos, | trinta e sete vitórias | e oitenta e dois pontos no Brasileirão.",
+   "title": "O ANO EM NÚMEROS",
+   "items": [
+    {
+     "n": 65,
+     "label": "jogos"
+    },
+    {
+     "n": 37,
+     "label": "vitórias"
+    },
+    {
+     "n": 82,
+     "label": "pontos no Brasileirão"
+    }
+   ]
+  },
+  {
+   "type": "scorers",
+   "say": "E cento e vinte e um gols! | Pedro fez trinta, | Samuel Lino, dezessete, | e Paquetá, treze.",
+   "title": "gols no ano",
+   "total": 121,
+   "items": [
+    {
+     "place": "1º",
+     "name": "Pedro",
+     "n": 30
+    },
+    {
+     "place": "2º",
+     "name": "Samuel Lino",
+     "n": 17
+    },
+    {
+     "place": "3º",
+     "name": "Lucas Paquetá",
+     "n": 13
+    }
+   ]
+  },
+  {
+   "type": "facts",
+   "say": "Três curiosidades do ano: | Pedro fez quatro gols em um jogo só, | foram sete vitórias seguidas em abril, | e o título veio com duas rodadas de sobra!",
+   "title": "CURIOSIDADES DE 2026",
+   "items": [
+    {
+     "big": "4",
+     "text": "gols de Pedro no mesmo jogo, 8x0 no Madureira"
+    },
+    {
+     "big": "7",
+     "text": "vitórias seguidas em abril"
+    },
+    {
+     "big": "2",
+     "text": "rodadas de sobra para o título"
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "say": "Qual foi o melhor momento? | Comente aqui | e siga para ver jogos, placares e tudo mais!"
+  }
+ ]
+}

@@ -1,0 +1,186 @@
+{
+ "team": "Santos",
+ "crest": "santos",
+ "color": "#2B2B2B",
+ "date": "23/12/2026",
+ "profile": "@resenhas.fc.santos",
+ "seconds": 60,
+ "style": "Português do Brasil. Locutor de futebol jovem, próximo do torcedor, ágil, sem gritar.",
+ "cover": {
+  "topics": [
+   "Dívida passa de R$ 1,3 bilhão",
+   "Arão renova, Coutinho negocia",
+   "Paulistão: estreia em janeiro"
+  ],
+  "games": [
+   {
+    "when": "2 dez",
+    "home": "santos",
+    "away": "botafogo",
+    "score": [
+     4,
+     0
+    ]
+   },
+   {
+    "when": "29 nov",
+    "home": "vitoria",
+    "away": "santos",
+    "score": [
+     2,
+     3
+    ]
+   },
+   {
+    "when": "23 nov",
+    "home": "santos",
+    "away": "gremio",
+    "score": [
+     0,
+     2
+    ]
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "type": "intro",
+   "say": "Fala, torcedor do Peixe! | Bora pro resumo do dia, | aqui na Resenha FC!"
+  },
+  {
+   "type": "list",
+   "title": "Dívida passa de R$ 1,3 bilhão",
+   "say": "Nas contas, sinal de alerta. | A dívida do clube passou de um bilhão e trezentos milhões de reais. | O déficit é de cento e oitenta e cinco milhões. | E, segundo o UOL, o décimo terceiro atrasou.",
+   "items": [
+    {
+     "crest": "santos",
+     "name": "Dívida",
+     "text": "Acima de R$ 1,3 bilhão"
+    },
+    {
+     "crest": "santos",
+     "name": "Déficit",
+     "text": "R$ 185 milhões"
+    },
+    {
+     "crest": "santos",
+     "name": "13º salário",
+     "text": "Atrasado, segundo o UOL"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "title": "Arão renova, Coutinho negocia",
+   "say": "No elenco, | Willian Arão renovou até dois mil e vinte e sete. | Coutinho quer jogar a Libertadores. | O Coritiba recusou oferta por Jacy.",
+   "items": [
+    {
+     "club": "Santos",
+     "name": "Willian Arão",
+     "text": "Renovou até o fim de 2027",
+     "crest": "santos"
+    },
+    {
+     "club": "Santos",
+     "name": "Coutinho",
+     "text": "Negocia e quer a Libertadores",
+     "crest": "santos"
+    },
+    {
+     "club": "Coritiba",
+     "name": "Jacy",
+     "text": "Coritiba recusou oferta do Santos",
+     "crest": "coritiba"
+    }
+   ]
+  },
+  {
+   "type": "agenda",
+   "cup": "paulistao",
+   "title": "Paulistão: estreia em janeiro",
+   "say": "Paulistão. | Estreia dia dez, às dezesseis horas, contra o Guarani. | Depois, Palmeiras dia treze e Juventus dia dezesseis.",
+   "rows": [
+    {
+     "when": "10 jan",
+     "time": "16h",
+     "home": "santos",
+     "away": "guarani"
+    },
+    {
+     "when": "13 jan",
+     "time": "19h30",
+     "home": "palmeiras",
+     "away": "santos"
+    },
+    {
+     "when": "16 jan",
+     "time": "16h",
+     "home": "santos",
+     "away": "txt:Juventus"
+    }
+   ]
+  },
+  {
+   "type": "agenda",
+   "cup": "copinha",
+   "title": "Copinha: a base em campo",
+   "say": "Copinha, da base. | Dia três, às dezenove horas, contra o Olímpica. | Depois, Porto Vitória dia seis, União São João dia nove.",
+   "rows": [
+    {
+     "when": "3 jan",
+     "time": "19h",
+     "home": "santos",
+     "away": "txt:Olímpica"
+    },
+    {
+     "when": "6 jan",
+     "time": "17h30",
+     "home": "txt:Porto Vitória",
+     "away": "santos"
+    },
+    {
+     "when": "9 jan",
+     "time": "19h",
+     "home": "txt:União São João",
+     "away": "santos"
+    }
+   ]
+  },
+  {
+   "type": "agenda",
+   "cup": "calendario",
+   "title": "Calendário",
+   "say": "Adiante. | Brasileirão: dia vinte e sete de janeiro, Athletico Paranaense. | Libertadores, dia dezesseis de fevereiro, Everton; Copa do Brasil, a partir do dia vinte e quatro.",
+   "parts": [
+    1,
+    2
+   ],
+   "rows": [
+    {
+     "cup": "Brasileirão",
+     "when": "27 jan",
+     "time": "",
+     "home": "athletico-pr",
+     "away": "santos"
+    },
+    {
+     "cup": "Libertadores",
+     "when": "16 fev",
+     "time": "21h30",
+     "home": "txt:Everton (Chile)",
+     "away": "santos"
+    },
+    {
+     "cup": "Copa do Brasil",
+     "when": "24 fev",
+     "time": "",
+     "text": "Quinta fase, a partir do dia 24"
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "say": "Todo dia tem resumo do Peixe. | Siga a gente no Insta!"
+  }
+ ]
+}

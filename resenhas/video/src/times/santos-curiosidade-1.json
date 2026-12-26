@@ -1,0 +1,89 @@
+{
+ "team": "Santos",
+ "crest": "santos",
+ "color": "#1f1f1f",
+ "back": "#ffffff",
+ "number": 1,
+ "question": "O gol que parou o Maracanã",
+ "kicker": "Pelé,\n1969",
+ "photo": {
+  "src": "selo-pele.jpg",
+  "credit": "Selo de 1970 · Correios, domínio público",
+  "dy": 38
+ },
+ "seconds": 75,
+ "style": "Português do Brasil. Contador de histórias do futebol, apaixonado, com suspense e surpresa, ritmo ágil, sem pausas longas, sem gritar.",
+ "scenes": [
+  {
+   "type": "intro",
+   "say": "E se eu te disser que um gol de pênalti parou um jogo por vinte minutos? | Foi o milésimo do Rei Pelé!"
+  },
+  {
+   "type": "fact",
+   "extra": true,
+   "title": "Faltava um",
+   "big": "999 gols",
+   "label": "e Pelé foi parar no gol!",
+   "photo": {
+    "src": "pele-zagallo.jpg",
+    "credit": "Pelé e Zagallo em 1970 · Arquivo Nacional, domínio público",
+    "dy": 25
+   },
+   "items": [
+    "O goleiro tinha se machucado"
+   ],
+   "say": "Dias antes, na Paraíba, Pelé fez o gol novecentos e noventa e nove. | Faltava só um, e ele foi parar debaixo das traves! | É que o goleiro do Santos se machucou, e não dava mais pra trocar."
+  },
+  {
+   "type": "fact",
+   "title": "O grande dia",
+   "big": "19/11/1969",
+   "label": "Contra o Vasco, no Maracanã",
+   "photo": {
+    "src": "maracana-1968.jpg",
+    "credit": "Bilheteria do Maracanã em 1968 · Arquivo Nacional, domínio público",
+    "dy": 12
+   },
+   "items": [
+    "Andrada fechou o gol"
+   ],
+   "say": "Aí chegou o grande dia: | dezenove de novembro de mil novecentos e sessenta e nove, contra o Vasco, no Maracanã. | E o goleiro Andrada fez até milagre no primeiro tempo!"
+  },
+  {
+   "type": "fact",
+   "title": "Pênalti!",
+   "big": "Gol 1.000",
+   "label": "No canto esquerdo",
+   "items": [
+    "Andrada ainda tocou na bola"
+   ],
+   "say": "No segundo tempo, pênalti! Até a torcida do Vasco gritava o nome do Rei. | Pelé bateu no canto esquerdo. Gol! | Andrada ainda tocou na bola, mas não deu."
+  },
+  {
+   "type": "fact",
+   "title": "Parou tudo",
+   "big": "20 minutos",
+   "label": "de jogo interrompido",
+   "items": [
+    "Gol dedicado às crianças",
+    "Volta olímpica com a 1000"
+   ],
+   "say": "Aí o jogo parou. | Foram vinte minutos de festa! | Pelé dedicou o gol às crianças | e deu a volta olímpica com uma camisa do Vasco, número mil."
+  },
+  {
+   "type": "fact",
+   "title": "E tem polêmica",
+   "big": "Paraíba?",
+   "label": "Uma recontagem mudou a conta",
+   "items": [
+    "O milésimo teria sido antes"
+   ],
+   "say": "Mas tem uma polêmica: | nos anos noventa, uma recontagem achou um gol esquecido. | Por essa conta, o milésimo teria saído antes, lá na Paraíba!"
+  },
+  {
+   "type": "end",
+   "question": "Qual vale pra você?",
+   "say": "Pra história, ficou o Maracanã. | E pra você, qual vale? Comenta aqui, | e siga a gente pra não perder a próxima!"
+  }
+ ]
+}

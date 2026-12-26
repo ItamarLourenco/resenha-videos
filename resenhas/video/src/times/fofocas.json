@@ -1,0 +1,176 @@
+{
+ "date": "26/12/2026",
+ "edition": "noite",
+ "seconds": 75,
+ "sound": "beat",
+ "bed": -8,
+ "style": "Português do Brasil. Mulher jovem contando as novidades para as amigas: animada, cúmplice, bem-humorada, ágil, sem gritar e sem deboche.",
+ "cover": {
+  "topics": [
+   "Sandy e Junior em vinil",
+   "O Natal de Neymar e Bruna",
+   "Vini entrega Tainá e Militão"
+  ],
+  "faces": [
+   {
+    "name": "Sandy e Junior",
+    "photo": "foto-0"
+   },
+   {
+    "name": "Neymar",
+    "photo": "foto-1"
+   },
+   {
+    "name": "Vini Jr.",
+    "photo": "foto-4"
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "type": "intro",
+   "say": "Oi, gente! Senta que lá vem novidade! | As fofocas desta noite, | na Resenha Fofocas!"
+  },
+  {
+   "type": "story",
+   "title": "Sandy e Junior em vinil",
+   "people": [
+    {
+     "name": "Sandy e Junior",
+     "photo": "foto-0",
+     "credit": "Arquivo, 2019: Cartão ELO/CC BY"
+    }
+   ],
+   "say": "Fãs de Sandy e Junior, preparem a vitrola! | A Universal vai lançar um vinil por mês até os shows começarem. | A coleção começa com As Quatro Estações. | E Identidade vem por aí.",
+   "beats": [
+    {
+     "big": "1 vinil por mês",
+     "text": "Lançamentos da Universal até os shows"
+    },
+    {
+     "big": "As Quatro Estações",
+     "text": "É o disco que inaugura a coleção"
+    },
+    {
+     "big": "Identidade",
+     "text": "Já aparece entre os próximos títulos"
+    }
+   ],
+   "sources": "OFuxico"
+  },
+  {
+   "type": "story",
+   "title": "O Natal de Neymar e Bruna",
+   "people": [
+    {
+     "name": "Neymar",
+     "photo": "foto-1",
+     "credit": "Arquivo, 2026: Bryan Berlin/CC BY-SA"
+    },
+    {
+     "name": "Bruna Biancardi"
+    }
+   ],
+   "say": "Neymar e Bruna capricharam no Natal! | O cantor Yan comandou o pagode da festa. | E até o Grinch deu o ar da graça. | E Gabigol e Rafaella Santos trocaram beijos diante da árvore.",
+   "beats": [
+    {
+     "big": "Pagode na festa",
+     "text": "O cantor Yan animou a comemoração"
+    },
+    {
+     "big": "Grinch na área",
+     "text": "O personagem apareceu no Natal do casal"
+    },
+    {
+     "big": "Beijos na árvore",
+     "text": "Gabigol e Rafaella Santos em clima de romance"
+    }
+   ],
+   "sources": "Portal Leo Dias"
+  },
+  {
+   "type": "story",
+   "extra": true,
+   "title": "Mariah, rainha do Natal",
+   "people": [
+    {
+     "name": "Mariah Carey",
+     "photo": "foto-3",
+     "credit": "Arquivo, 2026: Charlielou10/CC BY"
+    }
+   ],
+   "say": "Mariah Carey segue rainha do Natal! | Só em dois mil e vinte e dois, o hit rendeu a ela dois vírgula trinta e oito milhões de dólares, estima a Billboard. | No Spotify, são bilhões de plays. | E já reinou muito no topo americano.",
+   "beats": [
+    {
+     "big": "US$ 2,38 milhões",
+     "text": "Ganho com o hit em 2022, estima a Billboard"
+    },
+    {
+     "big": "Bilhões de plays",
+     "text": "Sucesso de All I Want for Christmas no Spotify"
+    },
+    {
+     "big": "No topo",
+     "text": "O hit já reinou na Billboard Hot 100"
+    }
+   ],
+   "sources": "Hugo Gloss"
+  },
+  {
+   "type": "story",
+   "title": "Vini entrega Tainá e Militão",
+   "people": [
+    {
+     "name": "Vini Jr.",
+     "photo": "foto-4",
+     "credit": "Arquivo, 2026: Bryan Berlin/CC BY-SA"
+    },
+    {
+     "name": "Éder Militão",
+     "photo": "foto-5",
+     "credit": "Arquivo, 2022: Real Madrid/CC BY"
+    }
+   ],
+   "say": "Vini Júnior entregou o segredo de um casal! | Tainá e Militão postaram fotos diante de uma árvore de Natal. | Mas a árvore era do Vini! | Tainá disse: o Vini explanou a gente!",
+   "beats": [
+    {
+     "big": "Fotos de Natal",
+     "text": "Tainá e Militão posaram diante da árvore"
+    },
+    {
+     "big": "Árvore emprestada",
+     "text": "O cenário ficava na casa do Vini Jr."
+    },
+    {
+     "big": "\"Explanou a gente\"",
+     "text": "Tainá levou a revelação na esportiva"
+    }
+   ],
+   "sources": "Quem"
+  },
+  {
+   "type": "quick",
+   "title": "E tem mais",
+   "say": "E tem mais! | Paula Fernandes passou o Natal em família com o namorado, Raphael Abbate. | Anitta embarcou para o exterior com o cachorro no boné.",
+   "items": [
+    {
+     "name": "Paula Fernandes",
+     "text": "Natal em família com o namorado",
+     "photo": "foto-6",
+     "credit": "Arquivo, 2017: Teca Lamboglia/CC BY"
+    },
+    {
+     "name": "Anitta",
+     "text": "Viagem com boné do cachorro Plinio",
+     "photo": "foto-7",
+     "credit": "Arquivo, 2026: Jorge Jaramillo/CC BY-SA"
+    }
+   ],
+   "sources": "Quem e LOCAL MT"
+  },
+  {
+   "type": "end",
+   "say": "Todo dia tem mais. | Siga a gente no Insta!"
+  }
+ ]
+}

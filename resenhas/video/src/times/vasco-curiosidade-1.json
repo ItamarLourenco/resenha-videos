@@ -1,0 +1,86 @@
+{
+ "team": "Vasco",
+ "crest": "vasco",
+ "color": "#1f1f1f",
+ "back": "#ffffff",
+ "number": 1,
+ "question": "A carta que fez história",
+ "kicker": "Abril\nde 1924",
+ "photo": {
+  "src": "vasco-1929.jpg",
+  "credit": "Time do Vasco em 1929 · CRVG, domínio público"
+ },
+ "seconds": 75,
+ "style": "Português do Brasil. Contador de histórias do futebol, apaixonado, com suspense e surpresa, ritmo ágil, sem pausas longas, sem gritar.",
+ "scenes": [
+  {
+   "type": "intro",
+   "say": "Tem clube que faz história com taça. O Vasco fez também com uma carta. | É a famosa Resposta Histórica!"
+  },
+  {
+   "type": "fact",
+   "title": "Campeão de cara",
+   "big": "12 vitórias",
+   "label": "em 14 jogos no Carioca de 1923",
+   "items": [
+    "No 1º ano na elite do Rio"
+   ],
+   "say": "Em mil novecentos e vinte e três, o Vasco jogou a elite do Rio pela primeira vez. | Venceu doze dos catorze jogos | e foi campeão logo na estreia!"
+  },
+  {
+   "type": "fact",
+   "title": "Os Camisas Negras",
+   "big": "12 atletas",
+   "label": "negros ou pardos",
+   "photo": {
+    "src": "paschoal.jpg",
+    "credit": "Paschoal, atacante dos anos 20 · domínio público",
+    "dy": 12
+   },
+   "items": [
+    "Operários, pintores e choferes"
+   ],
+   "say": "O time ficou conhecido como Camisas Negras. | Doze jogadores eram negros ou pardos, | e o elenco tinha operário, pintor, faxineiro e chofer. Isso num tempo em que futebol era coisa da elite."
+  },
+  {
+   "type": "fact",
+   "title": "A exigência",
+   "big": "Cortem 12!",
+   "label": "A condição para entrar na nova liga",
+   "items": [
+    "E diziam: falta um estádio"
+   ],
+   "say": "Aí os clubes da elite criaram uma nova liga, com uma condição: | o Vasco só entrava se cortasse doze atletas. | E ainda reclamaram que o clube não tinha estádio."
+  },
+  {
+   "type": "fact",
+   "title": "A resposta",
+   "big": "Não!",
+   "label": "José Augusto Prestes, presidente",
+   "items": [
+    "O Vasco ficou fora da liga"
+   ],
+   "say": "E o que o Vasco respondeu? | Não! O presidente José Augusto Prestes assinou a carta: ninguém seria cortado. | E o clube abriu mão da vaga na liga."
+  },
+  {
+   "type": "fact",
+   "extra": true,
+   "title": "E o estádio?",
+   "big": "1927",
+   "label": "Nasce São Januário",
+   "photo": {
+    "src": "sao-januario.jpg",
+    "credit": "São Januário em 2016 · Bernardo1989/CC BY-SA"
+   },
+   "items": [
+    "Erguido com ajuda da torcida"
+   ],
+   "say": "E sabe aquela história de não ter estádio? | Em mil novecentos e vinte e sete, o Vasco inaugurou São Januário, | erguido com a ajuda da torcida!"
+  },
+  {
+   "type": "end",
+   "question": "Já conhecia?",
+   "say": "Tem vitória que não cabe na estante. | Você já conhecia essa carta? Comenta aqui, | e siga a gente pra não perder a próxima!"
+  }
+ ]
+}

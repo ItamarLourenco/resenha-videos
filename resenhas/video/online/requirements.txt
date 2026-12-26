@@ -1,0 +1,5 @@
+faster-whisper==1.2.*
+num2words==0.5.*
+numpy
+imageio-ffmpeg
+opencv-python-headless==4.*

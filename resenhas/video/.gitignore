@@ -1,0 +1,13 @@
+node_modules/
+out/
+.venv*/
+public/voice/
+public/escudos/
+src/times/*.voice.json
+public/mundo/foto-*.jpg
+public/fofocas/foto-*.jpg
+public/novelas/foto-*.jpg
+src/times/*-story.json
+public/bolsa/*[0-9].png
+public/curiosidades/foto-*.jpg
+src/times/*-curiosidade.json

@@ -1,0 +1,156 @@
+{
+ "team": "Corinthians",
+ "crest": "corinthians",
+ "color": "#454545",
+ "dark": "#050505",
+ "year": "2026",
+ "profile": "@resenhas.fc.corinthians",
+ "seconds": 60,
+ "style": "Português do Brasil. Locutor esportivo apaixonado fazendo a retrospectiva de um ano histórico: emocionado, vibrante, ritmo rápido e ágil, sem pausas longas, ênfase nos títulos, sem gritar.",
+ "cover": {
+  "question": "Como foi o 2026 do Timão?",
+  "titles": [
+   "SUPERCOPA REI",
+   "QUARTAS DA LIBERTADORES",
+   "YURI ALBERTO: 11 GOLS",
+   "3x2 NO MAJESTOSO"
+  ],
+  "line": "Campeão da Supercopa"
+ },
+ "bed": 1,
+ "scenes": [
+  {
+   "type": "intro",
+   "say": "Como foi o dois mil e vinte e seis do Timão? | Teve taça em cima do Flamengo | e reação na reta final!"
+  },
+  {
+   "type": "title",
+   "roar": 1,
+   "cup": "SUPERCOPA|REI",
+   "tag": "É BI!",
+   "when": "1º de fevereiro",
+   "rival": "flamengo",
+   "score": "2x0",
+   "line": "Gabriel Paulista e Yuri Alberto",
+   "say": "Em fevereiro, | dois a zero no Flamengo, com Gabriel Paulista e Yuri Alberto. | É bi da Supercopa!"
+  },
+  {
+   "type": "title",
+   "roar": 1,
+   "cup": "MAJESTOSO",
+   "tag": "É NOSSO!",
+   "when": "10 de maio",
+   "rival": "sao-paulo",
+   "score": "3x2",
+   "line": "Raniele, Mateuzinho e Breno Bidon",
+   "say": "Em maio, o Majestoso! | Três a dois no São Paulo. | O clássico é nosso!",
+   "kicker": "VITÓRIA NO"
+  },
+  {
+   "type": "wins",
+   "say": "E a Libertadores? | Passou pelo Rosario Central, | mas parou nas quartas, contra o Estudiantes.",
+   "title": "E A LIBERTADORES?",
+   "games": [
+    {
+     "rival": "rosario-central",
+     "name": "Oitavas, gol de Breno Bidon",
+     "score": "1x0"
+    },
+    {
+     "rival": "ar-estudiantes",
+     "name": "Quartas, em Itaquera",
+     "score": "0x1"
+    }
+   ]
+  },
+  {
+   "type": "wins",
+   "say": "E a reação no Brasileirão: | quatro a zero no Botafogo, | três a um no Grêmio | e três a zero no Remo.",
+   "title": "A REAÇÃO",
+   "games": [
+    {
+     "rival": "botafogo",
+     "name": "Três gols de Kaio César",
+     "score": "4x0"
+    },
+    {
+     "rival": "gremio",
+     "name": "Em 29 de novembro",
+     "score": "3x1"
+    },
+    {
+     "rival": "remo",
+     "name": "Na última rodada",
+     "score": "3x0"
+    }
+   ],
+   "roar": 3
+  },
+  {
+   "type": "numbers",
+   "say": "Foram sessenta e três jogos, | vinte e quatro vitórias | e o décimo segundo lugar no Brasileirão.",
+   "title": "O ANO EM NÚMEROS",
+   "items": [
+    {
+     "n": 63,
+     "label": "jogos"
+    },
+    {
+     "n": 24,
+     "label": "vitórias"
+    },
+    {
+     "n": 12,
+     "label": "lugar no Brasileirão",
+     "suffix": "º"
+    }
+   ]
+  },
+  {
+   "type": "scorers",
+   "say": "E setenta e quatro gols! | Yuri Alberto fez onze, | Kaio César, dez, | e Gustavo Henrique, nove.",
+   "title": "gols no ano",
+   "total": 74,
+   "items": [
+    {
+     "place": "1º",
+     "name": "Yuri Alberto",
+     "n": 11
+    },
+    {
+     "place": "2º",
+     "name": "Kaio César",
+     "n": 10
+    },
+    {
+     "place": "3º",
+     "name": "Gustavo Henrique",
+     "n": 9
+    }
+   ]
+  },
+  {
+   "type": "facts",
+   "say": "Três curiosidades do ano: | setenta e um mil torcedores na Supercopa, recorde do torneio, | sete jogos seguidos sem levar gol, | e um zagueiro com nove gols!",
+   "title": "CURIOSIDADES DE 2026",
+   "items": [
+    {
+     "big": "71",
+     "text": "mil torcedores na Supercopa, recorde"
+    },
+    {
+     "big": "7",
+     "text": "jogos seguidos sem levar gol"
+    },
+    {
+     "big": "9",
+     "text": "gols do zagueiro Gustavo Henrique"
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "say": "Qual foi o melhor momento? | Comente aqui | e siga para ver jogos, placares e tudo mais!"
+  }
+ ]
+}

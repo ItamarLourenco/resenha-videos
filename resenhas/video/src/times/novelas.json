@@ -1,0 +1,153 @@
+{
+ "date": "26/12/2026",
+ "edition": "noite",
+ "lead": "Bastidores e spoiler",
+ "headline": "Bastidores das novelas, 26/12",
+ "site": "novelas.resenhas.app",
+ "seconds": 75,
+ "sound": "beat",
+ "bed": -8,
+ "style": "Português do Brasil. Mulher jovem contando a novela para as amigas: animada, cúmplice, com suspense nas revelações, ágil, sem gritar.",
+ "cover": {
+  "topics": [
+   "Carminha volta no trailer",
+   "Elenco dança no set de Natal",
+   "Record terá nova trama turca"
+  ],
+  "novelas": [
+   {
+    "name": "Avenida Brasil 2",
+    "who": "Nina",
+    "photo": "foto-1"
+   },
+   {
+    "name": "Quem Ama Cuida",
+    "who": "Tatá Werneck",
+    "photo": "foto-2"
+   },
+   {
+    "name": "Destinos Cruzados",
+    "who": "Destinos Cruzados"
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "type": "intro",
+   "say": "Oi, gente noveleira! | Bora pros bastidores das novelas, | aqui na Resenha Novelas!"
+  },
+  {
+   "type": "novela",
+   "title": "Carminha volta no trailer",
+   "say": "Saiu o primeiro trailer de Avenida Brasil dois, e a Carminha já voltou causando! | Catorze anos depois, ela aparece à frente de uma ONG e quer mostrar que mudou. | Muricy acredita e passa a defendê-la, mas Nina não engole essa história. | A estreia é em vinte e cinco de janeiro.",
+   "beats": [
+    {
+     "who": "Carminha",
+     "actor": "Adriana Esteves",
+     "text": "Comanda uma ONG e quer mostrar que mudou",
+     "photo": "foto-0",
+     "credit": "Adriana Esteves · Arquivo, 2019: VIVA/CC BY"
+    },
+    {
+     "who": "Nina",
+     "actor": "Débora Falabella",
+     "text": "Desconfia da mudança que Muricy defende",
+     "photo": "foto-1",
+     "credit": "Débora Falabella · Arquivo, 2024: Multishow/CC BY"
+    },
+    {
+     "who": "Avenida Brasil 2",
+     "actor": null,
+     "text": "Estreia no dia 25 de janeiro"
+    }
+   ],
+   "name": "Avenida Brasil 2",
+   "sources": "G1, Critical Hits e Gshow",
+   "info": "Fontes: G1, Critical Hits e Gshow"
+  },
+  {
+   "type": "novela",
+   "title": "Elenco dança no set de Natal",
+   "say": "Nos bastidores de Quem Ama Cuida, a gravação de Natal virou uma festa! | Tatá Werneck, João Victor Gonçalves e Luana Martau puxaram a coreografia no set. | Tudo no clima de Meninas Malvadas. | E na véspera de Natal, a prévia da novela marcou dezesseis vírgula cinco pontos na audiência.",
+   "beats": [
+    {
+     "who": "Tatá Werneck",
+     "actor": "Tatá Werneck",
+     "text": "Puxa a coreografia com dois colegas",
+     "photo": "foto-2",
+     "credit": "Tatá Werneck · Arquivo, 2023: Humor Multishow/CC BY"
+    },
+    {
+     "who": "Quem Ama Cuida",
+     "actor": null,
+     "text": "Entra no clima de Meninas Malvadas"
+    },
+    {
+     "who": "Quem Ama Cuida",
+     "actor": null,
+     "text": "Marca 16,5 pontos na véspera de Natal"
+    }
+   ],
+   "name": "Quem Ama Cuida",
+   "sources": "Instagram e O Planeta TV",
+   "info": "Fontes: Instagram e O Planeta TV"
+  },
+  {
+   "type": "novela",
+   "title": "Record terá nova trama turca",
+   "extra": true,
+   "say": "Tem novela turca nova a caminho da Record: Destinos Cruzados! | Ela vai ocupar a vaga deixada por Iludida. | O protagonista é um galã de Farah. | Rosto conhecido para quem viu a trama.",
+   "beats": [
+    {
+     "who": "Destinos Cruzados",
+     "actor": null,
+     "text": "Vai substituir Iludida na Record"
+    },
+    {
+     "who": "Destinos Cruzados",
+     "actor": null,
+     "text": "Traz um galã de Farah como protagonista"
+    },
+    {
+     "who": "Destinos Cruzados",
+     "actor": null,
+     "text": "Aposta em um rosto conhecido de Farah"
+    }
+   ],
+   "name": "Destinos Cruzados",
+   "sources": "Rádio Itatiaia",
+   "info": "Fontes: Rádio Itatiaia"
+  },
+  {
+   "type": "spoiler",
+   "title": "Hoje à noite",
+   "say": "Agora, alerta de spoiler! Hoje à noite, | Bruna topa morar com Heitor, | Gabriel acha uma foto ligada ao passado. | e Lina suspeita que Cesário, acusado de bigamia, seja Severino.",
+   "items": [
+    {
+     "who": "Bruna",
+     "actor": "Nanda Marques",
+     "text": "Aceita morar com Heitor",
+     "name": "Quem Ama Cuida"
+    },
+    {
+     "who": "Gabriel",
+     "actor": "Thiago Lacerda",
+     "text": "Acha uma foto ligada ao passado",
+     "name": "Por Você",
+     "photo": "foto-4",
+     "credit": "Thiago Lacerda · Arquivo, 2010: Braswiki/CC BY-SA"
+    },
+    {
+     "who": "Lina",
+     "actor": "Arianne Botelho",
+     "text": "Suspeita que Cesário é Severino",
+     "name": "Lá na Minha Terra"
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "say": "Amanhã cedo tem mais novela. | Siga a gente no Insta!"
+  }
+ ]
+}

@@ -1,0 +1,182 @@
+{
+ "team": "Vasco",
+ "crest": "vasco",
+ "color": "#2B2B2B",
+ "date": "23/12/2026",
+ "profile": "@resenhas.fc.vasco",
+ "seconds": 60,
+ "style": "Português do Brasil. Locutor de futebol jovem, próximo do torcedor, ágil, sem gritar.",
+ "cover": {
+  "topics": [
+   "Lucas Rodrigues acertado",
+   "Fred Luz deixa cargo de CEO",
+   "Carioca: estreia em janeiro"
+  ],
+  "games": [
+   {
+    "when": "2 dez",
+    "home": "vasco",
+    "away": "vitoria",
+    "score": [
+     3,
+     0
+    ]
+   },
+   {
+    "when": "29 nov",
+    "home": "atletico-mg",
+    "away": "vasco",
+    "score": [
+     0,
+     2
+    ]
+   },
+   {
+    "when": "22 nov",
+    "home": "bragantino",
+    "away": "vasco",
+    "score": [
+     1,
+     0
+    ]
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "type": "intro",
+   "say": "Fala, torcedor do Gigante da Colina! | Bora pro resumo do dia, | aqui na Resenha FC!"
+  },
+  {
+   "type": "list",
+   "title": "Lucas Rodrigues acertado",
+   "say": "O Vasco se mexe. | O volante Lucas Rodrigues, do Goiás, está acertado. | Matheus Gonçalves, do Al-Ahli, virou prioridade no ataque. | O goleiro Daniel Fuzato acertou com a Portuguesa.",
+   "items": [
+    {
+     "club": "Vasco da Gama",
+     "name": "Lucas Rodrigues",
+     "text": "Contratação fechada com o Goiás",
+     "crest": "vasco"
+    },
+    {
+     "club": "Al-Ahli",
+     "name": "Matheus Gonçalves",
+     "text": "Prioridade para o ataque",
+     "crest": "vasco"
+    },
+    {
+     "club": "Portuguesa",
+     "name": "Daniel Fuzato",
+     "text": "Goleiro deixa o Vasco",
+     "crest": "portuguesa"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "title": "Fred Luz deixa cargo de CEO",
+   "say": "Nos bastidores: | Fred Luz encerra o ciclo como CEO. | A Justiça encerrou a recuperação judicial do clube e da SAF.",
+   "items": [
+    {
+     "club": "Vasco da Gama",
+     "name": "Fred Luz",
+     "text": "Fim do ciclo como CEO",
+     "crest": "vasco"
+    },
+    {
+     "club": "Vasco da Gama",
+     "name": "Clube e SAF",
+     "text": "Recuperação judicial encerrada",
+     "crest": "vasco"
+    }
+   ]
+  },
+  {
+   "type": "agenda",
+   "cup": "carioca",
+   "title": "Carioca: estreia em janeiro",
+   "say": "Carioca: | estreia treze ou catorze de janeiro, contra o Madureira. | Depois, Boavista, dezesseis ou dezessete, e Botafogo, vinte ou vinte e um.",
+   "rows": [
+    {
+     "when": "13 ou 14 jan",
+     "time": "",
+     "home": "vasco",
+     "away": "madureira"
+    },
+    {
+     "when": "16 ou 17 jan",
+     "time": "",
+     "home": "txt:Boavista",
+     "away": "vasco"
+    },
+    {
+     "when": "20 ou 21 jan",
+     "time": "",
+     "home": "vasco",
+     "away": "botafogo"
+    }
+   ]
+  },
+  {
+   "type": "agenda",
+   "cup": "copinha",
+   "title": "Copinha: a base em campo",
+   "say": "Copinha da base: | dia três, onze horas, contra o Camaçariense. | Depois, Barra-SC dia seis e União Mogi dia nove.",
+   "rows": [
+    {
+     "when": "3 jan",
+     "time": "11h",
+     "home": "vasco",
+     "away": "txt:Camaçariense"
+    },
+    {
+     "when": "6 jan",
+     "time": "15h",
+     "home": "barra-sc",
+     "away": "vasco"
+    },
+    {
+     "when": "9 jan",
+     "time": "10h30",
+     "home": "txt:União Mogi",
+     "away": "vasco"
+    }
+   ]
+  },
+  {
+   "type": "agenda",
+   "cup": "calendario",
+   "title": "Calendário",
+   "say": "E tem mais. | Brasileirão: vinte e sete de janeiro, contra o Corinthians. | Copa do Brasil a partir de vinte e quatro de fevereiro; Sul-Americana em abril.",
+   "parts": [
+    1,
+    2
+   ],
+   "rows": [
+    {
+     "cup": "Brasileirão",
+     "when": "27 jan",
+     "time": "",
+     "home": "vasco",
+     "away": "corinthians"
+    },
+    {
+     "cup": "Copa do Brasil",
+     "when": "24 fev",
+     "time": "",
+     "text": "Quinta fase, a partir do dia 24"
+    },
+    {
+     "cup": "Sul-Americana",
+     "when": "Abril",
+     "time": "",
+     "text": "Fase de grupos"
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "say": "Todo dia tem resumo do Gigante da Colina. | Siga a gente no Insta!"
+  }
+ ]
+}

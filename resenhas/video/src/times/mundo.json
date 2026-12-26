@@ -1,0 +1,194 @@
+{
+ "date": "26/12/2026",
+ "edition": "noite",
+ "site": "noticias.resenhas.app",
+ "seconds": 75,
+ "sound": "beat",
+ "bed": -10,
+ "style": "Português do Brasil. Âncora de telejornal: sério, seguro, claro, ritmo ágil, sem sorriso na voz. Só na última cena de notícias fica um pouco mais leve.",
+ "cover": {
+  "topics": [
+   "Rússia volta a atacar Kiev",
+   "Ebola mata mais de 7 mil",
+   "Navio dos EUA perto de Cuba"
+  ],
+  "pins": [
+   {
+    "iso": "UKR",
+    "lon": 30.52,
+    "lat": 50.45
+   },
+   {
+    "iso": "COD",
+    "lon": 30.25,
+    "lat": 1.56
+   },
+   {
+    "iso": "CUB",
+    "lon": -76.9,
+    "lat": 20.9
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "type": "intro",
+   "say": "Está no ar o Giro do Mundo! | As principais notícias desta noite, | na Resenha Notícias!"
+  },
+  {
+   "type": "story",
+   "title": "Rússia volta a atacar Kiev",
+   "where": "Kiev, Ucrânia",
+   "say": "Acabada a trégua de Natal, a Rússia voltou a atacar Kiev. | Pelo menos um pessoa morreu e treze se feriram. | Grandes áreas ficaram sem água. | Moscou diz ter atingido uma termelétrica.",
+   "beats": [
+    {
+     "big": "Pelo menos 1 morto",
+     "text": "Outras 13 pessoas ficaram feridas",
+     "photo": "foto-0",
+     "credit": "Arquivo, 2024: Rasal Hague/CC BY"
+    },
+    {
+     "big": "Sem água",
+     "text": "Grandes áreas de Kiev sem abastecimento",
+     "photo": "foto-1",
+     "credit": "Arquivo, 2018: Ввласенко/CC BY-SA"
+    },
+    {
+     "big": "Alegação russa",
+     "text": "Moscou diz ter acertado uma termelétrica em Kiev"
+    }
+   ],
+   "sources": "CNN Brasil, BBC e Folha de S.Paulo",
+   "map": {
+    "iso": "UKR",
+    "lon": 30.52,
+    "lat": 50.45,
+    "width": 62
+   }
+  },
+  {
+   "type": "story",
+   "title": "Ebola mata mais de 7 mil",
+   "where": "RD Congo",
+   "say": "Na República Democrática do Congo, o ebola matou pelo menos sete mil e vinte e um, segundo o governo. | Mais da metade dos infectados morreu. | Não há vacina aprovada. | A violência no leste atrapalha a contenção.",
+   "beats": [
+    {
+     "big": "Mais de 50%",
+     "text": "Taxa de letalidade entre os casos confirmados"
+    },
+    {
+     "big": "Sem vacina",
+     "text": "Não há vacina aprovada para este vírus",
+     "photo": "foto-4",
+     "credit": "Arquivo, 2014: NIAID/CC BY"
+    },
+    {
+     "big": "Violência no leste",
+     "text": "Conflitos dificultam o trabalho de contenção",
+     "photo": "foto-5",
+     "credit": "Arquivo, 2017: MONUSCO Photos/CC BY-SA"
+    }
+   ],
+   "sources": "Al Jazeera, CNN Brasil e G1",
+   "map": {
+    "iso": "COD",
+    "lon": 30.25,
+    "lat": 1.56,
+    "width": 62
+   }
+  },
+  {
+   "type": "story",
+   "title": "Navio dos EUA perto de Cuba",
+   "where": "Costa de Cuba",
+   "say": "Em meio a ameaças de Trump, um navio militar americano apareceu perto de Cuba. | Ele diz que decidirá em semanas sobre ação militar. | Cuba reforça defesas. | A China condenou as ameaças.",
+   "beats": [
+    {
+     "big": "Decisão em semanas",
+     "text": "Trump avaliará se ação militar é necessária"
+    },
+    {
+     "big": "Defesa reforçada",
+     "text": "Cuba atualizou planos e ampliou preparativos",
+     "photo": "foto-7",
+     "credit": "Arquivo, 2018: The Russian Presidential Press/CC BY"
+    },
+    {
+     "big": "China reage",
+     "text": "Pequim condenou as ameaças dos EUA",
+     "photo": "foto-8",
+     "credit": "Arquivo, 2023: EditQ"
+    }
+   ],
+   "sources": "Al Jazeera e O GLOBO",
+   "map": {
+    "iso": "CUB",
+    "lon": -76.9,
+    "lat": 20.9,
+    "width": 62
+   }
+  },
+  {
+   "type": "story",
+   "extra": true,
+   "title": "China ameaça retaliar EUA",
+   "where": "Pequim, China",
+   "say": "A China ameaça retaliar os Estados Unidos por um projeto sobre chips. | Ele restringe exportações, e Trump diz que vai assiná-lo. | O Congresso o aprovou por unanimidade. | Pequim alerta para caos nos suprimentos.",
+   "beats": [
+    {
+     "big": "Trump vai assinar",
+     "text": "Projeto restringe a exportação de chips",
+     "photo": "foto-9",
+     "credit": "Arquivo, 2024: Retro-Computing Society of Rho/CC BY-SA"
+    },
+    {
+     "big": "Unanimidade",
+     "text": "Congresso americano aprovou o texto",
+     "photo": "foto-10",
+     "credit": "Arquivo, 2013: Martin Falbisoner/CC BY-SA"
+    },
+    {
+     "big": "Alerta de caos",
+     "text": "Pequim vê risco para cadeias de suprimentos",
+     "photo": "foto-11",
+     "credit": "Arquivo, 2024: Pierre Marshall/CC BY"
+    }
+   ],
+   "sources": "BBC, CNN Brasil e UOL Notícias",
+   "map": {
+    "iso": "CHN",
+    "lon": 116.4,
+    "lat": 39.9,
+    "width": 62
+   }
+  },
+  {
+   "type": "quick",
+   "title": "E tem mais",
+   "say": "E tem mais! | No Equador, chuvas do El Niño mataram pelo menos dezessete pessoas. | A Justiça holandesa proibiu vender óculos da Meta por privacidade.",
+   "items": [
+    {
+     "country": "Equador",
+     "text": "Chuvas matam pelo menos 17",
+     "iso": "ECU",
+     "lon": -79.65,
+     "lat": 0.97
+    },
+    {
+     "country": "Holanda",
+     "text": "Venda de óculos da Meta proibida",
+     "iso": "NLD",
+     "lon": 4.9,
+     "lat": 52.37,
+     "photo": "foto-13",
+     "credit": "Arquivo, 2026: CCadio/CC BY"
+    }
+   ],
+   "sources": "Folha de S.Paulo, BBC e Al Jazeera"
+  },
+  {
+   "type": "end",
+   "say": "Todo dia tem Giro do Mundo. | Siga a gente no Insta!"
+  }
+ ]
+}

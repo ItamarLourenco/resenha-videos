@@ -1,0 +1,151 @@
+{
+ "team": "São Paulo",
+ "crest": "sao-paulo",
+ "color": "#b3001f",
+ "dark": "#170003",
+ "year": "2026",
+ "profile": "@resenhas.fc.saopaulo",
+ "seconds": 60,
+ "style": "Português do Brasil. Locutor esportivo apaixonado fazendo a retrospectiva de um ano histórico: emocionado, vibrante, ritmo rápido e ágil, sem pausas longas, ênfase nos títulos, sem gritar.",
+ "cover": {
+  "question": "Como foi o 2026 do Tricolor?",
+  "titles": [
+   "CALLERI: 18 GOLS",
+   "SEMI DO PAULISTÃO",
+   "QUARTAS DA SUL-AMERICANA",
+   "2x1 NO CAMPEÃO"
+  ],
+  "line": "O ano de Calleri"
+ },
+ "bed": 1,
+ "scenes": [
+  {
+   "type": "intro",
+   "say": "Como foi o dois mil e vinte e seis do Tricolor? | Foi o ano da volta de Calleri, | com altos e baixos no caminho!"
+  },
+  {
+   "type": "title",
+   "roar": 1,
+   "cup": "BRASILEIRÃO",
+   "tag": "DE VIRADA!",
+   "when": "28 de janeiro",
+   "rival": "flamengo",
+   "score": "2x1",
+   "line": "Gols de Luciano e Danielzinho",
+   "say": "Em janeiro, | dois a um no Flamengo, de virada, | o futuro campeão!",
+   "kicker": "ESTREIA NO"
+  },
+  {
+   "type": "title",
+   "roar": 1,
+   "cup": "SHOW DE|FERREIRA",
+   "tag": "HAT-TRICK!",
+   "when": "4 de abril",
+   "rival": "cruzeiro",
+   "score": "4x1",
+   "line": "Três de Ferreira e um de Calleri",
+   "say": "Em abril, goleada no Morumbis! | Quatro a um no Cruzeiro, | com três gols de Ferreira!",
+   "kicker": "GOLEADA COM"
+  },
+  {
+   "type": "wins",
+   "say": "No Paulistão, | passou pelo Bragantino, | mas caiu na semifinal, para o Palmeiras.",
+   "title": "E O PAULISTÃO?",
+   "games": [
+    {
+     "rival": "bragantino",
+     "name": "Quartas, fora de casa",
+     "score": "2x1"
+    },
+    {
+     "rival": "palmeiras",
+     "name": "Semifinal",
+     "score": "1x2"
+    }
+   ]
+  },
+  {
+   "type": "wins",
+   "say": "E na Sul-Americana, | três a um no Bolívar, | e fim da linha nas quartas, contra o Boca.",
+   "title": "E A SUL-AMERICANA?",
+   "games": [
+    {
+     "rival": "bolivar",
+     "name": "Oitavas, no Morumbis",
+     "score": "3x1"
+    },
+    {
+     "rival": "ar-boca-juniors",
+     "name": "Quartas, no Morumbis",
+     "score": "1x1"
+    }
+   ]
+  },
+  {
+   "type": "numbers",
+   "say": "Foram sessenta jogos, | vinte e três vitórias | e o décimo primeiro lugar no Brasileirão.",
+   "title": "O ANO EM NÚMEROS",
+   "items": [
+    {
+     "n": 60,
+     "label": "jogos"
+    },
+    {
+     "n": 23,
+     "label": "vitórias"
+    },
+    {
+     "n": 11,
+     "label": "lugar no Brasileirão",
+     "suffix": "º"
+    }
+   ]
+  },
+  {
+   "type": "scorers",
+   "say": "E setenta e um gols! | Calleri fez dezoito, | Luciano, quinze, | e Artur, cinco.",
+   "title": "gols no ano",
+   "total": 71,
+   "items": [
+    {
+     "place": "1º",
+     "name": "Calleri",
+     "n": 18
+    },
+    {
+     "place": "2º",
+     "name": "Luciano",
+     "n": 15
+    },
+    {
+     "place": "3º",
+     "name": "Artur",
+     "n": 5
+    }
+   ]
+  },
+  {
+   "type": "facts",
+   "say": "Três curiosidades do ano: | Calleri está a três gols dos cem pelo clube, | dezoito das vitórias foram em casa, | e teve cinco vitórias seguidas em fevereiro!",
+   "title": "CURIOSIDADES DE 2026",
+   "items": [
+    {
+     "big": "3",
+     "text": "gols faltam para Calleri chegar aos 100"
+    },
+    {
+     "big": "18",
+     "text": "das 23 vitórias foram em casa"
+    },
+    {
+     "big": "5",
+     "text": "vitórias seguidas em fevereiro"
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "say": "Qual foi o melhor momento? | Comente aqui | e siga para ver jogos, placares e tudo mais!"
+  }
+ ]
+}

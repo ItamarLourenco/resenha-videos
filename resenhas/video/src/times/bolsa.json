@@ -1,0 +1,126 @@
+{
+ "date": "26/12/2026",
+ "session": "26/12/2026 · manhã",
+ "edition": "manhã",
+ "label": "Economia",
+ "lead": "Economia: edição da manhã",
+ "site": "bolsa.resenhas.app",
+ "seconds": 75,
+ "sound": "beat",
+ "bed": -10,
+ "style": "Português do Brasil. Apresentador jovem de economia, claro, próximo e confiante, ágil, sem gritar.",
+ "cover": {
+  "topics": [
+   "Perdão de dívidas do MEI",
+   "Prévia fecha ano em 5,08%",
+   "PIB cai no 3º trimestre"
+  ],
+  "tiles": [
+   {
+    "label": "Bitcoin",
+    "value": "US$ 49.247",
+    "change": -1.0
+   },
+   {
+    "label": "Ethereum",
+    "value": "US$ 1.575",
+    "change": -0.8
+   },
+   {
+    "label": "Solana",
+    "value": "US$ 60,03",
+    "change": -2.6
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "type": "intro",
+   "say": "Bom dia, investidor! | Bora pras notícias da economia, | aqui na Resenha Bolsa!"
+  },
+  {
+   "type": "news",
+   "title": "Perdão de dívidas do MEI",
+   "say": "Cerca de quatro milhões de microempreendedores, os MEIs, terão dívidas com o INSS perdoadas. | Vale para vencidas até treze de outubro; na Justiça, só desistindo do processo. | Quem seguir ativo perde o perdão se atrasar o boleto entre janeiro e junho.",
+   "items": [
+    {
+     "tag": "Prazo",
+     "name": "Quais dívidas entram",
+     "text": "Vencidas até 13/10/26; na Justiça, só desistindo"
+    },
+    {
+     "tag": "Condição",
+     "name": "Boleto em dia",
+     "text": "MEI ativo: atraso de janeiro a junho tira perdão"
+    }
+   ]
+  },
+  {
+   "type": "movers",
+   "title": "Criptomoedas em queda",
+   "say": "Bitcoin e outras criptomoedas operavam em queda neste sábado. | O Bitcoin recuava um por cento. | O Ethereum perdia zero vírgula oito por cento. | E a Solana caía dois vírgula seis por cento.",
+   "stocks": [
+    {
+     "ticker": "BTC",
+     "name": "Bitcoin",
+     "price": "US$ 49.247",
+     "change": -1.0,
+     "logo": false
+    },
+    {
+     "ticker": "ETH",
+     "name": "Ethereum",
+     "price": "US$ 1.575",
+     "change": -0.8,
+     "logo": false
+    },
+    {
+     "ticker": "SOL",
+     "name": "Solana",
+     "price": "US$ 60,03",
+     "change": -2.6,
+     "logo": false
+    }
+   ]
+  },
+  {
+   "type": "news",
+   "title": "Prévia fecha ano em 5,08%",
+   "say": "A prévia da inflação subiu zero vírgula sessenta e sete por cento em dezembro e fechou o ano em cinco vírgula zero oito por cento. | A inflação dos serviços perdeu ritmo. | Já o núcleo, que filtra preços instáveis, avançou em doze meses.",
+   "items": [
+    {
+     "tag": "Serviços",
+     "name": "Ritmo menor",
+     "text": "Inflação de serviços desacelerou"
+    },
+    {
+     "tag": "Núcleo",
+     "name": "Sem preços instáveis",
+     "text": "Núcleo avançou a 5,43% em 12 meses"
+    }
+   ]
+  },
+  {
+   "type": "news",
+   "title": "PIB cai no 3º trimestre",
+   "say": "A economia do país encolheu no terceiro trimestre, mostra o PIB, soma do que se produz. | O IBGE também revisou o resultado do ano passado para dois vírgula cinco por cento. | Já o desemprego está em cinco vírgula um por cento.",
+   "items": [
+    {
+     "tag": "Revisão",
+     "name": "PIB de 2025",
+     "text": "IBGE revisou o PIB de 2025 para 2,5%"
+    },
+    {
+     "tag": "Emprego",
+     "name": "Desemprego",
+     "text": "Taxa de desemprego está em 5,1%"
+    }
+   ],
+   "extra": true
+  },
+  {
+   "type": "end",
+   "say": "Todo dia tem economia sem enrolação. | Siga a gente no Insta!"
+  }
+ ]
+}

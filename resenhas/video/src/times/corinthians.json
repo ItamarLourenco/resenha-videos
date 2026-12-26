@@ -1,0 +1,160 @@
+{
+ "team": "Corinthians",
+ "crest": "corinthians",
+ "color": "#2B2B2B",
+ "date": "22/12/2026",
+ "profile": "@resenhas.fc.corinthians",
+ "seconds": 60,
+ "style": "Português do Brasil. Locutor de futebol jovem, próximo do torcedor, ágil, sem gritar.",
+ "cover": {
+  "topics": [
+   "Yuri Alberto de saída",
+   "Meses de atraso",
+   "Paulistão 2027"
+  ],
+  "games": [
+   {
+    "when": "2 dez",
+    "home": "remo",
+    "away": "corinthians",
+    "score": [
+     0,
+     3
+    ]
+   },
+   {
+    "when": "29 nov",
+    "home": "corinthians",
+    "away": "gremio",
+    "score": [
+     3,
+     1
+    ]
+   },
+   {
+    "when": "25 nov",
+    "home": "atletico-mg",
+    "away": "corinthians",
+    "score": [
+     1,
+     1
+    ]
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "type": "intro",
+   "say": "Fala, torcedor do Timão! | Bora pro resumo do dia, | aqui na Resenha FC!"
+  },
+  {
+   "type": "big",
+   "big": "4/01",
+   "title": "Yuri Alberto de saída",
+   "say": "Yuri Alberto está de saída. | Fez acordo com o clube. | O Corinthians tem até quatro de janeiro para vendê-lo. | É o maior artilheiro corintiano no século.",
+   "lines": [
+    "Acordo fechado com o clube",
+    "Prazo de venda: 4 de janeiro",
+    "Maior artilheiro do clube no século"
+   ]
+  },
+  {
+   "type": "big",
+   "big": "5",
+   "title": "Meses de atraso",
+   "say": "E o aperto continua. | São cinco meses de imagem atrasada. | A dívida passaria de sessenta milhões de reais. | O clube espera quitar em dois mil e vinte e seis.",
+   "lines": [
+    "Direitos de imagem atrasados",
+    "Dívida acima de R$ 60 milhões",
+    "Expectativa de quitar em 2026"
+   ]
+  },
+  {
+   "type": "agenda",
+   "cup": "paulistao",
+   "title": "Paulistão 2027",
+   "say": "No Paulistão: | estreia nove de janeiro, às dezesseis horas, contra o Novorizontino. | Depois, Noroeste dia catorze e São Paulo dia dezessete.",
+   "rows": [
+    {
+     "when": "9 jan",
+     "time": "16h",
+     "home": "corinthians",
+     "away": "novorizontino"
+    },
+    {
+     "when": "14 jan",
+     "time": "19h30",
+     "home": "noroeste",
+     "away": "corinthians"
+    },
+    {
+     "when": "17 jan",
+     "time": "20h30",
+     "home": "sao-paulo",
+     "away": "corinthians"
+    }
+   ]
+  },
+  {
+   "type": "agenda",
+   "cup": "copinha",
+   "title": "Copinha: a base em campo",
+   "say": "Copinha, da base: | três de janeiro, às onze horas, contra o Cerrado. | Depois, Tirol dia seis e Real Soccer dia nove.",
+   "rows": [
+    {
+     "when": "3 jan",
+     "time": "11h",
+     "home": "corinthians",
+     "away": "txt:Cerrado"
+    },
+    {
+     "when": "6 jan",
+     "time": "21h",
+     "home": "tirol",
+     "away": "corinthians"
+    },
+    {
+     "when": "9 jan",
+     "time": "10h",
+     "home": "txt:Real Soccer",
+     "away": "corinthians"
+    }
+   ]
+  },
+  {
+   "type": "agenda",
+   "cup": "calendario",
+   "title": "Calendário",
+   "say": "Mais adiante: | Brasileirão dia vinte e sete de janeiro, contra o Vasco. | Copa do Brasil a partir de vinte e quatro de fevereiro; Sul-Americana em abril.",
+   "parts": [
+    1,
+    2
+   ],
+   "rows": [
+    {
+     "cup": "Brasileirão",
+     "when": "27 jan",
+     "time": "",
+     "home": "vasco",
+     "away": "corinthians"
+    },
+    {
+     "cup": "Copa do Brasil",
+     "when": "24 fev",
+     "time": "",
+     "text": "Quinta fase, a partir do dia 24"
+    },
+    {
+     "cup": "Sul-Americana",
+     "when": "Abril",
+     "time": "",
+     "text": "Fase de grupos"
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "say": "Todo dia tem resumo do Timão. | Siga a gente no Insta!"
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "team": "São Paulo",
+ "crest": "sao-paulo",
+ "color": "#E4002B",
+ "back": "#ffffff",
+ "number": 1,
+ "question": "O goleiro que fez 131 gols",
+ "kicker": "Rogério\nCeni",
+ "photo": {
+  "src": "ceni-2008.jpg",
+  "credit": "Ceni em 2008 · Ramthum/CC BY-SA",
+  "dy": 8
+ },
+ "seconds": 75,
+ "style": "Português do Brasil. Contador de histórias do futebol, apaixonado, com suspense e surpresa, ritmo ágil, sem pausas longas, sem gritar.",
+ "scenes": [
+  {
+   "type": "intro",
+   "say": "Goleiro existe pra evitar gol, certo? | No São Paulo, teve um que fez cento e trinta e um!"
+  },
+  {
+   "type": "fact",
+   "title": "O primeiro",
+   "big": "15/2/1997",
+   "label": "Falta contra o União São João",
+   "items": [
+    "Em Araras, pelo Paulista"
+   ],
+   "say": "Tudo começou em mil novecentos e noventa e sete. | No dia quinze de fevereiro, Rogério Ceni foi lá na frente, bateu a falta e guardou! | Foi contra o União São João, em Araras."
+  },
+  {
+   "type": "fact",
+   "extra": true,
+   "title": "Quase acabou",
+   "big": "Proibido!",
+   "label": "O técnico vetou as faltas em 1998",
+   "items": [
+    "Ceni tinha só 6 gols"
+   ],
+   "say": "E sabia que quase parou por aí? | Em mil novecentos e noventa e oito, o técnico Mário Sérgio proibiu Ceni de bater falta. | Ele só tinha seis gols! Depois, o treinador admitiu o erro."
+  },
+  {
+   "type": "fact",
+   "title": "O ano mágico",
+   "big": "21 gols",
+   "label": "só em 2005",
+   "photo": {
+    "src": "spfc-2006.jpg",
+    "credit": "Os campeões do mundo em 2006 · Ricardo Stuckert/PR/CC BY",
+    "dy": 70
+   },
+   "items": [
+    "Um deles no Mundial"
+   ],
+   "say": "Ainda bem que ele voltou a bater, porque dois mil e cinco foi mágico: | vinte e um gols no ano! | Um deles na semifinal do Mundial, que o São Paulo ganhou."
+  },
+  {
+   "type": "fact",
+   "title": "O gol 100",
+   "big": "Nº 100",
+   "label": "De falta, em cima do Corinthians",
+   "photo": {
+    "src": "ceni-2012.jpg",
+    "credit": "Ceni em 2012 · Max Haack/Bahia Notícias/CC BY"
+   },
+   "items": [
+    "Arena Barueri, 2011"
+   ],
+   "say": "E o centésimo? Parece roteiro de filme: | de falta, em cima do rival Corinthians! | Foi na Arena Barueri, em dois mil e onze."
+  },
+  {
+   "type": "fact",
+   "title": "Ninguém fez mais",
+   "big": "131 gols",
+   "label": "Recorde mundial entre goleiros",
+   "items": [
+    "Mais de 1.200 jogos pelo clube"
+   ],
+   "say": "No fim da carreira, a conta fechou assim: | cento e trinta e um gols. Nenhum goleiro na história fez mais! | E foram mais de mil e duzentos jogos pelo mesmo clube."
+  },
+  {
+   "type": "end",
+   "question": "Qual foi o melhor?",
+   "say": "Não é à toa que a torcida chama o homem de Mito. | Qual gol dele você nunca esqueceu? Comenta aqui, | e siga a gente pra não perder a próxima!"
+  }
+ ]
+}
