@@ -16,6 +16,7 @@ from zoneinfo import ZoneInfo
 
 VIDEO = Path(__file__).resolve().parents[1]
 MEMORY = VIDEO / "out" / "memory"
+START = VIDEO / "online" / "memory-start"
 KEPT = 14  # editions: a week
 NOW = datetime.now(ZoneInfo("America/Sao_Paulo"))
 EDITION = os.environ.get("EDITION") or ("manha" if NOW.hour < 14 else "noite")
@@ -37,8 +38,12 @@ novela, a mesma personagem ou o desenrolar da mesma história podem voltar."""
 
 
 def _read(name):
-    path = MEMORY / f"{name}.json"
-    return json.loads(path.read_text()) if path.exists() else []
+    """The cache's editions and those made outside GitHub, which are committed in memory-start."""
+    both = {}
+    for folder in (START, MEMORY):
+        path = folder / f"{name}.json"
+        both |= {e["edition"]: e for e in json.loads(path.read_text())} if path.exists() else {}
+    return sorted(both.values(), key=lambda e: e["edition"])[-KEPT:]  # "manha" comes before "noite"
 
 
 def told(name, subjects=True):
