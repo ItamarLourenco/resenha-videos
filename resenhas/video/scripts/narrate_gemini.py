@@ -33,11 +33,16 @@ CACHE = ROOT / "out" / "voice-cache"
 URL = "https://generativelanguage.googleapis.com/v1beta/interactions"
 MODEL = "gemini-3.8-flash-tts"
 LITE = "gemini-3.8-flash-lite-tts"
+OTHERS = ["gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts"]  # each model has its own daily limit
 STYLE = "Português do Brasil. Âncora de telejornal esportivo: sério, grave, seguro, ritmo firme, sem sorriso na voz e sem empolgação."
 FPS = 30
 MAX_SPEEDUP = 1.15  # above this the voice sounds rushed: shorten the script instead
 MIN_SPEED, PAUSE = 0.93, 1.6
 MIN_MATCH = 0.75
+
+
+class Unavailable(SystemExit):
+    """The model takes no more requests today, or not this one: asking again is no use."""
 
 
 def key():
@@ -71,7 +76,7 @@ def speak(text, voice, style, model=MODEL):
         except urllib.error.HTTPError as e:
             detail = e.read().decode()[:400]
             if e.code not in (429, 500, 503) or attempt == 3 or "per day" in detail:
-                raise SystemExit(f"Gemini TTS: HTTP {e.code} {detail}")
+                raise (Unavailable if e.code in (400, 404) or "per day" in detail else SystemExit)(f"Gemini TTS: HTTP {e.code} {detail}")
             time.sleep(5 * 2 ** attempt)
     audio = [c["data"] for s in answer["steps"] if s["type"] == "model_output"
              for c in s["content"] if c["type"] == "audio"]
@@ -183,13 +188,18 @@ def main():
     from faster_whisper import WhisperModel
     model = WhisperModel("small", device="cpu", compute_type="int8")
     # each recording comes out different: a bad one (no pause to cut, words missing) is made again,
-    # and the lite model has its own daily limit
-    models = [a.model, a.model] + [LITE] * 2 if a.model != LITE else [LITE] * 3 + [MODEL]
+    # and when a model's day is over the next one speaks; the better model is the teams', so the news only take it after the others
+    models = [m for m in dict.fromkeys([a.model, LITE, OTHERS[0], MODEL, OTHERS[1]]) for _ in range(2)]
+    over = set()
     for n, tts in enumerate(models):
+        if tts in over:
+            continue
         try:
             whole, per, clips, speed = record(model, scenes, a.voice, style, tts, script["seconds"])
             break
         except SystemExit as e:
+            if isinstance(e, Unavailable):
+                over.add(tts)
             print(f"recording {n + 1} of {len(models)} ({tts}): {e}", flush=True)
     else:
         raise SystemExit("no recording could be used")
