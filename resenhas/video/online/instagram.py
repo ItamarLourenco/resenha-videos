@@ -6,8 +6,8 @@ Usage: instagram.py palmeiras out/times/palmeiras-YYYY-MM-DD [--publish] [--only
 --again posts even if one already went out today (with EDITION, in this half of the day).
 Without --publish it only checks the account, the files and what is already there.
 
-Token: IG_TOKEN_<TEAM> (a system user's token, with instagram_content_publish). Before posting, the
-account behind the id must be the expected one, and what already went out today is skipped, so the
+Token: IG_TOKEN_<TEAM> (a system user's token, with instagram_content_publish). The id says
+which account it is, whatever its name is now, and what already went out today is skipped, so the
 job can run again. The publish call is never repeated: after a network error the post may be out.
 """
 import json
@@ -36,7 +36,7 @@ ACCOUNTS = {  # team: (username, Instagram id)
     "novelas": ("resenhas.novelas", "17841457075093132"),
     "fofocas": ("resenhas.fofocas", "17841432480125148"),
     "bolsa": ("resenha.bolsa", "17841460357865197"),
-    "mundo": ("resenhas.noticias.mundo", "17841441066198668"),
+    "mundo": ("resenhas.news", "17841441066198668"),
 }
 
 
@@ -127,8 +127,10 @@ def main():
     token = os.environ.get(f"IG_TOKEN_{team.upper().replace('-', '_')}", "").strip()
     if not token:
         raise SystemExit(f"{team}: the token is missing")
-    if call("GET", ig, token, fields="username")["username"] != username:
-        raise SystemExit(f"{team}: the id is not @{username}'s")
+    now = call("GET", ig, token, fields="username")["username"]
+    if now != username:  # the id is the account's for good: the owner only changed its name
+        print(f"{team}: @{username} is now @{now}: update ACCOUNTS", flush=True)
+        username = now
     caption = (pack / "legenda.txt").read_text().strip()
     cover = (pack / "capa.txt").read_text().strip() if (pack / "capa.txt").exists() else "2500"
     today = datetime.now(ZONE).date()
