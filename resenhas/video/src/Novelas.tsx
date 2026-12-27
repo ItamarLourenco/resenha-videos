@@ -1,5 +1,4 @@
 import { AbsoluteFill, Html5Audio, Img, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from 'remotion'
-import { Sky } from './Edition'
 import { Air, BODY, Body, Card, FPS, HEAD, HEADER, LookContext, Title, WIPE, Wipe, clamp, lengths, useEnter } from './Time'
 import type { Look, TeamVoice } from './Time'
 import { Photo } from './Fofocas'
@@ -179,7 +178,6 @@ export const Novelas = (p: NovelasProps) => {
     <LookContext.Provider value={LOOK}>
       <AbsoluteFill>
         <Background />
-        <Sky edition={s.edition} />
         {s.scenes.slice(0, voice.length).map((d, i) => {
           const cues = voice[i].cues.map(c => c + 5)
           return (
