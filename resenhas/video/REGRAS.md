@@ -26,6 +26,7 @@ Pedido novo do dono entra aqui, é aplicado nos prompts e no código, e já sobe
 13. Abertura, 5 ou 6 notícias da mais para a menos importante, e no fim "siga a gente no Insta".
 14. Frases completas e naturais, sem pausa longa.
 15. O que aparece na tela é o mesmo que a voz está dizendo.
+    Voz animada em todos os vídeos, com energia e ritmo rápido, narrada pelo Google AI Studio (Gemini). Só notícia com mortos ou feridos é séria.
 16. Não inventar nada: todo número precisa estar na notícia, e uma segunda leitura confere o roteiro.
 17. O que não é certo leva "teria" ou "segundo a imprensa".
 18. Nada de aposta, palavrão ou detalhe chocante.

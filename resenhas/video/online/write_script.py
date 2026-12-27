@@ -25,7 +25,8 @@ ROOT = Path(__file__).resolve().parents[3]
 VIDEO = ROOT / "resenhas" / "video"
 MANUAL = ROOT / "resenhas" / "apis" / "futebol" / "cache" / "manual"
 CRESTS = ROOT / "sites" / "public" / "escudos"
-STYLE = "Português do Brasil. Locutor de futebol jovem, próximo do torcedor, ágil, sem gritar."
+STYLE = ("Português do Brasil. Locutor de futebol jovem e empolgado, vibrando com o torcedor: muita energia, entonação viva, ênfase nos placares, "
+         "ritmo rápido, sem gritar.")
 SECONDS = 75
 MIN_WORDS, MAX_WORDS = 172, 194  # written out in full, with the opening and the end
 STORY_WORDS = 165  # what fits in the 60 s story, a little faster

@@ -78,8 +78,9 @@ Regras:
 - Não invente nada: nem nomes, nem números, nem datas, nem relação entre notícias. Nada de aposta, publicidade, suicídio ou detalhe chocante.{feedback}"""
 
 
-STYLE = ("Português do Brasil, sotaque brasileiro neutro. Apresentador de jornal conversando com o público: voz natural, próxima e segura, ritmo ágil, "
-         "entonação viva, sem exagero e sem tom robótico.")
+STYLE = ("Português do Brasil, sotaque brasileiro. Apresentador jovem e animado de jornal, com energia e sorriso na voz, falando direto com o público: "
+         "ritmo rápido, entonação bem viva, ênfase nos números e nas surpresas, sem gritar e sem tom robótico. Em notícia com mortos ou feridos, sério "
+         "e respeitoso.")
 
 CHOOSE = """Para cada item de um vídeo de notícias do Brasil, escolha a foto de arquivo que melhor o ilustra. Na tela, ela leva "Arquivo" e o ano.
 
