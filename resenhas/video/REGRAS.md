@@ -15,8 +15,11 @@ Pedido novo do dono entra aqui, é aplicado nos prompts e no código, e já sobe
 7. Fonte Barlow em todos.
 8. Capa com a data bem grande e os assuntos do dia. Nos times, também os últimos jogos.
 9. Logo da Resenha no topo de cada cena.
+   Notícias, Fofocas, Bolsa e Novelas (e a Resenha Brasil): de manhã, fundo claro com letras escuras; à noite, fundo escuro. Sem sol, lua nem estrelas
+   (`src/Day.tsx`, sozinho, pela edição). A capa e a voz dizem se é a edição da manhã ou da noite. Os vídeos dos times não têm isso.
 10. Todo time aparece com o escudo. Se faltar, procurar antes de gerar o vídeo.
-11. Fotos só de uso livre, com o crédito na tela.
+11. O máximo de imagem que der: toda parte do vídeo com foto, e se a certa não existir, uma do lugar, do assunto ou de outra pessoa da história.
+    Fotos só de uso livre, com o crédito na tela, e que não enganem.
 12. Título curto (até 30 letras), com o nome ou o fato. Nunca genérico, como "Mercado da bola".
 
 ## 3. Texto e voz
@@ -30,7 +33,7 @@ Pedido novo do dono entra aqui, é aplicado nos prompts e no código, e já sobe
 
 ## 4. Cada tipo
 19. **Times:** sempre todos os campeonatos que o time joga, com os próximos jogos. Tom de torcedor bem informado.
-20. **Giro do Mundo:** neutro, sem tomar lado, com as fontes na tela. No máximo uma notícia de guerra ou conflito por edição; o resto varia
+20. **Giro do Mundo:** neutro, sem tomar lado, com as fontes na tela. No máximo uma notícia de guerra e uma de tragédia por edição; o resto varia, sem mortes
     (economia, ciência, saúde, tecnologia, natureza, cultura). A última notícia é leve.
 21. **Fofocas:** só o que a pessoa contou ou mostrou em público, com as fontes na tela. Fora: boato, traição, doença, morte, corpo, sexualidade, crime, política, religião e criança. Sem deboche.
 22. **Bolsa:** às 7h, notícias da economia e os mercados lá fora; às 19h, o fechamento do pregão (sem pregão, mais notícias). Variação oficial

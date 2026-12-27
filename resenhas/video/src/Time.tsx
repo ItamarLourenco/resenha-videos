@@ -132,8 +132,8 @@ export const Title = ({ text, size: wanted = 124, from = 2 }: { text: string; si
   const f = useCurrentFrame()
   const { fps } = useVideoConfig()
   return (
-    <div style={{ fontFamily: HEAD, fontWeight: 800, fontSize: size, lineHeight: 1.04, letterSpacing: track(-3), color: WHITE, display: 'flex', flexWrap: 'wrap', columnGap: size * 0.22 }}>
-      {text.split(' ').map((w, i) => {
+    <div style={{ fontFamily: HEAD, fontWeight: 800, fontSize: size, lineHeight: 1.04, letterSpacing: track(-3), color: 'var(--text, #ffffff)', display: 'flex', flexWrap: 'wrap', columnGap: size * 0.22 }}>
+      {text.replace(/ (\S{1,3})$/, '\u00a0$1').split(' ').map((w, i) => {
         const s = spring({ frame: f - from - i * 3, fps, config: { damping: 18, mass: 0.6 } })
         return <span key={i} style={{ overflow: 'hidden', paddingBottom: size * 0.14, marginBottom: -size * 0.14 }}>
           <span style={{ display: 'inline-block', transform: `translateY(${(1 - s) * 120}%)` }}>{w}</span>

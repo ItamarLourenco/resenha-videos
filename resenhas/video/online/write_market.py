@@ -324,7 +324,7 @@ def closing(now):
     facts = (f"Pregão: {weekday}, {day:%d/%m/%Y}\nIbovespa: {signed(change, 2)}, a {br(level, 0)} pontos ({round(level / 1000)} mil). "
              f"Pregão anterior: {br(index['closes'][i - 1], 0)} pontos.\nDólar: {signed(usd_change, 2)}, a R$ {br(usd)}\n"
              f"Maiores altas do Ibovespa (gainers): {listed('gainers')}\nMaiores quedas do Ibovespa (losers): {listed('losers')}\nGigantes (giants): {listed('giants')}\n\n{news}")
-    opening = {"type": "intro", "say": "Fala, investidor! | Bora pro resumo da bolsa, | aqui na Resenha Bolsa!"}
+    opening = {"type": "intro", "say": f"Fala, investidor! | Edição da {LABEL}, com o resumo da bolsa, | aqui na Resenha Bolsa!"}
     ending = {"type": "end", "say": "Todo pregão tem resumo da bolsa. | Siga a gente no Insta!"}
     order_text = ORDER.format(first=order[0], second=order[1]).replace("{{", "{").replace("}}", "}")
     before = told("bolsa")

@@ -37,6 +37,7 @@ ACCOUNTS = {  # team: (username, Instagram id)
     "fofocas": ("resenhas.fofocas", "17841432480125148"),
     "bolsa": ("resenha.bolsa", "17841460357865197"),
     "mundo": ("resenhas.news", "17841441066198668"),
+    "brasil": ("resenhas.brasil", "17841477643543815"),
 }
 
 

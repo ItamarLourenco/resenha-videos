@@ -12,7 +12,7 @@ import re
 import sys
 import time
 from datetime import date, datetime
-from functools import partial
+from functools import lru_cache, partial
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -53,9 +53,11 @@ Responda só com um JSON: {{"question": "...", "kicker": "...", "photo": "...", 
 "scenes" tem exatamente 7 cenas:
 1. {{"type": "intro", "say": "pergunta que prende | resposta curta que dá nome à história"}}
 2 a 6, na ordem em que a história aconteceu, cada uma de um dos tipos:
-{{"type": "fact", "title": "Maracanã lotado", "big": "146.043", "label": "pagantes", "photo": "Estádio do Maracanã", "items": ["40 mil ingressos para a Fiel"],
+{{"type": "fact", "title": "Maracanã lotado", "big": "146.043", "label": "pagantes", "photo": ["Rivelino", "Estádio do Maracanã"], "items": ["40 mil ingressos para a Fiel"],
  "say": "abertura | o fato do big e do label | o fato do item 1"}}
-   1 ou 2 "items", um para cada parte depois das duas primeiras. "photo": como o da capa, ou null.
+   1 ou 2 "items", um para cada parte depois das duas primeiras. "photo": lista de 2 páginas da Wikipédia, com o título exato, da mais
+   certeira para a mais ampla: quem ou o que a cena conta, e depois outra pessoa, o estádio, a cidade ou o clube daquela história. Toda cena fact tem foto: nunca null, e
+   páginas diferentes em cada cena.
 {{"type": "goals", "title": "Debaixo de um dilúvio", "home": {{"label": "Fluminense", "goals": 0}}, "away": {{"label": "Corinthians", "goals": 0}},
  "scorers": [{{"name": "Ruço", "side": "away", "tag": "30 do 1º"}}], "say": "abertura | gol 1 | gol 2"}}
    No máximo UMA cena assim, e só para jogo entre clubes. De 1 a 3 gols, um para cada parte depois da abertura, na ordem do jogo. "side": "home" ou "away".
@@ -92,7 +94,8 @@ CHOOSE = """Para cada item de um vídeo sobre a história do futebol, escolha a 
 {items}
 
 Regras:
-- O título ou a descrição tem de dizer que é essa pessoa, esse estádio, esse time ou esse jogo. Xará, sósia, estátua ou plateia não servem. Na dúvida, null.
+- O título ou a descrição tem de dizer que é essa pessoa, esse estádio, esse time ou esse jogo. Xará e sósia não servem.
+- O melhor é ter foto em todos os itens: se não houver a certa, serve a do estádio, da cidade, da torcida ou de outra pessoa da história, desde que não engane. null só quando nenhuma serve.
 - Prefira a foto da época da história e, de uma pessoa, a que mostra bem o rosto. Pessoa com a camisa de um clube rival, ou só o time rival, null.
 - Nada de mapa, logotipo, documento, túmulo, velório ou criança. Não repita foto.
 Responda só com um JSON: {{"photos": {{"0": 3, "1": null}}}}, com o número do item e o da foto."""
@@ -228,6 +231,7 @@ def usable(pages_found):
     return out
 
 
+@lru_cache(None)  # the same page serves several scenes
 def find(query):
     """Photos of a page: those in it, in Portuguese and in English, then the Commons category and a search."""
     found = []
@@ -309,13 +313,13 @@ def main(team, caption_file=None):
     folder.mkdir(parents=True, exist_ok=True)
     cover = {}
     wanted = [(cover, f"a capa: {last['question']}, {last['kicker']}", last.get("photo") or topic["pages"][0])]
-    wanted += [(s, f"{s['title']}: {s['big']} {s['label']}. {s['say']}", s.pop("photo")) for s in scenes if s["type"] == "fact" and s.get("photo")]
+    wanted += [(s, f"{s['title']}: {s['big']} {s['label']}. {s['say']}", photos.words(s) + " | " + topic["pages"][0]) for s in scenes if s["type"] == "fact" and s.get("photo")]
     def use(target, file, p):
         place = re.search(r"est[áa]dio|stadium|arena|maracan|pacaembu|morumbi|vila belmiro", p["title"] + " " + p["about"], re.I)
         frame(folder / f"{file}.jpg", COVER if target["at"] is cover else WIDE, bool(place))
         target["at"]["photo"] = {"src": f"{file}.jpg", "credit": photo_credit(p)}
 
-    photos.add_photos([({"at": target}, text, query) for target, text, query in wanted], folder, ask, CHOOSE, find, prefix=f"foto-{team}",
+    photos.add_photos([({"at": target}, text, query) for target, text, query in wanted], folder, ask, CHOOSE, lambda q: photos.several(q, find, 12, 14), prefix=f"foto-{team}",
                       done=use)
     for s in scenes:
         if s["type"] == "goals":

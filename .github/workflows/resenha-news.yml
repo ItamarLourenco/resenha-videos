@@ -1,6 +1,6 @@
 name: Resenha news
 
-# Twice a day, at 7:00 and 19:00 São Paulo time: the videos of Giro do Mundo, Resenha Fofocas, Resenha Bolsa and Resenha
+# Twice a day, at 7:00 and 19:00 São Paulo time: the videos of Giro do Mundo, Resenha Brasil, Resenha Fofocas, Resenha Bolsa and Resenha
 # Novelas, each edition without what the others told (online/editions.py). Those with an account in online/instagram.py
 # are posted (reel, also in the feed, and story). The files stay on the run's page.
 # Started by the alarm in resenhas/video/online/alarm, some 40 minutes before. Setup: resenhas/video/online/README.md
@@ -13,7 +13,7 @@ on:
         default: ''
       names:
         description: Which videos
-        default: mundo fofocas bolsa novelas
+        default: mundo brasil fofocas bolsa novelas
       post:
         description: Post them to Instagram
         type: boolean
@@ -84,6 +84,7 @@ jobs:
         env:
           IG_TOKEN_NOVELAS: ${{ secrets.IG_TOKEN_NOVELAS }}
           IG_TOKEN_MUNDO: ${{ secrets.IG_TOKEN_MUNDO }}
+          IG_TOKEN_BRASIL: ${{ secrets.IG_TOKEN_BRASIL }}
           IG_TOKEN_BOLSA: ${{ secrets.IG_TOKEN_BOLSA }}
           IG_TOKEN_FOFOCAS: ${{ secrets.IG_TOKEN_FOFOCAS }}
         run: |

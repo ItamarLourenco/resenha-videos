@@ -10,12 +10,12 @@ cd "$(dirname "$0")/.."
 [ $# -gt 0 ] || { echo "usage: daily_news.sh mundo|fofocas|bolsa|novelas ..."; exit 1; }
 export EDITION; EDITION=$(python3 online/editions.py now) || exit 1
 DAY=$(TZ=America/Sao_Paulo date +%F)
-mkdir -p out/times out/memory
-cp -n online/memory-start/*.json out/memory/ 2>/dev/null || true # what was told before this repository; the workflow's cache comes first
+mkdir -p out/times
 
 settings() {
   case $1 in
     mundo) WRITER=write_world.py COMPOSITION=Mundo VOICE=Charon ;;
+    brasil) WRITER=write_brazil.py COMPOSITION=Mundo VOICE=Charon ;;
     fofocas) WRITER=write_gossip.py COMPOSITION=Fofocas VOICE=Leda ;;
     bolsa) WRITER=write_market.py COMPOSITION=Bolsa VOICE=Puck ;;
     novelas) WRITER=write_novelas.py COMPOSITION=Novelas VOICE=Leda ;;

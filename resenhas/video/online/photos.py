@@ -82,6 +82,34 @@ def search(query):
     return free(api("commons.wikimedia", generator="search", gsrsearch=f"{query} filetype:bitmap", gsrnamespace=6, gsrlimit=10, **INFO))
 
 
+def words(x):
+    """The searches asked for something, taken out of it: one, or several from the closest to the widest."""
+    asked = x.pop("photo")
+    return " | ".join(map(str, asked)) if isinstance(asked, list) else str(asked)
+
+
+STARTED = []  # when the first of the several searches was made
+
+
+def several(queries, find=search, each=7, enough=12):
+    """The free photos of each search, the closest one first. It fails only when no search answered.
+    The search is slow when busy: after 6 minutes, the first one that finds something is enough."""
+    STARTED or STARTED.append(time.monotonic())
+    found, failed = {}, None
+    for q in queries.split(" | "):
+        try:
+            for p in find(q)[:each]:
+                found.setdefault(p["url"], p)
+        except Exception as e:
+            failed = e
+        if len(found) >= enough or found and time.monotonic() - STARTED[0] > 360:
+            break
+        time.sleep(1)
+    if failed and not found:
+        raise failed
+    return list(found.values())
+
+
 def person(name):
     """Photos of someone: the one on the Wikipedia page, those in the Commons category, then a search."""
     found = []
@@ -115,8 +143,20 @@ def add_photos(wanted, folder, ask, choose=CHOOSE, find=search, prefix="foto", d
             choices.append(find(query))
         except Exception as e:  # no photo is better than no video
             print(f"photos: {query!r}: {e}", flush=True)
-            choices.append([])
+            choices.append(None)
         time.sleep(2)
+    for wait in (20, 60):  # the search was busy or the connection fell: those again, later
+        if None not in choices:
+            break
+        time.sleep(wait)
+        for n, (_, _, query) in enumerate(wanted):
+            if choices[n] is None:
+                try:
+                    choices[n] = find(query)
+                except Exception as e:
+                    print(f"photos: {query!r}, again: {e}", flush=True)
+                time.sleep(2)
+    choices = [c or [] for c in choices]
     items = "\n\n".join(f"ITEM {n}: {text}\n" + ("\n".join(f"  foto {k}: {p['title']} | {p['about']} | {p['year']}" for k, p in enumerate(c)) or "  (nenhuma foto)")
                         for n, ((_, text, _), c) in enumerate(zip(wanted, choices)))
     try:

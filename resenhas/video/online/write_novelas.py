@@ -205,7 +205,7 @@ def recap(before):
         return None
     casts = {n["slug"]: cast(n["name"]) for n, _ in shows}
     facts = "\n\n".join(f"### {n['name']} (slug {n['slug']}, {n['slot']})\nCAPÍTULO DE ONTEM: {c['text']}\nELENCO:\n{casts[n['slug']] or 'desconhecido'}" for n, c in shows) + before
-    frame = [{"type": "intro", "say": "Oi, gente noveleira! | Bora pro resumo de ontem, | aqui na Resenha Novelas!"},
+    frame = [{"type": "intro", "say": "Oi, gente noveleira! | Edição da manhã, com o resumo de ontem, | aqui na Resenha Novelas!"},
              {"type": "end", "say": "À noite tem bastidores e spoiler. | Siga a gente no Insta!"}]
 
     def errors(scenes):
@@ -230,7 +230,7 @@ def backstage(before):
     today = "\n\n".join(f"### {n['name']} (slug {n['slug']}, {n['slot']})\n{c['text']}\nELENCO:\n{casts[n['slug']] or 'desconhecido'}" for n, c in tonight)
     facts += (f"\n\nCAPÍTULOS DE HOJE (só para a cena spoiler):\n{today}" if tonight else "") + before
     kinds = ["story"] * 3 + ["spoiler"] if tonight else ["story"] * 4
-    frame = [{"type": "intro", "say": "Oi, gente noveleira! | Bora pros bastidores das novelas, | aqui na Resenha Novelas!"},
+    frame = [{"type": "intro", "say": f"Oi, gente noveleira! | Edição da {LABEL}, com os bastidores das novelas, | aqui na Resenha Novelas!"},
              {"type": "end", "say": f"{'À noite' if MORNING else 'Amanhã cedo'} tem mais novela. | Siga a gente no Insta!"}]
     prompt = lambda feedback: BACKSTAGE.format(facts=facts, n=kinds.count("story"), low=150, high=164, feedback=feedback, and_tonight=" e um gostinho do que passa hoje" if tonight else "",
                                                then=' e, no fim, uma "spoiler"' if tonight else "", spoiler=SPOILER.replace("{{", "{").replace("}}", "}") if tonight else "")

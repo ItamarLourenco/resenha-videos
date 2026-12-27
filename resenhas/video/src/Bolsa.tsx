@@ -1,4 +1,5 @@
 import { AbsoluteFill, Easing, Html5Audio, Img, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from 'remotion'
+import { Day, Edition, Logo, TEXT, isDay, shades } from './Day'
 import { Air, BODY, Body, Card, FPS, HEAD, HEADER, LookContext, Title, WIPE, Wipe, clamp, lengths, useEnter } from './Time'
 import type { Look, TeamVoice } from './Time'
 
@@ -30,12 +31,15 @@ const Arrow = ({ change, size, color }: { change: number; size: number; color: s
 )
 
 // A slow price line crosses the background.
+const DARK = { top: NAVY, bottom: DEEP, text: WHITE, frame: WHITE, line: WHITE }
+const LIGHT = { top: '#ffffff', bottom: '#f3dca6', text: DEEP, frame: DEEP, line: DEEP }
+
 const Background = () => {
   const f = useCurrentFrame()
   const points = Array.from({ length: 40 }, (_, i) => `${i * 60},${420 - i * 7 + Math.sin(i * 1.7) * 60 + Math.sin(i * 0.6) * 90}`).join(' ')
   return (
-    <AbsoluteFill style={{ background: `linear-gradient(170deg, ${NAVY}, ${DEEP})`, overflow: 'hidden' }}>
-      {Array.from({ length: 9 }, (_, i) => <div key={i} style={{ position: 'absolute', left: 0, right: 0, top: 120 + i * 220, height: 2, background: WHITE, opacity: 0.05 }} />)}
+    <AbsoluteFill style={{ background: `linear-gradient(170deg, var(--top), var(--bottom))`, overflow: 'hidden' }}>
+      {Array.from({ length: 9 }, (_, i) => <div key={i} style={{ position: 'absolute', left: 0, right: 0, top: 120 + i * 220, height: 2, background: 'var(--line)', opacity: 0.07 }} />)}
       <svg width={2400} height={700} style={{ position: 'absolute', top: 1080, left: -f * 0.6 }}><polyline points={points} fill="none" stroke={GOLD} strokeWidth={10} strokeLinejoin="round" opacity={0.13} /></svg>
     </AbsoluteFill>
   )
@@ -44,15 +48,15 @@ const Background = () => {
 const Header = ({ s }: { s: BolsaScript }) => (
   <div style={{ position: 'absolute', top: HEADER, left: 80, right: 80, display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
     <div style={{ display: 'flex', alignItems: 'center', gap: 22 }}>
-      <Img src={staticFile('bolsa/simbolo.png')} style={{ height: 96 }} />
-      <div style={{ fontFamily: BODY, fontWeight: 700, fontSize: 36, lineHeight: 1.2, color: WHITE }}>{s.label}<br /><span style={{ fontWeight: 500, opacity: 0.8 }}>{s.session}</span></div>
+      <Logo file="bolsa/simbolo" style={{ height: 96 }} />
+      <div style={{ fontFamily: BODY, fontWeight: 700, fontSize: 36, lineHeight: 1.2, color: TEXT }}>{s.label}<br /><span style={{ fontWeight: 500, opacity: 0.8 }}>{s.session}</span></div>
     </div>
-    <Img src={staticFile('bolsa/nome.png')} style={{ width: 380 }} />
+    <Logo file="bolsa/nome" style={{ width: 380 }} />
   </div>
 )
 
 const Notice = () => (
-  <div style={{ position: 'absolute', left: 80, right: 80, top: 1582, textAlign: 'center', fontFamily: BODY, fontWeight: 500, fontSize: 30, color: WHITE, opacity: 0.75 }}>Conteúdo informativo. Não é recomendação de investimento.</div>
+  <div style={{ position: 'absolute', left: 80, right: 80, top: 1582, textAlign: 'center', fontFamily: BODY, fontWeight: 500, fontSize: 30, color: TEXT, opacity: 0.75 }}>Conteúdo informativo. Não é recomendação de investimento.</div>
 )
 
 const Badge = ({ s, size }: { s: Stock; size: number }) => s.logo === false
@@ -69,10 +73,10 @@ const Intro = ({ s, cues }: { s: BolsaScript; cues: number[] }) => {
   const mix = (a: number, b: number) => a + (b - a) * move
   return (
     <AbsoluteFill>
-      <Img src={staticFile('bolsa/simbolo.png')} style={{ position: 'absolute', left: mix(140, 70), top: mix(600, 300), width: mix(800, 320), transform: `translateX(${(1 - hit) * -900}px)` }} />
+      <Logo file="bolsa/simbolo" style={{ position: 'absolute', left: mix(140, 70), top: mix(600, 300), width: mix(800, 320), transform: `translateX(${(1 - hit) * -900}px)` }} />
       <div style={{ position: 'absolute', left: 420, top: 300, height: 244, display: 'flex', flexDirection: 'column', justifyContent: 'center', gap: 22, opacity: date }}>
-        <Img src={staticFile('bolsa/nome.png')} style={{ width: 590 }} />
-        <div style={{ fontFamily: BODY, fontWeight: 700, fontSize: 50, color: WHITE }}>{s.lead}</div>
+        <Logo file="bolsa/nome" style={{ width: 590 }} />
+        <div style={{ fontFamily: BODY, fontWeight: 700, fontSize: 50, color: TEXT }}>{s.lead}{!s.lead.includes('edição') && <Edition s={s} size={40} />}</div>
       </div>
       <div style={{ position: 'absolute', left: 80, right: 80, top: 575, height: 285, borderRadius: 44, background: GOLD, display: 'flex', alignItems: 'center', justifyContent: 'center', transform: `scale(${date})`,
         fontFamily: HEAD, fontWeight: 800, fontSize: 306, letterSpacing: -10, color: DEEP, fontVariantNumeric: 'tabular-nums' }}>{s.date.slice(0, 5)}</div>
@@ -81,7 +85,7 @@ const Intro = ({ s, cues }: { s: BolsaScript; cues: number[] }) => {
           <Card key={i} from={cues[1] + i * 6}>
             <div style={{ display: 'flex', alignItems: 'center', gap: 28, height: 88 }}>
               <div style={{ width: 16, height: 56, borderRadius: 8, background: GOLD, flexShrink: 0 }} />
-              <div style={{ fontFamily: HEAD, fontWeight: 700, fontSize: Math.min(66, 1450 / t.length), letterSpacing: -1, color: WHITE, whiteSpace: 'nowrap' }}>{t}</div>
+              <div style={{ fontFamily: HEAD, fontWeight: 700, fontSize: Math.min(66, 1450 / t.length), letterSpacing: -1, color: TEXT, whiteSpace: 'nowrap' }}>{t}</div>
             </div>
           </Card>
         ))}
@@ -125,13 +129,13 @@ const Index = ({ d, cues }: { d: Extract<Scene, { type: 'index' }>; cues: number
         <polyline points={line} fill="none" stroke={GOLD} strokeWidth={10} strokeLinejoin="round" strokeLinecap="round" />
         <circle cx={head[0]} cy={head[1]} r={r} fill={WHITE} />
       </svg>
-      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', marginTop: 14, color: WHITE }}>
+      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', marginTop: 14, color: TEXT }}>
         <span style={{ fontFamily: BODY, fontWeight: 500, fontSize: 40, opacity: 0.8 }}>{d.period}</span>
         <span style={{ fontFamily: HEAD, fontWeight: 800, fontSize: 62, fontVariantNumeric: 'tabular-nums', transform: `scale(${1 + Math.sin(points * Math.PI) * 0.08})`, transformOrigin: 'right center' }}>{now.toLocaleString('pt-BR')} pontos</span>
       </div>
       {d.lines.map((l, i) => (
         <Card key={i} from={cues[i + 2] - 4}>
-          <div style={{ display: 'flex', alignItems: 'center', gap: 24, marginTop: 24, fontFamily: BODY, fontWeight: 700, fontSize: 50, lineHeight: 1.2, color: WHITE }}><div style={{ width: 14, height: 52, borderRadius: 7, background: GOLD, flexShrink: 0 }} />{l}</div>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 24, marginTop: 24, fontFamily: BODY, fontWeight: 700, fontSize: 50, lineHeight: 1.2, color: TEXT }}><div style={{ width: 14, height: 52, borderRadius: 7, background: GOLD, flexShrink: 0 }} />{l}</div>
         </Card>
       ))}
     </Body>
@@ -197,10 +201,10 @@ const End = ({ s, cues }: { s: BolsaScript; cues: number[] }) => {
   const pulse = 1 + Math.max(0, Math.sin((f - cues[1]) / 7)) * 0.03
   return (
     <AbsoluteFill style={{ alignItems: 'center', justifyContent: 'center' }}>
-      <Img src={staticFile('bolsa/simbolo.png')} style={{ width: 600, transform: `translateX(${(1 - a) * -900}px)` }} />
-      <Img src={staticFile('bolsa/nome.png')} style={{ width: 820, marginTop: 60, opacity: a }} />
+      <Logo file="bolsa/simbolo" style={{ width: 600, transform: `translateX(${(1 - a) * -900}px)` }} />
+      <Logo file="bolsa/nome" style={{ width: 820, marginTop: 60, opacity: a }} />
       <div style={{ marginTop: 100, padding: '40px 90px', borderRadius: 999, background: GOLD, color: DEEP, fontFamily: HEAD, fontWeight: 800, fontSize: 68, transform: `scale(${b * pulse})` }}>Siga a gente no Insta</div>
-      <div style={{ marginTop: 40, fontFamily: BODY, fontWeight: 700, fontSize: 52, color: WHITE, opacity: b }}>{s.site}</div>
+      <div style={{ marginTop: 40, fontFamily: BODY, fontWeight: 700, fontSize: 52, color: TEXT, opacity: b }}>{s.site}</div>
     </AbsoluteFill>
   )
 }
@@ -210,8 +214,8 @@ export const Bolsa = (p: BolsaProps) => {
   const len = lengths(p)
   const starts = len.map((_, i) => len.slice(0, i).reduce((a, b) => a + b, 0))
   return (
-    <LookContext.Provider value={LOOK}>
-      <AbsoluteFill>
+    <LookContext.Provider value={LOOK}><Day.Provider value={isDay(s)}>
+      <AbsoluteFill style={shades(DARK, LIGHT, s)}>
         <Background />
         {s.scenes.slice(0, voice.length).map((d, i) => {
           const cues = voice[i].cues.map(c => c + 5)
@@ -232,7 +236,7 @@ export const Bolsa = (p: BolsaProps) => {
         <Air><Notice /></Air>
         {starts.slice(1).map(at => <Sequence key={at} from={at - WIPE / 2} durationInFrames={WIPE + 2}><Wipe /></Sequence>)}
       </AbsoluteFill>
-    </LookContext.Provider>
+    </Day.Provider></LookContext.Provider>
   )
 }
 

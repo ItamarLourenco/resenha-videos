@@ -1,4 +1,5 @@
 import { AbsoluteFill, Html5Audio, Img, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from 'remotion'
+import { Day, FRAME, Logo, TEXT, isDay, shades } from './Day'
 import { Air, BODY, Body, Card, FPS, HEAD, HEADER, LookContext, Title, WIPE, Wipe, clamp, lengths, useEnter } from './Time'
 import type { Look, TeamVoice } from './Time'
 
@@ -26,10 +27,13 @@ const Star = ({ size, color }: { size: number; color: string }) => (
 )
 
 // Stars twinkle and drift up behind everything.
+const DARK = { top: PURPLE, bottom: NIGHT, text: WHITE, frame: WHITE, line: WHITE }
+const LIGHT = { top: '#ffffff', bottom: '#dcc3f8', text: NIGHT, frame: NIGHT, line: PINK }
+
 const Background = () => {
   const f = useCurrentFrame()
   return (
-    <AbsoluteFill style={{ background: `linear-gradient(165deg, ${PURPLE}, ${NIGHT} 78%)`, overflow: 'hidden' }}>
+    <AbsoluteFill style={{ background: `linear-gradient(165deg, var(--top), var(--bottom) 78%)`, overflow: 'hidden' }}>
       {Array.from({ length: 16 }, (_, i) => (
         <div key={i} style={{ position: 'absolute', left: (i * 227) % 1080 - 40, top: 2000 - ((f * (0.7 + (i % 4) * 0.35) + i * 331) % 2250), opacity: 0.1 + 0.09 * Math.sin(f / 14 + i * 2), transform: `rotate(${f * 0.4 + i * 30}deg)` }}>
           <Star size={50 + (i * 47) % 130} color={i % 3 ? YELLOW : PINK} />
@@ -42,10 +46,10 @@ const Background = () => {
 const Header = ({ s }: { s: FofocasScript }) => (
   <div style={{ position: 'absolute', top: HEADER, left: 80, right: 80, height: 104, display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
     <div style={{ display: 'flex', alignItems: 'center', gap: 22 }}>
-      <Img src={staticFile('fofocas/simbolo.png')} style={{ height: 104 }} />
-      <div style={{ fontFamily: BODY, fontWeight: 700, fontSize: 36, lineHeight: 1.2, color: WHITE }}>Famosos do dia<br /><span style={{ fontWeight: 500, opacity: 0.8 }}>{s.date}{s.edition && ` · ${s.edition}`}</span></div>
+      <Logo file="fofocas/simbolo" style={{ height: 104 }} />
+      <div style={{ fontFamily: BODY, fontWeight: 700, fontSize: 36, lineHeight: 1.2, color: TEXT }}>Famosos do dia<br /><span style={{ fontWeight: 500, opacity: 0.8 }}>{s.date}{s.edition && ` · ${s.edition}`}</span></div>
     </div>
-    <Img src={staticFile('fofocas/nome.png')} style={{ width: 380 }} />
+    <Logo file="fofocas/nome" style={{ width: 380 }} />
   </div>
 )
 
@@ -71,7 +75,7 @@ export const Photo = ({ p, tag, whole, folder = 'fofocas', tint = YELLOW, ink = 
   )
 }
 
-const Sources = ({ text }: { text: string }) => <div style={{ marginTop: 20, fontFamily: BODY, fontWeight: 500, fontSize: 30, color: WHITE, opacity: 0.8 }}>Fontes: {text}</div>
+const Sources = ({ text }: { text: string }) => <div style={{ marginTop: 20, fontFamily: BODY, fontWeight: 500, fontSize: 30, color: TEXT, opacity: 0.8 }}>Fontes: {text}</div>
 
 // Ends as the cover (see Intro in Time.tsx).
 const Intro = ({ s, cues }: { s: FofocasScript; cues: number[] }) => {
@@ -83,10 +87,10 @@ const Intro = ({ s, cues }: { s: FofocasScript; cues: number[] }) => {
   const mix = (a: number, b: number) => a + (b - a) * move
   return (
     <AbsoluteFill>
-      <Img src={staticFile('fofocas/simbolo.png')} style={{ position: 'absolute', left: mix(140, 80), top: mix(620, 308), width: mix(800, 295), transform: `translateX(${(1 - hit) * -1000}px)` }} />
+      <Logo file="fofocas/simbolo" style={{ position: 'absolute', left: mix(140, 80), top: mix(620, 308), width: mix(800, 295), transform: `translateX(${(1 - hit) * -1000}px)` }} />
       <div style={{ position: 'absolute', left: 405, right: 80, top: 308, height: 228, display: 'flex', flexDirection: 'column', justifyContent: 'center', gap: 20, opacity: date }}>
-        <Img src={staticFile('fofocas/nome.png')} style={{ width: 595 }} />
-        <div style={{ fontFamily: BODY, fontWeight: 700, fontSize: 50, color: WHITE }}>{s.edition ? `Edição da ${s.edition}` : 'Os famosos de hoje'}</div>
+        <Logo file="fofocas/nome" style={{ width: 595 }} />
+        <div style={{ fontFamily: BODY, fontWeight: 700, fontSize: 50, color: TEXT }}>{s.edition ? `Edição da ${s.edition}` : 'Os famosos de hoje'}</div>
       </div>
       <div style={{ position: 'absolute', left: 80, right: 80, top: 565, height: 270, borderRadius: 44, background: YELLOW, display: 'flex', alignItems: 'center', justifyContent: 'center', transform: `scale(${date})`,
         fontFamily: HEAD, fontWeight: 800, fontSize: 300, letterSpacing: -10, color: NIGHT, fontVariantNumeric: 'tabular-nums' }}><span style={{ position: 'relative', top: -16 }}>{s.date.slice(0, 5)}</span></div>
@@ -95,7 +99,7 @@ const Intro = ({ s, cues }: { s: FofocasScript; cues: number[] }) => {
           <Card key={i} from={cues[1] + i * 6}>
             <div style={{ display: 'flex', alignItems: 'center', gap: 28, height: 82 }}>
               <div style={{ width: 16, height: 54, borderRadius: 8, background: PINK, flexShrink: 0 }} />
-              <div style={{ fontFamily: HEAD, fontWeight: 700, fontSize: Math.min(66, 1750 / t.length), letterSpacing: -1, color: WHITE, whiteSpace: 'nowrap' }}>{t}</div>
+              <div style={{ fontFamily: HEAD, fontWeight: 700, fontSize: Math.min(66, 1750 / t.length), letterSpacing: -1, color: TEXT, whiteSpace: 'nowrap' }}>{t}</div>
             </div>
           </Card>
         ))}
@@ -104,7 +108,7 @@ const Intro = ({ s, cues }: { s: FofocasScript; cues: number[] }) => {
         {s.cover.faces.map((p, i) => (
           <div key={i} style={{ flex: '1 1 0', minWidth: 0 }}>
             <Card from={cues[1] + 10 + i * 6}>
-              <div style={{ height: 470, borderRadius: 34, overflow: 'hidden', border: `6px solid ${WHITE}`, boxSizing: 'border-box' }}><Photo p={{ ...p, credit: undefined }} tag={Math.min(38, 480 / p.name.length)} /></div>
+              <div style={{ height: 470, borderRadius: 34, overflow: 'hidden', border: `6px solid ${FRAME}`, boxSizing: 'border-box' }}><Photo p={{ ...p, credit: undefined }} tag={Math.min(38, 480 / p.name.length)} /></div>
             </Card>
           </div>
         ))}
@@ -121,7 +125,7 @@ const Story = ({ d, cues }: { d: Extract<Scene, { type: 'story' }>; cues: number
   return (
     <Body>
       <Title text={d.title} size={96} />
-      <div style={{ height: 700, marginTop: 20, borderRadius: 44, overflow: 'hidden', border: `7px solid ${WHITE}`, boxSizing: 'border-box', display: 'flex', gap: 7, background: WHITE, transform: `scale(${0.75 + s * 0.25})`, opacity: s }}>
+      <div style={{ height: 700, marginTop: 20, borderRadius: 44, overflow: 'hidden', border: `7px solid ${FRAME}`, boxSizing: 'border-box', display: 'flex', gap: 7, background: WHITE, transform: `scale(${0.75 + s * 0.25})`, opacity: s }}>
         {d.people.map(p => <div key={p.name} style={{ flex: '1 1 0', minWidth: 0 }}><Photo p={p} tag={d.people.length > 1 ? 44 : 56} whole={d.people.length === 1} /></div>)}
       </div>
       <div style={{ position: 'relative', height: 230, marginTop: 22 }}>
@@ -163,10 +167,10 @@ const End = ({ cues }: { cues: number[] }) => {
   const pulse = 1 + Math.max(0, Math.sin((f - cues[1]) / 7)) * 0.03
   return (
     <AbsoluteFill style={{ alignItems: 'center', justifyContent: 'center' }}>
-      <Img src={staticFile('fofocas/simbolo.png')} style={{ width: 560, transform: `translateX(${(1 - a) * -1000}px)` }} />
-      <Img src={staticFile('fofocas/nome.png')} style={{ width: 820, marginTop: 50, opacity: a }} />
+      <Logo file="fofocas/simbolo" style={{ width: 560, transform: `translateX(${(1 - a) * -1000}px)` }} />
+      <Logo file="fofocas/nome" style={{ width: 820, marginTop: 50, opacity: a }} />
       <div style={{ marginTop: 80, padding: '36px 84px', borderRadius: 999, background: PINK, color: WHITE, fontFamily: HEAD, fontWeight: 800, fontSize: 76, transform: `scale(${b * pulse})` }}>Siga a gente no Insta</div>
-      <div style={{ marginTop: 36, fontFamily: BODY, fontWeight: 700, fontSize: 48, color: WHITE, opacity: interpolate(b, [0, 1], [0, 1], clamp) }}>Qual te surpreendeu? Comenta!</div>
+      <div style={{ marginTop: 36, fontFamily: BODY, fontWeight: 700, fontSize: 48, color: TEXT, opacity: interpolate(b, [0, 1], [0, 1], clamp) }}>Qual te surpreendeu? Comenta!</div>
     </AbsoluteFill>
   )
 }
@@ -176,8 +180,8 @@ export const Fofocas = (p: FofocasProps) => {
   const len = lengths(p)
   const starts = len.map((_, i) => len.slice(0, i).reduce((a, b) => a + b, 0))
   return (
-    <LookContext.Provider value={LOOK}>
-      <AbsoluteFill>
+    <LookContext.Provider value={LOOK}><Day.Provider value={isDay(s)}>
+      <AbsoluteFill style={shades(DARK, LIGHT, s)}>
         <Background />
         {s.scenes.slice(0, voice.length).map((d, i) => {
           const cues = voice[i].cues.map(c => c + 5)
@@ -196,7 +200,7 @@ export const Fofocas = (p: FofocasProps) => {
         })}
         {starts.slice(1).map(at => <Sequence key={at} from={at - WIPE / 2} durationInFrames={WIPE + 2}><Wipe /></Sequence>)}
       </AbsoluteFill>
-    </LookContext.Provider>
+    </Day.Provider></LookContext.Provider>
   )
 }
 
