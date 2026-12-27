@@ -65,11 +65,26 @@ jobs:
           path: resenhas/video/out/memory
           key: curiosidades-memory-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: curiosidades-memory-
+      - name: Videos made beforehand
+        # the release pronto-YYYY-MM-DD may hold <team>.tgz, with the files of make_files.sh: it goes out in place of the day's curiosity
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          DAY=$(date +%F)
+          for name in $TEAMS; do
+            pack=out/times/$name-curiosidade-$DAY-noite
+            if gh release download "pronto-$DAY" -R "$GITHUB_REPOSITORY" -p "$name.tgz" -D "$RUNNER_TEMP" 2>/dev/null &&
+              mkdir -p "$pack" && tar xzf "$RUNNER_TEMP/$name.tgz" -C "$pack" && [ -f "$pack/reels.mp4" ]; then echo "$name: made beforehand"
+            else rm -rf "$pack"; fi
+          done
       - name: Make the videos
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: ./online/daily_news.sh $(printf "%s-curiosidade " $TEAMS)
+        run: |
+          names=()
+          for name in $TEAMS; do [ -f "$(ls -d out/times/$name-curiosidade-20*/ 2>/dev/null | tail -1)reels.mp4" ] || names+=("$name-curiosidade"); done
+          [ ${#names[@]} = 0 ] || ./online/daily_news.sh "${names[@]}"
       - uses: actions/upload-artifact@v4
         if: ${{ !cancelled() }}
         with:
