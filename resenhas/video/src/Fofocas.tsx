@@ -1,5 +1,5 @@
 import { AbsoluteFill, Html5Audio, Img, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from 'remotion'
-import { DatePanel, Hour, Sky } from './Edition'
+import { Sky } from './Edition'
 import { Air, BODY, Body, Card, FPS, HEAD, HEADER, LookContext, Title, WIPE, Wipe, clamp, lengths, useEnter } from './Time'
 import type { Look, TeamVoice } from './Time'
 
@@ -43,7 +43,7 @@ const Background = () => {
 const Header = ({ s }: { s: FofocasScript }) => (
   <div style={{ position: 'absolute', top: HEADER, left: 80, right: 80, height: 104, display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
     <div style={{ display: 'flex', alignItems: 'center', gap: 22 }}>
-      <div style={{ position: 'relative', display: 'flex' }}><Img src={staticFile('fofocas/simbolo.png')} style={{ height: 104 }} /><div style={{ position: 'absolute', right: -12, bottom: -8, display: 'flex' }}><Hour edition={s.edition} size={50} /></div></div>
+      <Img src={staticFile('fofocas/simbolo.png')} style={{ height: 104 }} />
       <div style={{ fontFamily: BODY, fontWeight: 700, fontSize: 36, lineHeight: 1.2, color: WHITE }}>Famosos do dia<br /><span style={{ fontWeight: 500, opacity: 0.8 }}>{s.date}{s.edition && ` · ${s.edition}`}</span></div>
     </div>
     <Img src={staticFile('fofocas/nome.png')} style={{ width: 380 }} />
@@ -89,7 +89,8 @@ const Intro = ({ s, cues }: { s: FofocasScript; cues: number[] }) => {
         <Img src={staticFile('fofocas/nome.png')} style={{ width: 595 }} />
         <div style={{ fontFamily: BODY, fontWeight: 700, fontSize: 50, color: WHITE }}>{s.edition ? `Edição da ${s.edition}` : 'Os famosos de hoje'}</div>
       </div>
-      <DatePanel date={s.date} edition={s.edition} top={565} height={270} color={YELLOW} ink={NIGHT} show={date} size={300} down={16} />
+      <div style={{ position: 'absolute', left: 80, right: 80, top: 565, height: 270, borderRadius: 44, background: YELLOW, display: 'flex', alignItems: 'center', justifyContent: 'center', transform: `scale(${date})`,
+        fontFamily: HEAD, fontWeight: 800, fontSize: 300, letterSpacing: -10, color: NIGHT, fontVariantNumeric: 'tabular-nums' }}><span style={{ position: 'relative', top: -16 }}>{s.date.slice(0, 5)}</span></div>
       <div style={{ position: 'absolute', left: 80, right: 80, top: 855 }}>
         {s.cover.topics.map((t, i) => (
           <Card key={i} from={cues[1] + i * 6}>

@@ -1,6 +1,6 @@
 import { createContext, useContext } from 'react'
 import { AbsoluteFill, Easing, Html5Audio, Img, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from 'remotion'
-import { DatePanel, Hour, Sky } from './Edition'
+import { Sky } from './Edition'
 import { Air, BODY, Body, Card, FPS, HEAD, HEADER, LookContext, Title, WIPE, Wipe, clamp, lengths, useEnter } from './Time'
 import type { Look, TeamVoice } from './Time'
 import world from './world.json'
@@ -113,7 +113,7 @@ const Header = ({ s }: { s: MundoScript }) => {
   return (
   <div style={{ position: 'absolute', top: HEADER, left: 80, right: 80, height: 104, display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
     <div style={{ display: 'flex', alignItems: 'center', gap: 22 }}>
-      <div style={{ position: 'relative', display: 'flex' }}><Img src={logo('simbolo')} style={{ height: 100 }} /><div style={{ position: 'absolute', right: -12, bottom: -8, display: 'flex' }}><Hour edition={s.edition} size={50} /></div></div>
+      <Img src={logo('simbolo')} style={{ height: 100 }} />
       <div style={{ fontFamily: BODY, fontWeight: 700, fontSize: 36, lineHeight: 1.2, color: WHITE }}>{nameOf(s)}<br /><span style={{ fontWeight: 500, opacity: 0.8 }}>{s.date}{s.edition && ` · ${s.edition}`}</span></div>
     </div>
     <Img src={logo('nome')} style={{ width: 360 }} />
@@ -140,7 +140,8 @@ const Intro = ({ s, cues }: { s: MundoScript; cues: number[] }) => {
         <Img src={logo('nome')} style={{ width: 595 }} />
         <div style={{ fontFamily: BODY, fontWeight: 700, fontSize: s.edition ? 40 : 50, color: WHITE }}>{s.brazil && s.edition ? `Edição da ${s.edition}` : <>{nameOf(s)}{s.edition && `, edição da ${s.edition}`}</>}</div>
       </div>
-      <DatePanel date={s.date} edition={s.edition} top={570} height={280} color={RED} ink={INK} show={date} size={310} down={16} />
+      <div style={{ position: 'absolute', left: 80, right: 80, top: 570, height: 280, borderRadius: 44, background: RED, display: 'flex', alignItems: 'center', justifyContent: 'center', transform: `scale(${date})`,
+        fontFamily: HEAD, fontWeight: 800, fontSize: 310, letterSpacing: -10, color: INK, fontVariantNumeric: 'tabular-nums' }}><span style={{ position: 'relative', top: -16 }}>{s.date.slice(0, 5)}</span></div>
       <div style={{ position: 'absolute', left: 80, right: 80, top: 875 }}>
         {s.cover.topics.map((t, i) => (
           <Card key={i} from={cues[1] + i * 6}>
