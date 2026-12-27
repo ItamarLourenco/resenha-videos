@@ -15,6 +15,8 @@ Pedido novo do dono entra aqui, é aplicado nos prompts e no código, e já sobe
 7. Fonte Barlow em todos.
 8. Capa com a data bem grande e os assuntos do dia. Nos times, também os últimos jogos.
 9. Logo da Resenha no topo de cada cena.
+   Notícias, Bolsa, Fofocas e Novelas mostram a hora do dia: de manhã, sol na capa, cor da conta e luz quente no fundo; à noite, lua, quadro da data
+   escuro e estrelas. No topo das cenas, um sol ou uma lua pequenos (`src/Edition.tsx`, sozinho, pela edição). Os vídeos dos times não têm isso.
 10. Todo time aparece com o escudo. Se faltar, procurar antes de gerar o vídeo.
 11. Fotos só de uso livre, com o crédito na tela.
 12. Título curto (até 30 letras), com o nome ou o fato. Nunca genérico, como "Mercado da bola".
