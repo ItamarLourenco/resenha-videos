@@ -78,8 +78,11 @@ def speak(text, voice, style, model=MODEL):
             break
         except urllib.error.HTTPError as e:
             detail = e.read().decode()[:400]
-            if e.code not in (429, 500, 503) or attempt == 3 or "per day" in detail:
-                raise (Unavailable if e.code in (400, 404) or "per day" in detail else SystemExit)(f"Gemini TTS: HTTP {e.code} {detail}")
+            passing = e.code in (429, 500, 503) or "retry your request" in detail  # some 400s are
+            if "per day" in detail or not passing:
+                raise Unavailable(f"Gemini TTS: HTTP {e.code} {detail}")
+            if attempt == 3:
+                raise SystemExit(f"Gemini TTS: HTTP {e.code} {detail}")
             time.sleep(5 * 2 ** attempt)
         except OSError as e:  # the connection fell
             if attempt == 3:
