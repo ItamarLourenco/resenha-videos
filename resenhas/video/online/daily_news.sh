@@ -36,7 +36,16 @@ for name in "$@"; do
   # all at once: most of it is waiting for answers
   prepare "$name" > "out/times/$name.log" 2>&1 & names+=("$name") jobs+=($!)
 done
-for i in ${names[@]+"${!names[@]}"}; do
+left=(${names[@]+"${!names[@]}"})
+while [ ${#left[@]} -gt 0 ]; do
+  # the first one ready, so that a slow one doesn't hold back the others
+  i=
+  while [ -z "$i" ]; do
+    for k in "${left[@]}"; do kill -0 "${jobs[$k]}" 2>/dev/null || { i=$k; break; }; done
+    [ -n "$i" ] || sleep 2
+  done
+  rest=(); for k in "${left[@]}"; do [ "$k" = "$i" ] || rest+=("$k"); done
+  left=(${rest[@]+"${rest[@]}"})
   name=${names[$i]}
   if wait "${jobs[$i]}"; then ok=1; else ok=0; fi
   echo "== $name"; cat "out/times/$name.log"

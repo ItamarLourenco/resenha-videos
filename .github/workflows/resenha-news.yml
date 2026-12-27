@@ -3,7 +3,7 @@ name: Resenha news
 # Twice a day, at 7:00 and 19:00 São Paulo time: the videos of Giro do Mundo, Resenha Brasil, Resenha Fofocas, Resenha Bolsa and Resenha
 # Novelas, each edition without what the others told (online/editions.py). Those with an account in online/instagram.py
 # are posted (reel, also in the feed, and story). The files stay on the run's page.
-# Started by the alarm in resenhas/video/online/alarm, some 40 minutes before. Setup: resenhas/video/online/README.md
+# Started by the alarm in resenhas/video/online/alarm, an hour before. Setup: resenhas/video/online/README.md
 
 on:
   workflow_dispatch:
@@ -34,7 +34,7 @@ env:
 jobs:
   news:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 90
     defaults:
       run:
         working-directory: resenhas/video
