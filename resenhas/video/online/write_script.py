@@ -63,6 +63,7 @@ Regras:
 - Os títulos das notícias também são a capa do vídeo: digam o assunto, com o nome do jogador ou o fato ("Yuri Alberto de saída", "Lucas Barbosa perto"). Nunca genéricos, como "Mercado da bola", "Bastidores" ou "Novidades no elenco".
 - Títulos com até 30 caracteres, nomes com até 18, textos dos itens e linhas com até 34.
 - Não invente nada: nem nomes, nem números, nem datas, nem relação entre notícias.
+- Jogo entre rivais é "clássico". Nunca escreva nem fale "Dérbi" ou "Derby".
 - Clubes escritos como nos fatos.{feedback}"""
 
 CHECK = """FATOS:

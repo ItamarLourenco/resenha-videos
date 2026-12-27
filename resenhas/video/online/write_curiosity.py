@@ -71,6 +71,7 @@ Regras:
 - Números com algarismos, iguais aos dos fatos. Só some ou calcule se a conta for óbvia.
 - Não invente nada: nem fala, nem sentimento, nem motivo, nem detalhe do lance. Versão contestada ou lenda é contada como versão ("conta-se que").
 - Escolha o que surpreende: o lance, a virada, o personagem, o bastidor. Nada de regulamento, transmissão de tevê ou formato do torneio.
+- Jogo entre rivais é "clássico". Nunca escreva nem fale "Dérbi" ou "Derby".
 - Cada nome tem sentido sozinho: diga quem é na primeira vez.
 - Fora: morte, doença, tragédia, crime, briga de torcida, vida íntima, aposta, política partidária e ofensa ao rival. Provocação leve pode.{feedback}"""
 

@@ -26,6 +26,7 @@ Pedido novo do dono entra aqui, é aplicado nos prompts e no código, e já sobe
 16. Não inventar nada: todo número precisa estar na notícia, e uma segunda leitura confere o roteiro.
 17. O que não é certo leva "teria" ou "segundo a imprensa".
 18. Nada de aposta, palavrão ou detalhe chocante.
+    Nos times, jogo entre rivais é "clássico", nunca "Dérbi".
 
 ## 4. Cada tipo
 19. **Times:** sempre todos os campeonatos que o time joga, com os próximos jogos. Tom de torcedor bem informado.
