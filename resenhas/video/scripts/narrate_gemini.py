@@ -23,6 +23,7 @@ import time
 import unicodedata
 import urllib.error
 import urllib.request
+import wave
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -66,6 +67,8 @@ def speak(text, voice, style, model=MODEL):
             "generation_config": {"speech_config": [{"voice": voice}]},
             "input": [{"type": "user_input", "content": [{"type": "text", "text": text, "annotations": [
                 {"type": "speech_metadata", "style": style}]}]}]}
+    if model in OTHERS:  # these take the style in the text itself
+        body["input"][0]["content"] = [{"type": "text", "text": f"Leia em voz alta só o texto depois dos dois-pontos, neste estilo ({style}):\n\n{text}"}]
     for attempt in range(4):
         req = urllib.request.Request(URL, json.dumps(body).encode(),
                                      {"x-goog-api-key": key(), "Content-Type": "application/json"})
@@ -78,10 +81,20 @@ def speak(text, voice, style, model=MODEL):
             if e.code not in (429, 500, 503) or attempt == 3 or "per day" in detail:
                 raise (Unavailable if e.code in (400, 404) or "per day" in detail else SystemExit)(f"Gemini TTS: HTTP {e.code} {detail}")
             time.sleep(5 * 2 ** attempt)
+        except OSError as e:  # the connection fell
+            if attempt == 3:
+                raise SystemExit(f"Gemini TTS: {e}")
+            time.sleep(5 * 2 ** attempt)
     audio = [c["data"] for s in answer["steps"] if s["type"] == "model_output"
              for c in s["content"] if c["type"] == "audio"]
     CACHE.mkdir(parents=True, exist_ok=True)
-    dest.write_bytes(base64.b64decode(audio[-1]))
+    sound = base64.b64decode(audio[-1])
+    if not sound.startswith((b"RIFF", b"ID3", b"OggS")):  # the older models send bare samples: 24 kHz, 16 bits, mono
+        with wave.open(str(dest), "wb") as w:
+            w.setparams((1, 2, 24000, 0, "NONE", ""))
+            w.writeframes(sound)
+        return dest
+    dest.write_bytes(sound)
     return dest
 
 
