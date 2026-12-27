@@ -54,3 +54,4 @@ Pedido novo do dono entra aqui, é aplicado nos prompts e no código, e já sobe
 27. Não repostar: mudança vale só para os vídeos novos.
 28. Formato novo é mostrado primeiro e só é publicado depois do ok.
 29. Se o roteiro não passar na conferência, não tem vídeo naquela edição. Melhor não postar do que postar errado.
+    YouTube: o mesmo vídeo do Instagram, na mesma hora, como Short, no canal de cada conta que já tem um (`online/youtube.py`).

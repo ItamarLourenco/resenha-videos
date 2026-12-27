@@ -114,6 +114,22 @@ jobs:
           # forgotten, so that the next run makes it again; what did go out is not posted twice
           for name in "${!pids[@]}"; do wait "${pids[$name]}" || { failed=1; python3 online/editions.py forget "$name-curiosidade"; }; done
           exit $failed
+      - name: Post to YouTube
+        # those with a channel (online/youtube.py); a problem here doesn't make the videos again
+        if: ${{ !cancelled() && inputs.post }}
+        continue-on-error: true
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_CHANNELS: ${{ secrets.YT_CHANNELS }}
+        run: |
+          failed=0
+          for name in $TEAMS; do
+            pack=$(ls -d out/times/$name-curiosidade-20*/ 2>/dev/null | tail -1)
+            [ -f "$pack/reels.mp4" ] || { echo "$name: no video"; continue; }
+            python3 -u online/youtube.py "$name" "$pack" --publish || failed=1
+          done
+          exit $failed
       - name: Remember what was told
         if: ${{ !cancelled() }}
         uses: actions/cache/save@v4
